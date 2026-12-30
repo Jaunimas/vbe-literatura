@@ -27,6 +27,7 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 | `data/tekstai.json` | Kas yra `tekstai/` aplanke ir iš kur |
 | `tekstai/` | Laisvi pilni tekstai |
 | `zinios/` | Egzaminų užduotys. PDF dedame tik tuos, kuriuose nėra saugomų kūrinių tekstų, kitiems – nuoroda |
+| `skill/` | Claude skill. ZIP surenka `scripts/build_skill.py` iš `deepseek/`, `data/`, `konspektai/`, `tekstai/`, `zinios/`; pakeitęs juos, paleisk iš naujo |
 | `deepseek/` | „DeepSeek“ instrukcijos VBE rašiniui. Vertinimo taisykles keisk tik pagal NŠA dokumentus |
 | `scripts/` | `build.py` generuoja katalogą, `check.py` tikrina teises ir švarumą |
 
