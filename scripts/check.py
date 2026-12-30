@@ -58,6 +58,26 @@ for p in sorted((ROOT / "tekstai").rglob("*.md")):
         if bad in body:
             KLAIDOS.append(f"{rel}: liko žymėjimo „{bad}“")
 
+# Savi konspektai: privaloma antraštė, šaltiniai ir jokio zmoniskai.lt.
+ZINOMI = {(r["autorius"], r["kurinys"]) for f in ("lietuviu_autoriai", "pasaulio_autoriai")
+          for r in json.loads((ROOT / "data" / f"{f}.json").read_text(encoding="utf-8"))}
+for p in sorted((ROOT / "konspektai").glob("*.md")):
+    if p.name == "README.md":
+        continue
+    rel, txt = p.relative_to(ROOT), p.read_text(encoding="utf-8")
+    fm, body = frontmatter(txt)
+    if fm is None:
+        KLAIDOS.append(f"{rel}: nėra YAML antraštės")
+        continue
+    if (fm.get("autorius"), fm.get("kurinys")) not in ZINOMI:
+        KLAIDOS.append(f"{rel}: tokio autoriaus ir kūrinio poros nėra data/*.json")
+    if fm.get("pagrindas") not in ("tekstas", "šaltiniai"):
+        KLAIDOS.append(f"{rel}: „pagrindas“ turi būti „tekstas“ arba „šaltiniai“")
+    if "zmoniskai" in txt.lower():
+        KLAIDOS.append(f"{rel}: konspekte minimas zmoniskai.lt")
+    if "## Šaltiniai" not in body or "](" not in body.split("## Šaltiniai")[-1]:
+        KLAIDOS.append(f"{rel}: nėra šaltinių su nuorodomis")
+
 for p in sorted((ROOT / "data").glob("*.json")):
     try:
         json.loads(p.read_text(encoding="utf-8"))
