@@ -26,9 +26,13 @@ TIPAS: probleminis klausimas
 UŽDUOTIS: (tiksli formuluotė)
 NUKREIPIAMIEJI KLAUSIMAI: (tik B kursui)
 TEKSTAS: (visas užduotyje pateiktas tekstas su autoriumi ir pavadinimu)
-KŪRINIAI: (nebūtina: kuo remtis)
-ŠALTINIAI: (nebūtina: nuorodos į kūrinių tekstus)
+KŪRINIAI: (kuo remtis)
+ŠALTINIAI: (nuorodos į tų kūrinių tekstus)
+
+Atsakyk trimis skyriais: SUPRATAU, RAŠINYS (4 pastraipos be antraščių), KONTROLĖ.
 ```
+
+`KŪRINIAI` ir `ŠALTINIAI` neprivalomi, bet be jų modelis epizodus ima iš atminties ir gali juos išgalvoti. Saugiausia nurodyti kūrinį iš [tekstai/](../tekstai/) ir jo nuorodą arba prisegti patį failą.
 
 ### Žinutė vertintojui
 
@@ -41,6 +45,8 @@ TEKSTAS:
 ŽODŽIŲ SKAIČIUS: (iš „Word“)
 PROJEKTO TAISYKLĖS: TAIP (mokinio rašiniui šią eilutę ištrink)
 RAŠINYS:
+
+Pirma užpildyk visas PATIKROS lenteles, tik tada skirk balus.
 ```
 
 `TIPAS` – `interpretavimas` arba `probleminis klausimas`. Užduočių sąrašas – [zinios/](../zinios/), laisvi kūrinių tekstai laukui `ŠALTINIAI` – [tekstai/](../tekstai/), kitų kūrinių teisėtos nuorodos – [KATALOGAS.md](../KATALOGAS.md).
@@ -55,6 +61,7 @@ RAŠINYS:
 
 | v3 | v4 | Kodėl |
 |---|---|---|
+| Modelis pats skaičiuoja kiekvieno sakinio žodžius | Laikosi sakinių skaičiaus, žodžius skaičiuoja „Word“ | Bandyme modelis suklydo iki 26 žodžių, o skaičiavimas užėmė didžiąją mąstymo dalį |
 | Rašytojas, mokytojas ir vertintojas viename atsakyme, 3–5 ratai „mąstymo etape“ | Vertintojas atskirame pokalbyje, rašytojas sau balų neskiria | Kai tas pats modelis rašo ir vertina bendrame kontekste, jo balai kyla, o žmonių vertinimas – ne ([Pan ir kt., 2024](https://arxiv.org/abs/2407.04549)) |
 | Draudžiamos frazės, 4 pastraipos ir šaknies kartojimas atima taškų | Projekto taisyklės atskirtos ir balo nekeičia | NŠA kriterijuose jų nėra, todėl v3 balas buvo netikslus |
 | Bent 5 pastabos kiekviename rate | Klaida tik su citata ir taisykle; abejotinos – atskirai | Privalomas skaičius skatina klaidas išgalvoti |
