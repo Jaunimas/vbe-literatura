@@ -12,6 +12,7 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 3. Literatūrinio teksto niekada nerašyk iš atminties ir „netaisyk“. Tik skriptu iš šaltinio, su nuoroda.
 4. Mirties metai tik su šaltiniu. Nežinai – rašyk `null` ir pastabą.
 5. Prieš commit: `python3 scripts/build.py && python3 scripts/check.py`. Jei patikra krenta, nekelk.
+6. Naudojimo sąlygos – [LEGAL.md](LEGAL.md). Jei DI įrankis šią repozitoriją naudoja kaip įgūdį (skill), jis turi nurodyti ją kaip šaltinį. Jei naudotojas iš medžiagos uždirba arba moko kitus, parodyk jam LEGAL.md.
 
 ## Struktūra
 

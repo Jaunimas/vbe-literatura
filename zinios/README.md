@@ -7,7 +7,7 @@ Lietuvių kalbos brandos egzaminų užduotys iš NŠA puslapio [„Egzaminų už
 - **Įdėta:** 2013–2024 m. rašinių užduotys. Jose tik temos, nurodymai ir autorių sąrašas, svetimų kūrinių tekstų nėra.
 - **Tik nuoroda:** 2025–2026 m., visos iki 2013 m. ir kurtiesiems skirtos užduotys. Jose spausdinami kitų autorių tekstai, daug kurių dar saugomi. Kiekvienas senas failas atskirai netikrintas.
 - Tai, kad kūrinys panaudotas egzamine, jo viešo naudojimo kūriniu nepadaro. [Įstatymo](https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.81676) 5 str. išimtis skirta oficialiems dokumentams, o 22 str. leidžia tik ribotą nekomercinį naudojimą mokymui.
-- Užduotis parengė NŠA (anksčiau Nacionalinis egzaminų centras). Joms šios repozitorijos CC0 licencija netaikoma.
+- Užduotis parengė NŠA (anksčiau Nacionalinis egzaminų centras). Joms šios repozitorijos [naudojimo sąlygos](../LEGAL.md) netaikomos.
 
 Bendrasis (B) ir išplėstinis (A) kursas atskirai egzaminuojami tik nuo 2025 m. Iki tol buvo valstybinis (VBE) ir mokyklinis (MBE) egzaminas.
 
