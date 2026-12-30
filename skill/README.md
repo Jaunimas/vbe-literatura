@@ -11,9 +11,11 @@ Atsisiųsti: **[vbe-literatura.zip](vbe-literatura.zip)** (atsidaręs spausk „
 
 ## Įdiegti Claude programėlėje ar svetainėje
 
-1. **Settings → Capabilities**: įjunk „Create and edit files“ (senesniame lange – „Code execution and file creation“).
-2. **Customize → Skills → + → Create skill → Upload a skill**.
-3. Įkelk `vbe-literatura.zip`. Neišpakuok.
+1. **Settings → Capabilities**: įjunk „Code execution and file creation“ (naujame lange – „Create and edit files“).
+2. Šone spausk **Plugins** (arba atidaryk [claude.ai/plugins](https://claude.ai/plugins)), tada **Add → Upload plugin**.
+3. Įkelk `vbe-literatura.zip`. Neišpakuok. Tinka ir nemokama paskyra.
+
+Jei šone dar matai **Customize**: Customize → Skills → + → Create skill → Upload a skill.
 
 [Oficiali instrukcija](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Įmonės ar mokyklos paskyroje įkėlimą gali būti išjungęs administratorius.
 
