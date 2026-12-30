@@ -28,7 +28,7 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 
 ## Darbai būriui (swarm)
 
-Kiekvienas punktas nepriklausomas, vienam agentui. Dirbk atskiroje šakoje, atidaryk PR.
+**Pirma perskaityk [ATSAKOMYBES.md](ATSAKOMYBES.md): dirbk tik su žmogaus, kuriam dirbi, autoriais. Jei neaišku, ar dirbi Danui, ar Tomui, paklausk.** Kiekvienas punktas nepriklausomas, vienam agentui. Dirbk atskiroje šakoje, atidaryk PR.
 
 1. **Trūkstami laisvi tekstai.** Vikišaltiniuose nėra: Krėvės „Skirgailos“ (liet. 1925 m.), „Skerdžiaus“, „Raganiaus“; Savickio novelių iš „Šventadienio sonetų“ (1922) ir „Ties aukštu sostu“ (1928); Vaižganto „Nebylio“ (1930); Žemaitės „Marčios“, „Petro Kurmelio“, „Topylio“; Binkio „100 pavasarių“ (1923). Visi šie autoriai Lietuvoje laisvi. Rask seno leidimo skenus epaveldas.lt („Nebylys“ ten turėtų būti: antanukas.lt nurodo ePaveldo įrašą C1B0003198051), nuskaityk OCR ir palygink su skenu. antologija.lt pažymi „visos teisės saugomos“, todėl iš ten nekopijuok.
 2. **Laisvi vertimai.** Antano Valaičio (m. 1946) „Faustas“ I d. (1934) ir „Ponas Tadas“ (1924). Rask skenus. „Ponas Tadas“ laisvas ir JAV; „Faustas“ dar ne (iki 2029 m. pabaigos), jam tik nuoroda.
