@@ -20,6 +20,10 @@ def load(name):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
 
 
+def raktas(r):
+    return norm(r["autorius"]), norm(r["kurinys"])
+
+
 def teises(mires, gimes=None):
     """LR ATGTĮ 34 str.: autoriaus gyvenimas + 70 metų, skaičiuojant nuo kitų metų sausio 1 d."""
     if mires is None:
@@ -39,10 +43,24 @@ def norm(s):
     return "".join(c for c in str(s or "").lower() if c.isalnum())
 
 
+def savi_konspektai():
+    """konspektai/*.md antraštės: {(autorius, kūrinys): kelias}."""
+    out = {}
+    for p in sorted((ROOT / "konspektai").glob("*.md")):
+        if p.name == "README.md":
+            continue
+        fm = p.read_text(encoding="utf-8").split("---")[1]
+        d = dict(l.split(":", 1) for l in fm.splitlines() if ":" in l and l[0].isalpha())
+        d = {k: v.strip().strip('"') for k, v in d.items()}
+        out[(norm(d["autorius"]), norm(d["kurinys"]))] = f"konspektai/{p.name}"
+    return out
+
+
 def main():
     lt, pas = load("lietuviu_autoriai.json"), load("pasaulio_autoriai.json")
     papild, prieiga, tekstai = load("papildomi_9_10.json"), load("prieiga.json"), load("tekstai.json")
     konsp = {(norm(x["autorius"]), norm(x["kurinys"])): x["nuorodos"] for x in load("konspektai.json")}
+    savi = savi_konspektai()
 
     def nuorodos(r):
         out, seen = [], set()
@@ -73,7 +91,7 @@ def main():
 
     md = ["# Katalogas", "",
           f"Sugeneruota {datetime.date.today().isoformat()} iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `python3 scripts/build.py`.", "",
-          "**Kursas**: B – bendrasis, A – išplėstinis. **Teisės** nurodo statusą Lietuvoje. Vertimas saugomas atskirai (vertėjo gyvenimas + 70 metų).", "", "**Nuorodos**: ibiblioteka.lt reikia skaitytojo pažymėjimo; „biblioteka“ reiškia, kad teisėto atviro šaltinio internete nerasta. **Konspektas** veda į zmoniskai.lt (komercinė svetainė: trumpa dalis atvira, išsami – su nemokama paskyra).", ""]
+          "**Kursas**: B – bendrasis, A – išplėstinis. **Teisės** nurodo statusą Lietuvoje. Vertimas saugomas atskirai (vertėjo gyvenimas + 70 metų).", "", "**Nuorodos**: ibiblioteka.lt reikia skaitytojo pažymėjimo; „biblioteka“ reiškia, kad teisėto atviro šaltinio internete nerasta. **Konspektas**: „mūsų“ – savas konspektas aplanke [konspektai/](konspektai/); numeriai veda į zmoniskai.lt (komercinė svetainė: trumpa dalis atvira, išsami – su nemokama paskyra).", ""]
     for klase in ("III", "IV"):
         md += [f"## {klase} gimnazijos klasė", ""]
         epochos = []
@@ -93,7 +111,8 @@ def main():
                 md.append("| " + " | ".join([
                     esc(r["autorius"]), esc(r["kurinys"]), esc(r["kursas"]), esc(r["statusas"]), t,
                     " · ".join(r["nuorodos"]) or "biblioteka",
-                    " · ".join(f"[{i}]({u})" for i, u in enumerate(konsp.get((norm(r["autorius"]), norm(r["kurinys"])), []), 1)) or "–"]) + " |")
+                    " · ".join(([f"[**mūsų**]({savi[raktas(r)]})"] if raktas(r) in savi else []) + [
+                        f"[{i}]({u})" for i, u in enumerate(konsp.get(raktas(r), []), 1)]) or "–"]) + " |")
             md.append("")
     if papild:
         md += ["## Papildomai: 9–10 klasių skaitiniai", "",
