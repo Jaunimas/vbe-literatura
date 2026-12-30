@@ -10,7 +10,7 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 - **[ATSAKOMYBES.md](ATSAKOMYBES.md)** – kas už kuriuos autorius atsakingas
 - **[LEGAL.md](LEGAL.md)** – naudojimo sąlygos: kas nemokamai, kas moka
 
-Kol kas (2026-12-31): 129 programos įrašų, iš jų 77 su bent viena nuoroda skaityti, žiūrėti ar klausytis ir 124 su konspektu. Aplanke `tekstai/` – 22 failai, apie 296 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
+Kol kas (2026-12-31): 129 programos įrašų, iš jų 77 su bent viena nuoroda skaityti, žiūrėti ar klausytis. Prie kiekvieno yra nuoroda į patikimą šaltinį apie autorių. Aplanke `tekstai/` – 22 failai, apie 296 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
 
 ## Kas privaloma
 
@@ -43,7 +43,7 @@ Seni „36 privalomų autorių“ sąrašai internete aprašo ankstesnę program
 - Vertimas saugomas atskirai, pagal vertėjo mirties metus.
 - GitHub serveriai yra JAV, kur galioja kiti terminai. Todėl B. Sruogos „Dievų miškas“ ir „Milžino paunksmė“ Lietuvoje laisvi, bet čia yra tik nuorodos.
 - Saugomų kūrinių tekstų čia nėra. Yra nuorodos į [antologija.lt](http://antologija.lt/), mokinių e. biblioteką ir [ibiblioteka.lt](https://ibiblioteka.lt/) (reikia skaitytojo pažymėjimo). Kai kuriems kūriniams yra LRT spektaklių ir skaitymų įrašai. Kur nuorodos nėra, teisėto atviro šaltinio kol kas nerasta: eik į biblioteką.
-- Stulpelyje „Konspektas“ – nuorodos į [zmoniskai.lt](https://www.zmoniskai.lt/konspektai). Tai komercinė svetainė, jos tekstai čia nekopijuojami.
+- Stulpelyje „Apie autorių“ – straipsniai nemokamoje [Visuotinėje lietuvių enciklopedijoje](https://www.vle.lt/) (V. G. Zėbaldui – Vikipedijoje, nes VLE straipsnio nerasta). Stulpelyje „Konspektas“ – mūsų pačių parašyti konspektai iš aplanko [konspektai/](konspektai/). Kūrinio jie nepakeičia.
 
 Tai ne teisinė konsultacija. Radai klaidą – atidaryk „Issue“.
 

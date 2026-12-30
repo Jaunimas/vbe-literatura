@@ -1,22 +1,20 @@
 # Danui: konspektai ir likusios problemos
 
-Būklė 2026-12-31, patikrinta pagal `main` pakeitimą `8a52a70`.
+Būklė 2026-12-31, papildyta po zmoniskai.lt nuorodų pašalinimo.
 
 ## Trumpai
 
-- zmoniskai.lt konspektų **teksto repozitorijoje nėra**. Yra tik nuorodos.
+- zmoniskai.lt konspektų **teksto repozitorijoje nėra**. Nuorodos į juos taip pat pašalintos.
 - Tomas nusprendė tų konspektų nenaudoti. Vietoj jų rašome savus arba dedame nuorodas į kitus teisėtus šaltinius.
 - Tomo autorių konspektai yra naujame aplanke [konspektai/](konspektai/): 41 kūrinys. 8 parašyti iš teksto, 33 – pagal šaltinius.
-- Poetams, esė ir Radzevičiaus, Apučio, Hrabalo apsakymams konspektų nerašėme: kūriniai pasirenkami mokykloje. Jiems skirtos nuorodos „Kur skaityti“.
-- Iš tavęs reikia dviejų dalykų: konspektų nepriskirtai daliai ir sprendimo dėl esamų zmoniskai.lt nuorodų.
+- Poetams, esė ir Radzevičiaus, Apučio, Granausko, Hrabalo apsakymų rinktinėms konspektų nerašėme: kūrinius pasirenka mokykla. Visiems 23 įrašams PR 1 turi nuorodas skaityti ar klausytis.
+- Iš tavęs reikia vieno dalyko: konspektų nepriskirtai daliai.
 
 ## Ką radome
 
 | Kur | Kas |
 |---|---|
-| `data/konspektai.json` | 161 nuoroda į zmoniskai.lt, 124 iš 129 programos įrašų. Tomo autoriams 77, nepriskirtiems 84 |
-| `KATALOGAS.md` | tos pačios nuorodos stulpelyje „Konspektas“ (generuoja `scripts/build.py`) |
-| `README.md`, `CLAUDE.md`, `scripts/build.py` | tik paminėjimas, kad nuorodos ten veda ir kad tekstų kopijuoti negalima |
+| `data/saltiniai.json` | VLE straipsniai apie autorius. Pakeitė buvusį `data/konspektai.json` su zmoniskai.lt nuorodomis |
 | `tekstai/`, `zinios/`, kiti `data/*.json` | zmoniskai.lt nuorodų ar paminėjimų nėra |
 
 Ieškojome svetainės vardo visuose failuose ir egzaminų PDF. Su pačios svetainės tekstais nelyginome, nes jų neatidarėme.
@@ -25,7 +23,7 @@ Ieškojome svetainės vardo visuose failuose ir egzaminų PDF. Su pačios svetai
 
 `ATSAKOMYBES.md` antra pusė dabar pažymėta „nepriskirta“. Jei ją imi tu, darbų eilė tokia:
 
-1. **Nuspręsk dėl `data/konspektai.json`.** Nuorodos teisių nepažeidžia, todėl jų neištrynėme: failą sukūrei tu ir jis apima abi dalis. Galima palikti, pašalinti visas arba šalinti po vieną, kai atsiranda savas konspektas.
+1. ~~Nuspręsti dėl zmoniskai.lt nuorodų.~~ Atlikta: nuorodos pašalintos, vietoj jų VLE.
 2. **Parašyk konspektus.** Taisyklės ir šablonas: [konspektai/README.md](konspektai/README.md).
    - Pirma privalomi: Donelaičio „Metai“, Maironio eilėraščiai, Mykolaičio-Putino „Altorių šešėly“ ir eilėraščiai, Savickio novelės.
    - Tada pasirenkami iš nurodytų: Žemaitė, Vaižgantas, Krėvė, Binkis, Brazdžionis, Mačernis, Nėris.
