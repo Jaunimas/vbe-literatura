@@ -8,6 +8,7 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 - **[konspektai/](konspektai/)** – mūsų pačių konspektai
 - **[data/](data/)** – tas pats JSON ir CSV formatu
 - **[CLAUDE.md](CLAUDE.md)** – taisyklės ir darbų sąrašas tiems, kas nori prisidėti
+- **[skill/](skill/)** – Claude skill: įvertina tavo rašinį, parašo pavyzdinį, patikrina citatas, randa kūrinius
 - **[deepseek/](deepseek/)** – instrukcijos „DeepSeek“: rašinio rašytojas ir griežtas vertintojas (A ir B kursas)
 - **[ATSAKOMYBES.md](ATSAKOMYBES.md)** – kas už kuriuos autorius atsakingas
 - **[LEGAL.md](LEGAL.md)** – naudojimo sąlygos: kas nemokamai, kas moka
