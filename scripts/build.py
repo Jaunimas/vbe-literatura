@@ -99,7 +99,7 @@ def main():
             if r["klase"] == klase and r["epocha"] not in epochos:
                 epochos.append(r["epocha"])
         for e in epochos:
-            md += [f"### {e}", "", "| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |", "|---|---|---|---|---|---|---|"]
+            md += [f"### {e}", "", "| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |", "|---|---|---|---|---|---|---|"]
             for r in rows:
                 if r["klase"] != klase or r["epocha"] != e:
                     continue

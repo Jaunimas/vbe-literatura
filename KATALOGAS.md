@@ -10,14 +10,14 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Apšvieta
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Kristijonas Donelaitis | Metai | A+B | privalomas | laisvas | [tekstas čia](tekstai/poezija/donelaitis-metai.md) · [antologija.lt](http://antologija.lt/text/kristijonas-donelaitis-metai) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/metai1/) | [1](https://www.zmoniskai.lt/konspektai/k-donelaitis-metai) |
 | Johanas Volfgangas Gėtė | Faustas (ištraukos) | A | privalomas | originalas ir bent vienas vertimas laisvi | [originalas](https://de.wikisource.org/wiki/Faust_-_Der_Trag%C3%B6die_erster_Teil) · [angliškai](https://www.gutenberg.org/ebooks/14591) | [**mūsų**](konspektai/gete-faustas.md) · [1](https://www.zmoniskai.lt/konspektai/j-v-gete-faustas-1-dalis) |
 
 ### Romantizmas
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Antanas Baranauskas | Anykščių šilelis | A+B | privalomas | laisvas | [tekstas čia](tekstai/poezija/baranauskas-anyksciu-silelis.md) · [antologija.lt](http://antologija.lt/text/antanas-baranauskas-anyksciu-silelis) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/C1B0003504049) | [**mūsų**](konspektai/baranauskas-anyksciu-silelis.md) · [1](https://www.zmoniskai.lt/konspektai/a-baranauskas-anyksciu-silelis) |
 | Maironis | pasirinkti eilėraščiai | A+B | privalomas | laisvas | [tekstas čia](tekstai/poezija/maironis-eilerasciai.md) · [antologija.lt](http://antologija.lt/text/maironis-pavasario-balsai) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/pavasario_balsai/) | [1](https://www.zmoniskai.lt/konspektai/maironis-pavasario-balsai) |
@@ -25,7 +25,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Realizmas
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Jonas Biliūnas | pasirinkti apsakymai (apysaka) | A+B | pasirenkamas iš nurodytų | laisvas | [tekstas čia](tekstai/proza/biliunas-liudna-pasaka.md) · [tekstas čia](tekstai/proza/biliunas-apsakymai.md) · [antologija.lt](http://antologija.lt/text/jonas-biliunas-liudna-pasaka) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/brisiaus_galas1/) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/kliudziau1/) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/laimes_ziburys/) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/kudikystes_sapnai/) | [**mūsų**](konspektai/biliunas-apsakymai-liudna-pasaka.md) · [1](https://www.zmoniskai.lt/konspektai/j-biliunas-apsakymai-rinktiniai-rastai-1946) · [2](https://www.zmoniskai.lt/konspektai/j-biliunas-lazda) · [3](https://www.zmoniskai.lt/konspektai/j-biliunas-liudna-pasaka) |
 | Žemaitė | pasirinkti apsakymai (apysaka) | A+B | pasirenkamas iš nurodytų | laisvas | [tekstas čia](tekstai/proza/zemaite-apsakymai.md) · [antologija.lt](http://antologija.lt/text/zemaite-laime-nutekejimo) | [1](https://www.zmoniskai.lt/konspektai/zemaite-apsakymai-laime-nutekejimo-marti-ir-kt) · [2](https://www.zmoniskai.lt/konspektai/zemaite-marti) · [3](https://www.zmoniskai.lt/konspektai/zemaite-suciuptas-velnias-sutkai-rastai-3-kn-1913) · [4](https://www.zmoniskai.lt/konspektai/zemaite-velnio-vestuves-ir-laidotuves-biciuliai-rastai-4-kn-1914) |
@@ -41,7 +41,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Modernizmas. XX a. pirmoji pusė
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Šatrijos Ragana | Sename dvare | A+B | pasirenkamas iš nurodytų | laisvas | [tekstas čia](tekstai/proza/satrijos-ragana-sename-dvare.md) · [antologija.lt](http://antologija.lt/text/satrijos-ragana-sename-dvare) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/C1B0000963258) | [**mūsų**](konspektai/satrijos-ragana-sename-dvare.md) · [1](https://www.zmoniskai.lt/konspektai/satrijos-ragana-sename-dvare) |
 | Juozas Tumas-Vaižgantas | Nebylys | A+B | pasirenkamas iš nurodytų | laisvas | [kalbininkas.lt](https://kalbininkas.lt/biblioteka/vaizgantas-nebylys) · [epaveldas.lt](https://www.epaveldas.lt/static/lnb-bucket/C1B0003198051/doc/0005-DBA7E84DBFB2127CE7857B26410163D0.pdf) | [1](https://www.zmoniskai.lt/konspektai/j-tumas-vaizgantas-nebylys) |
@@ -74,7 +74,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### XX a. vidurio katastrofų literatūra
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Bronius Krivickas | pasirinkti eilėraščiai | A+B | pasirenkamas iš nurodytų | laisvas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/b-krivickas-eilerasciai-pasirinkti) |
 | Vytautas Mačernis | Vizijos | A+B | pasirenkamas iš nurodytų | laisvas | [tekstas čia](tekstai/poezija/macernis-vizijos.md) · [antologija.lt](http://antologija.lt/text/vytautas-macernis-po-ukanotu-nesinios-dangum) | [1](https://www.zmoniskai.lt/konspektai/v-macernis-vizijos) |
@@ -84,7 +84,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Modernizmas. XX a. antroji pusė
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Antanas Škėma | Balta drobulė | A+B | privalomas | saugomas iki 2031 m. pabaigos | [antologija.lt](http://antologija.lt/text/antanas-skema-balta-drobule) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000810328) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000165119) · [LRT (įrašas)](https://www.lrt.lt/mediateka/video/antanas-skema-balta-drobule) | [**mūsų**](konspektai/skema-balta-drobule.md) · [1](https://www.zmoniskai.lt/konspektai/a-skema-balta-drobule) |
 | Icchokas Meras | Lygiosios trunka akimirką | A+B | rekomenduojamas | saugomas iki 2084 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000001147368) | [1](https://www.zmoniskai.lt/konspektai/i-meras-lygiosios-trunka-akimirka) |
@@ -115,74 +115,74 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Šiuolaikinė lietuvių literatūra (nuo 1988 m.)
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
-| Ričardas Gavelis | Jauno žmogaus memuarai | A | rekomenduojamas | saugomas iki 2072 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000586865) | [1](https://www.zmoniskai.lt/konspektai/r-gavelis-jauno-zmogaus-memuarai) |
-| Leonardas Gutauskas | Vilko dantų karoliai | A | rekomenduojamas | saugomas iki 2091 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/l-gutauskas-vilko-dantu-karoliai) |
-| Jurga Ivanauskaitė | Kaip užsiauginti baimę (pasirinkti apsakymai) | A | rekomenduojamas | saugomas iki 2077 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/j-ivanauskaite-kaip-uzsiauginti-baime) |
-| Danutė Kalinauskaitė | Niekada nežinai (pasirinkti apsakymai) | A+B | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/d-kalinauskaite-niekada-nezinai) |
-| Rimantas Kmita | Pietinia kronikas | A+B | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000120404) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000050128) · [ELVIS (įrašas)](https://ibiblioteka.lt/metis/publication/LIBIS000000641497) | [1](https://www.zmoniskai.lt/konspektai/r-kmita-pietinia-kronikas) |
-| Jurgis Kunčinas | Tūla | A | rekomenduojamas | saugomas iki 2072 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000635060) | [1](https://www.zmoniskai.lt/konspektai/j-kuncinas-tula) |
-| Valdas Papievis | Eiti | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/v-papievis-eiti) |
-| Kristina Sabaliauskaitė | Silva rerum | A+B | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000259541) | [1](https://www.zmoniskai.lt/konspektai/k-sabaliauskaite-silva-rerum) |
-| Alvydas Šlepikas | Mano vardas – Marytė | A+B | rekomenduojamas | saugomas | [LRT (įrašas)](https://www.lrt.lt/naujienos/kultura/12/1143807/skaityti-galima-ir-ausimis-lrt-rekomenduojamu-radijo-irasu-20-ukas) | [1](https://www.zmoniskai.lt/konspektai/a-slepikas-mano-vardas-maryte) |
-| Daiva Čepauskaitė | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/d-cepauskaite-eilerasciai-pasirinkti) |
-| Antanas A. Jonynas | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/a-a-jonynas-eilerasciai-pasirinkti) |
-| Donaldas Kajokas | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/d-kajokas-eilerasciai-pasirinkti) |
-| Aidas Marčėnas | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas iki 2096 m. pabaigos | [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/zmogaus_zvaigzde/) | [1](https://www.zmoniskai.lt/konspektai/a-marcenas-eilerasciai-pasirinkti) |
-| Rimvydas Stankevičius | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/r-stankevicius-eilerasciai-is-egzaminu-laiko-masinos-gedimas-1-nulis-valandu-nul) · [2](https://www.zmoniskai.lt/konspektai/r-stankevicius-istrinti-tai-kas-nereikalinga) |
-| Gintaras Grajauskas | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/g-grajauskas-eilerasciai-pasirinkti) |
-| Giedrė Kazlauskaitė | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/g-kazlauskaite-eilerasciai-pasirinkti) |
-| Gytis Norvilas | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/g-norvilas-eilerasciai-pasirinkti) |
-| Sigitas Parulskis | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas | [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/eilerasciai2/) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000041628) | [1](https://www.zmoniskai.lt/konspektai/s-parulskis-eilerasciai-pasirinkti) |
-| Laura Sintija Černiauskaitė | Liučė čiuožia | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/l-s-cerniauskaite-liuce-ciuozia) |
-| Gintaras Grajauskas | Mergaitė, kurios bijojo Dievas | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/g-grajauskas-mergaite-kurios-bijojo-dievas) |
-| Marius Ivaškevičius | Madagaskaras | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000809843) | [1](https://www.zmoniskai.lt/konspektai/m-ivaskevicius-madagaskaras) |
-| Marius Ivaškevičius | Išvarymas | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/m-ivaskevicius-isvarymas) |
-| Marcelijus Martinaitis | pasirinkta esė | A+B | rekomenduojamas | saugomas iki 2083 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000011011) | [1](https://www.zmoniskai.lt/konspektai/m-martinaitis-papirusai-is-mirusiuju-kapu) |
-| Dalia Staponkutė | pasirinkta esė | A+B | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/d-staponkute-ese-pasirinktos) |
-| Leonidas Donskis | pasirinktos esė | A | rekomenduojamas | saugomas iki 2086 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/l-donskis-ese-pasirinktos) |
-| Kęstutis Navakas | pasirinktos esė | A | rekomenduojamas | saugomas iki 2090 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/k-navakas-du-lagaminai-sniego) |
-| Sigitas Parulskis | pasirinktos esė | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000115665) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000088101) | [1](https://www.zmoniskai.lt/konspektai/s-parulskis-nuogi-drabuziai-2002) |
-| Paulina Pukytė | pasirinktos esė | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/p-pukyte-ese-pasirinktos) |
-| Giedra Radvilavičiūtė | pasirinktos esė | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/g-radvilaviciute-sianakt-as-miegosiu-prie-sienos) · [2](https://www.zmoniskai.lt/konspektai/g-radvilaviciute-suplanuotos-akimirkos-2004) |
-| Julius Sasnauskas | pasirinktos esė | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000004371) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000003441) | [1](https://www.zmoniskai.lt/konspektai/j-sasnauskas-ese-pasirinktos) |
-| Tomas Venclova | pasirinktos esė | A | rekomenduojamas | saugomas | [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/ligi_lietuvos_10_000_kilometru/) | [1](https://www.zmoniskai.lt/konspektai/t-venclova-vilties-formos) |
+| Ričardas Gavelis | Jauno žmogaus memuarai | A | rekomenduojamas | saugomas iki 2072 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000586865) | [VLE](https://www.vle.lt/straipsnis/ricardas-gavelis/) |
+| Leonardas Gutauskas | Vilko dantų karoliai | A | rekomenduojamas | saugomas iki 2091 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/leonardas-gutauskas/) |
+| Jurga Ivanauskaitė | Kaip užsiauginti baimę (pasirinkti apsakymai) | A | rekomenduojamas | saugomas iki 2077 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/jurga-ivanauskaite/) |
+| Danutė Kalinauskaitė | Niekada nežinai (pasirinkti apsakymai) | A+B | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/danute-kalinauskaite/) |
+| Rimantas Kmita | Pietinia kronikas | A+B | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000120404) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000050128) · [ELVIS (įrašas)](https://ibiblioteka.lt/metis/publication/LIBIS000000641497) | [VLE](https://www.vle.lt/straipsnis/rimantas-kmita/) |
+| Jurgis Kunčinas | Tūla | A | rekomenduojamas | saugomas iki 2072 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000635060) | [VLE](https://www.vle.lt/straipsnis/jurgis-kuncinas/) |
+| Valdas Papievis | Eiti | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/valdas-papievis/) |
+| Kristina Sabaliauskaitė | Silva rerum | A+B | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000259541) | [VLE](https://www.vle.lt/straipsnis/kristina-sabaliauskaite/) |
+| Alvydas Šlepikas | Mano vardas – Marytė | A+B | rekomenduojamas | saugomas | [LRT (įrašas)](https://www.lrt.lt/naujienos/kultura/12/1143807/skaityti-galima-ir-ausimis-lrt-rekomenduojamu-radijo-irasu-20-ukas) | [VLE](https://www.vle.lt/straipsnis/alvydas-slepikas/) |
+| Daiva Čepauskaitė | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/daiva-cepauskaite/) |
+| Antanas A. Jonynas | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/antanas-a-jonynas/) |
+| Donaldas Kajokas | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/donaldas-kajokas/) |
+| Aidas Marčėnas | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas iki 2096 m. pabaigos | [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/zmogaus_zvaigzde/) | [VLE](https://www.vle.lt/straipsnis/aidas-marcenas/) |
+| Rimvydas Stankevičius | pasirinkti eilėraščiai | A+B | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/rimvydas-stankevicius/) |
+| Gintaras Grajauskas | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/gintaras-grajauskas/) |
+| Giedrė Kazlauskaitė | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/giedre-kazlauskaite/) |
+| Gytis Norvilas | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/gytis-norvilas/) |
+| Sigitas Parulskis | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas | [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/eilerasciai2/) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000041628) | [VLE](https://www.vle.lt/straipsnis/sigitas-parulskis/) |
+| Laura Sintija Černiauskaitė | Liučė čiuožia | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/laura-sintija-cerniauskaite/) |
+| Gintaras Grajauskas | Mergaitė, kurios bijojo Dievas | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/gintaras-grajauskas/) |
+| Marius Ivaškevičius | Madagaskaras | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000809843) | [VLE](https://www.vle.lt/straipsnis/marius-ivaskevicius/) |
+| Marius Ivaškevičius | Išvarymas | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/marius-ivaskevicius/) |
+| Marcelijus Martinaitis | pasirinkta esė | A+B | rekomenduojamas | saugomas iki 2083 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000011011) | [VLE](https://www.vle.lt/straipsnis/marcelijus-martinaitis/) |
+| Dalia Staponkutė | pasirinkta esė | A+B | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/dalia-staponkute/) |
+| Leonidas Donskis | pasirinktos esė | A | rekomenduojamas | saugomas iki 2086 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/leonidas-donskis/) |
+| Kęstutis Navakas | pasirinktos esė | A | rekomenduojamas | saugomas iki 2090 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/kestutis-navakas/) |
+| Sigitas Parulskis | pasirinktos esė | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000115665) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000088101) | [VLE](https://www.vle.lt/straipsnis/sigitas-parulskis/) |
+| Paulina Pukytė | pasirinktos esė | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/paulina-egle-pukyte/) |
+| Giedra Radvilavičiūtė | pasirinktos esė | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/giedra-radvilaviciute/) |
+| Julius Sasnauskas | pasirinktos esė | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000004371) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000003441) | [VLE](https://www.vle.lt/straipsnis/julius-sasnauskas/) |
+| Tomas Venclova | pasirinktos esė | A | rekomenduojamas | saugomas | [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/ligi_lietuvos_10_000_kilometru/) | [VLE](https://www.vle.lt/straipsnis/tomas-venclova/) |
 
 ### XX a. vidurio katastrofų refleksija
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
-| Ana Achmatova | Requiem | A+B | rekomenduojamas | saugomas iki 2036 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/a-achmatova-requiem) |
-| Džordžas Orvelas | 1984-ieji | A+B | rekomenduojamas | originalas laisvas, vertimas – atskirai | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000001142165) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000192483) · [originalas](https://gutenberg.net.au/ebooks01/0100021.txt) | [1](https://www.zmoniskai.lt/konspektai/dz-orvelas-1984-ieji) |
-| Kurtas Vonegutas | Skerdykla Nr. 5 | A+B | rekomenduojamas | saugomas iki 2077 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000035663) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000438877) | [1](https://www.zmoniskai.lt/konspektai/k-vonegutas-skerdykla-nr-5) |
-| Svetlana Aleksijevič | Karo veidas nemoteriškas | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000045641) | [1](https://www.zmoniskai.lt/konspektai/s-aleksijevic-karo-veidas-nemoteriskas) |
-| Primas Levis | Jei tai žmogus | A | rekomenduojamas | saugomas iki 2057 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/p-levis-jei-tai-zmogus) |
-| Aleksandras Solženicynas | Gulago archipelagas (ištraukos) | A | rekomenduojamas | saugomas iki 2078 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/a-solzenicynas-gulago-archipelagas-istraukos) |
-| Abraomas Suckeveris | Žaliasis akvariumas | A | rekomenduojamas | saugomas iki 2080 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/a-suckeveris-zaliasis-akvariumas) |
-| Vinfrydas Georgas Zėbaldas | Austerlicas | A | rekomenduojamas | saugomas iki 2071 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000008019) | [1](https://www.zmoniskai.lt/konspektai/v-g-zebaldas-austerlicas) |
+| Ana Achmatova | Requiem | A+B | rekomenduojamas | saugomas iki 2036 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/anna-achmatova/) |
+| Džordžas Orvelas | 1984-ieji | A+B | rekomenduojamas | originalas laisvas, vertimas – atskirai | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000001142165) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000192483) · [originalas](https://gutenberg.net.au/ebooks01/0100021.txt) | [VLE](https://www.vle.lt/straipsnis/george-orwell/) |
+| Kurtas Vonegutas | Skerdykla Nr. 5 | A+B | rekomenduojamas | saugomas iki 2077 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000035663) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000438877) | [VLE](https://www.vle.lt/straipsnis/kurt-vonnegut/) |
+| Svetlana Aleksijevič | Karo veidas nemoteriškas | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000045641) | [VLE](https://www.vle.lt/straipsnis/sviatlana-aleksijevic/) |
+| Primas Levis | Jei tai žmogus | A | rekomenduojamas | saugomas iki 2057 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/primo-levi/) |
+| Aleksandras Solženicynas | Gulago archipelagas (ištraukos) | A | rekomenduojamas | saugomas iki 2078 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/aleksandr-solzenicyn/) |
+| Abraomas Suckeveris | Žaliasis akvariumas | A | rekomenduojamas | saugomas iki 2080 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/avrom-suckever/) |
+| Vinfrydas Georgas Zėbaldas | Austerlicas | A | rekomenduojamas | saugomas iki 2071 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000008019) | [Vikipedija (anglų k.)](https://en.wikipedia.org/wiki/W._G._Sebald) |
 
 ### XX a. antrosios pusės modernizmas ir postmodernizmas
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
-| Margaret Atvud | Oriksė ir Griežlys | A+B | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/m-atvud-orikse-ir-griezlys) |
-| Umbertas Ekas | Rožės vardas | A+B | rekomenduojamas | saugomas iki 2086 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/u-ekas-rozes-vardas) |
-| Bohumilas Hrabalas | pasirinkti apsakymai arba apysaka | A+B | rekomenduojamas | saugomas iki 2067 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/b-hrabalas-apsakymai-arba-apysaka-pasirinkti) |
-| Česlovas Milošas | pasirinkti eilėraščiai ar esė | A+B | rekomenduojamas | saugomas iki 2074 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/c-milosas-eilerasciai-ir-ese-pasirinkti) |
-| Vislava Šymborska | eilėraščiai | A+B | rekomenduojamas | saugomas iki 2082 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/v-symborska-eilerasciai-pasirinkti) |
-| Samuelis Beketas | Belaukiant Godo | A | rekomenduojamas | saugomas iki 2059 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/s-beketas-belaukiant-godo) |
-| Chorchė Luisas Borchesas | Smėlio knyga | A | rekomenduojamas | saugomas iki 2056 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000071766) | [1](https://www.zmoniskai.lt/konspektai/ch-l-borchesas-smelio-knyga) |
-| Josifas Brodskis | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas iki 2066 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/j-brodskis-eilerasciai-pasirinkti) |
-| Džonas Faulzas | Prancūzų leitenanto moteris | A | rekomenduojamas | saugomas iki 2075 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/dz-faulzas-prancuzu-leitenanto-moteris) |
-| Giunteris Grasas | Skardinis būgnelis | A | rekomenduojamas | saugomas iki 2085 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000071761) | [1](https://www.zmoniskai.lt/konspektai/g-grasas-skardinis-bugnelis) |
-| Kadzuo Išiguras | Neleisk man išeiti | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/k-isiguras-neleisk-man-iseiti) |
-| Milanas Kundera | Nepakeliama būties lengvybė | A | rekomenduojamas | saugomas iki 2093 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/m-kundera-nepakeliama-buties-lengvybe) |
-| Gabrielis Garsija Markesas | Šimtas metų vienatvės | A | rekomenduojamas | saugomas iki 2084 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000497452) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000266241) | [1](https://www.zmoniskai.lt/konspektai/g-garsija-markesas-simtas-metu-vienatves) |
-| Knutas Skujeniekas | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas iki 2092 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/k-skujeniekas-eilerasciai-pasirinkti) |
-| Olga Tokarčuk | Varyk savo arklą per mirusiųjų kaulus | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000251127) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000684085) | [1](https://www.zmoniskai.lt/konspektai/o-tokarcuk-varyk-savo-arkla-per-mirusiuju-kaulus) |
-| Serhijus Žadanas | Internatas | A | rekomenduojamas | saugomas | biblioteka | [1](https://www.zmoniskai.lt/konspektai/s-zadanas-internatas) |
-| Serhijus Žadanas | eilėraščiai | A | rekomenduojamas | saugomas | biblioteka | – |
+| Margaret Atvud | Oriksė ir Griežlys | A+B | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/margaret-atwood/) |
+| Umbertas Ekas | Rožės vardas | A+B | rekomenduojamas | saugomas iki 2086 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/umberto-eco/) |
+| Bohumilas Hrabalas | pasirinkti apsakymai arba apysaka | A+B | rekomenduojamas | saugomas iki 2067 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/bohumil-hrabal/) |
+| Česlovas Milošas | pasirinkti eilėraščiai ar esė | A+B | rekomenduojamas | saugomas iki 2074 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/czeslaw-milosz/) |
+| Vislava Šymborska | eilėraščiai | A+B | rekomenduojamas | saugomas iki 2082 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/wislawa-szymborska/) |
+| Samuelis Beketas | Belaukiant Godo | A | rekomenduojamas | saugomas iki 2059 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/samuel-beckett/) |
+| Chorchė Luisas Borchesas | Smėlio knyga | A | rekomenduojamas | saugomas iki 2056 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000071766) | [VLE](https://www.vle.lt/straipsnis/jorge-luis-borges/) |
+| Josifas Brodskis | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas iki 2066 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/josif-brodskij/) |
+| Džonas Faulzas | Prancūzų leitenanto moteris | A | rekomenduojamas | saugomas iki 2075 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/john-fowles/) |
+| Giunteris Grasas | Skardinis būgnelis | A | rekomenduojamas | saugomas iki 2085 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000071761) | [VLE](https://www.vle.lt/straipsnis/gunter-grass/) |
+| Kadzuo Išiguras | Neleisk man išeiti | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/kazuo-ishiguro/) |
+| Milanas Kundera | Nepakeliama būties lengvybė | A | rekomenduojamas | saugomas iki 2093 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/milan-kundera/) |
+| Gabrielis Garsija Markesas | Šimtas metų vienatvės | A | rekomenduojamas | saugomas iki 2084 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000497452) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000266241) | [VLE](https://www.vle.lt/straipsnis/gabriel-garcia-marquez/) |
+| Knutas Skujeniekas | pasirinkti eilėraščiai | A | rekomenduojamas | saugomas iki 2092 m. pabaigos | biblioteka | [VLE](https://www.vle.lt/straipsnis/knuts-skujenieks/) |
+| Olga Tokarčuk | Varyk savo arklą per mirusiųjų kaulus | A | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000251127) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000684085) | [VLE](https://www.vle.lt/straipsnis/olga-tokarczuk/) |
+| Serhijus Žadanas | Internatas | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/serhij-zadan/) |
+| Serhijus Žadanas | eilėraščiai | A | rekomenduojamas | saugomas | biblioteka | [VLE](https://www.vle.lt/straipsnis/serhij-zadan/) |
 
 ## Papildomai: 9–10 klasių skaitiniai
 
