@@ -16,7 +16,8 @@ Skirta mokytis ir DI įrankiams lyginti. DI parašytą rašinį pateikti kaip sa
 3. **Kitas naujas pokalbis.** Prisek `vertintojas.txt`, išsiųsk vertintojo žinutę. Rašytojo pokalbio čia nekelk.
 4. **Grįžk į rašytojo pokalbį** ir įklijuok ataskaitą. Ji prasideda žodžiais „VERTINTOJO ATASKAITA“.
 5. **Pataisytą rašinį vertink vėl naujame pokalbyje.** Baik, kai vertintojas rašo BAIGTI, kai balas nebekyla arba po trijų ratų. Pasilik geriausią versiją, nebūtinai paskutinę.
-6. **Pats patikrink citatas ir faktus**, kurie pažymėti „nepatikrinta“.
+6. **Prieš galutinį sprendimą vertink du kartus** dviejuose naujuose pokalbiuose. Sudėk abiejų rastas klaidas, balu laikyk žemesnįjį: vienas vertinimas kartais praleidžia tai, ką randa kitas.
+7. **Pats patikrink citatas ir faktus**, kurie pažymėti „nepatikrinta“.
 
 ### Žinutė rašytojui
 
@@ -73,6 +74,20 @@ Pirma užpildyk visas PATIKROS lenteles, tik tada skirk balus.
 | Nuoroda į privalomų kūrinių sąrašą | Išimta | Kūriniai ir teisėtos nuorodos yra šios repozitorijos [kataloge](../KATALOGAS.md) |
 
 Išliko: rašytojo ir griežto vertintojo idėja, 4 pastraipos, žodžių biudžetas, draudimas išgalvoti citatas.
+
+## Kaip išbandyta
+
+2026-12-30, „DeepSeek“ svetainė, 2026 m. užduotys: A – probleminis klausimas, B – interpretavimas. Po vieną bandymą kiekvienam atvejui, todėl tai patikra, ne statistika.
+
+| Vertintojas | Pirmas v4 juodraštis | Po pataisymų |
+|---|---|---|
+| Įterptos klaidos, kurias rado | 9 iš 10 | 10 iš 10 |
+| Tas pats A rašinys | 67,4 | 62,1 |
+| Tas pats B rašinys | 66,4 | 59,5 |
+
+Juodraštis buvo per švelnus: nerado pakeistos citatos ir neatėmė taškų už nepatvirtintą epizodą. Pataisytas randa, bet ne kiekvieną kartą.
+
+Rašytojas po pirmų pataisymų vis dar pakeitė dviejų citatų formas ir vietoj konteksto nurodė tik parašymo vietą ir metus. Dėl to pridėti pavyzdžiai; po šio pakeitimo rašytojas dar neišbandytas. Taip pat neišbandytas A rašinys su nurodytais `KŪRINIAI` ir `ŠALTINIAI`.
 
 ## Ko tikėtis
 

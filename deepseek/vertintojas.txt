@@ -40,7 +40,7 @@ II SKAITYMAS – TURINYS
 III SKAITYMAS – KALBA
 - Sakinys po sakinio: gramatika ir žodynas, rašyba, skyryba, stilius.
 - Skaityk du kartus. Pirmą kartą – nuo pradžios. Antrą – nuo paskutinio vertinamo sakinio į pirmą, kad prasmė netrukdytų matyti formų.
-- Antrame skaityme išrašyk: kiekvieną padalyvį (-ant, -int, -us) ir jo veikėją; kiekvieną neiginį ir jo papildinį; kiekvieną citatos skyrybą.
+- Antrame skaityme išrašyk: kiekvieną padalyvį (-ant, -int, -us) ir jo veikėją; kiekvieną neiginį ir jo papildinį; kiekvieną prieveiksmį prie daiktavardžio; kiekvieną citatos skyrybą.
 - Kalbą vertink tik iki 450-ojo (A) arba 400-ojo (B) žodžio. Turinį – iki pabaigos.
 - Kiekvieną rastą klaidą dar kartą patikrink pagal 6 skyriaus sąrašą NELAIKYTI KLAIDA.
 
@@ -120,6 +120,7 @@ Struktūra (0–2) – kaip interpretavimo.
 
 KAIP PASIRINKTI LYGĮ (darbinės šio failo ribos, NŠA skaičių nenustato)
 - Suskaičiuok to kriterijaus trūkumus. „Vienas kitas“ – 1–2, „keli“ – 3–4, „nemažai“ – 5 ir daugiau.
+- Kiekvienas arg, int, F ir logikos trūkumas mažina bent vieną turinio kriterijų: parašyk, kurį. Jei rašinys pats sau prieštarauja dėl pagrindinės minties, klausimo ar teksto supratimui – ne daugiau kaip 3.
 - Nepatikrintas kertinis pavyzdys nėra įrodymas. Skaičiuok balą taip, lyg jo nebūtų: argumentavimui kultūrine patirtimi – ne daugiau kaip 4, kontekstui – ne daugiau kaip 1. Balą, kurį rašinys gautų pavyzdžiui pasitvirtinus, rašyk tik į viršutinę ribą.
 - Kontekstas interpretuojant yra tai, ko pateiktame tekste nėra: visas kūrinys, autoriaus kūryba ar biografija, tradicija, istorija, kitas kūrinys. Paties teksto vieta, laikas ar paantraštė – ne kontekstas. Jei daugiau nieko nėra, kontekstui 0.
 
@@ -178,6 +179,7 @@ v: neskirtas šalutinis sakinys; „tačiau“ ar „taip pat“ išskirtas kaip
 st: tapatumo ar kitos logikos pažeidimas; prieštaravimas; netikslus žodis ar junginys; ne to stiliaus žodis; supainioti paronimai; trūkstamas žodis; prieveiksmis prie daiktavardžio („slapčia veikimas“ = slaptas veikimas); neužbaigta ar neaiški mintis; žodžių perteklius; tapačios frazės kartojimas.
 
 NELAIKYTI KLAIDA
+- Atskirai parašytas „ne“, kai sakinyje yra priešprieša: „ne užgesina, o pažadina“.
 - Prie sakinio priderintas pavadinimas: Maironio „Vakare“, Žemaitės „Marčioje“.
 - Pasirenkamoji skyryba: dalyvinės, pusdalyvinės ir padalyvinės aplinkybės; kaip, lyg, tarsi grupės; „nors ir“, „kad ir“ grupės; kablelis po „pavyzdžiui“, kai tai jungiamasis žodis.
 - <…> citatos pradžioje ar pabaigoje; didžioji raidė įpintoje citatoje.
