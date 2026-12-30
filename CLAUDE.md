@@ -23,6 +23,7 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 | `data/papildomi_9_10.json` | 9–10 klasių skaitiniai (kultūrinei patirčiai) |
 | `data/prieiga.json` | Teisėtos nuorodos skaityti |
 | `data/saltiniai.json` | Patikimas šaltinis apie autorių (VLE). Konspektų svetainių nededame |
+| `konspektai/` | Mūsų pačių parašyti konspektai. Taisyklės – [konspektai/README.md](konspektai/README.md) |
 | `data/tekstai.json` | Kas yra `tekstai/` aplanke ir iš kur |
 | `tekstai/` | Laisvi pilni tekstai |
 | `zinios/` | Egzaminų užduotys. PDF dedame tik tuos, kuriuose nėra saugomų kūrinių tekstų, kitiems – nuoroda |
