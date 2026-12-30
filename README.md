@@ -9,7 +9,7 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 - **[CLAUDE.md](CLAUDE.md)** – taisyklės ir darbų sąrašas tiems, kas nori prisidėti
 - **[ATSAKOMYBES.md](ATSAKOMYBES.md)** – kas už kuriuos autorius atsakingas
 
-Kol kas (2026-12-31): 129 programos įrašų, iš jų 72 su bent viena nuoroda skaityti, žiūrėti ar klausytis ir 124 su konspektu. Aplanke `tekstai/` – 21 failas, apie 287 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
+Kol kas (2026-12-31): 129 programos įrašų, iš jų 77 su bent viena nuoroda skaityti, žiūrėti ar klausytis ir 124 su konspektu. Aplanke `tekstai/` – 22 failai, apie 296 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
 
 ## Kas privaloma
 

@@ -5,7 +5,7 @@ Padalyta pagal autorių, kad abiejų agentai nedirbtų prie tų pačių kūrini�
 | | Danas | Tomas |
 |---|:-:|:-:|
 | Privalomi įrašai | 5 | 5 |
-| Įrašai be teisėtos nuorodos | 29 | 28 |
+| Įrašai be teisėtos nuorodos | 24 | 28 |
 | Iš viso įrašų | 65 | 64 |
 
 ## Bendri darbai
@@ -99,23 +99,23 @@ Padalyta pagal autorių, kad abiejų agentai nedirbtų prie tų pačių kūrini�
 | [ ] | Kristijonas Donelaitis | Metai | III | privalomas |  |
 | [ ] | Maironis | pasirinkti eilėraščiai | III | privalomas |  |
 | [ ] | Žemaitė | pasirinkti apsakymai (apysaka) | III | pasirenkamas iš nurodytų |  |
-| [ ] | Juozas Tumas-Vaižgantas | Nebylys | III | pasirenkamas iš nurodytų | taip |
+| [ ] | Juozas Tumas-Vaižgantas | Nebylys | III | pasirenkamas iš nurodytų |  |
 | [ ] | Juozas Tumas-Vaižgantas | Dėdės ir dėdienės | III | pasirenkamas iš nurodytų |  |
 | [ ] | Vincas Krėvė-Mickevičius | Skirgaila | III | pasirenkamas iš nurodytų |  |
-| [ ] | Kazys Binkis | Generalinė repeticija | III | pasirenkamas iš nurodytų | taip |
+| [ ] | Kazys Binkis | Generalinė repeticija | III | pasirenkamas iš nurodytų |  |
 | [ ] | Vincas Mykolaitis-Putinas | Altorių šešėly | III | privalomas |  |
 | [ ] | Vincas Mykolaitis-Putinas | pasirinkti eilėraščiai | III | privalomas |  |
 | [ ] | Jurgis Savickis | pasirinktos novelės | III | privalomas |  |
 | [ ] | Bernardas Brazdžionis | pasirinkti eilėraščiai | III | pasirenkamas iš nurodytų |  |
 | [ ] | Vytautas Mačernis | Vizijos | IV | pasirenkamas iš nurodytų |  |
-| [ ] | Vytautas Mačernis | Metai (pasirinkti eilėraščiai) | IV | pasirenkamas iš nurodytų | taip |
+| [ ] | Vytautas Mačernis | Metai (pasirinkti eilėraščiai) | IV | pasirenkamas iš nurodytų |  |
 | [ ] | Salomėja Nėris | pasirinkti eilėraščiai iš rinkinio „Prie didelio kelio“ | IV | pasirenkamas iš nurodytų |  |
 | [ ] | Marius Katiliškis | Miškais ateina ruduo | IV | rekomenduojamas |  |
 | [ ] | Saulius Šaltenis | pasirinkti apsakymai | IV | rekomenduojamas | taip |
 | [ ] | Bitė Vilimaitė | pasirinkti apsakymai | IV | rekomenduojamas |  |
 | [ ] | Saulius Tomas Kondrotas | pasirinkti apsakymai | IV | rekomenduojamas | taip |
-| [ ] | Kazys Bradūnas | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
-| [ ] | Justinas Marcinkevičius | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
+| [ ] | Kazys Bradūnas | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
+| [ ] | Justinas Marcinkevičius | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
 | [ ] | Justinas Marcinkevičius | Mažvydas | IV | rekomenduojamas |  |
 | [ ] | Sigitas Geda | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
 | [ ] | Alfonsas Nyka-Niliūnas | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
