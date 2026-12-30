@@ -46,9 +46,10 @@ def main():
 
     def nuorodos(r):
         out, seen = [], set()
+        kurinys = r["kurinys"].removesuffix(" (ištrauka)")
         for t in tekstai:
             if t.get("file") and norm(t["autorius"]) == norm(r["autorius"]) and (
-                norm(t["kurinys"]) == norm(r["kurinys"]) or r["kurinys"] in t.get("atitinka", [])
+                norm(t["kurinys"]) == norm(kurinys) or kurinys in t.get("atitinka", [])
             ):
                 out.append(f"[tekstas čia]({t['file']})")
         for a in prieiga:
@@ -98,10 +99,10 @@ def main():
     if papild:
         md += ["## Papildomai: 9–10 klasių skaitiniai", "",
                "Šių kūrinių VBE sąraše nėra, bet juos galima naudoti kaip kultūrinę patirtį probleminio klausimo rašinyje.", "",
-               "| Klasė | Autorius | Kūrinys | Teisės |", "|---|---|---|---|"]
+               "| Klasė | Autorius | Kūrinys | Teisės | Kur skaityti ar klausyti |", "|---|---|---|---|---|"]
         for r in papild:
             t = r["teises"] if r.get("mires") is None else teises(r["mires"], r.get("gimes"))
-            md.append(f"| {esc(r['klase'])} | {esc(r['autorius'])} | {esc(r['kurinys'])} | {t} |")
+            md.append(f"| {esc(r['klase'])} | {esc(r['autorius'])} | {esc(r['kurinys'])} | {t} | {' · '.join(nuorodos(r)) or '–'} |")
         md.append("")
     (ROOT / "KATALOGAS.md").write_text("\n".join(md), encoding="utf-8")
 
