@@ -1277,5 +1277,75 @@
   ],
   "patikrinta": false,
   "pastaba": "Garsinė knyga, 2019. Įrašas rastas portalo paieškoje 2026-12-30, pats neatidarytas. Skaityti reikia LIBIS skaitytojo pažymėjimo; ar yra laisva licencija, matyti tik prisijungus."
+ },
+ {
+  "autorius": "Justinas Marcinkevičius",
+  "kurinys": "Mažvydas",
+  "saltinis": "LRT",
+  "url": "https://www.lrt.lt/mediateka/video/spektaklis-mazvydas",
+  "tipas": "vaizdo įrašas",
+  "formatai": [],
+  "patikrinta": true,
+  "pastaba": "Klaipėdos dramos teatro spektaklis, I dalis"
+ },
+ {
+  "autorius": "Juozas Grušas",
+  "kurinys": "Herkus Mantas",
+  "saltinis": "LRT",
+  "url": "https://www.lrt.lt/radioteka/irasas/2000096776/radijo-teatras-herkus-mantas-i-d",
+  "tipas": "garso įrašas",
+  "formatai": [],
+  "patikrinta": false,
+  "pastaba": "Radijo teatras, 1963 m., 1 dalis"
+ },
+ {
+  "autorius": "Juozas Grušas",
+  "kurinys": "Herkus Mantas",
+  "saltinis": "LRT",
+  "url": "https://www.lrt.lt/radioteka/irasas/2000096775/radijo-teatras-herkus-mantas-ii-d",
+  "tipas": "garso įrašas",
+  "formatai": [],
+  "patikrinta": false,
+  "pastaba": "Radijo teatras, 1963 m., 2 dalis"
+ },
+ {
+  "autorius": "Juozas Grušas",
+  "kurinys": "Herkus Mantas",
+  "saltinis": "LRT",
+  "url": "https://www.lrt.lt/radioteka/irasas/1002694406/herkus-mantas-4-dalis",
+  "tipas": "garso įrašas",
+  "formatai": [],
+  "patikrinta": false,
+  "pastaba": "Radijo teatras, 1963 m., 4 dalis"
+ },
+ {
+  "autorius": "Balys Sruoga",
+  "kurinys": "Dievų miškas",
+  "saltinis": "LRT",
+  "url": "https://www.lrt.lt/radioteka/irasas/2000184011/vakaras-su-knyga-balys-sruoga-dievu-miskas-i-d",
+  "tipas": "garso įrašas",
+  "formatai": [],
+  "patikrinta": false,
+  "pastaba": "Ištrauka, I dalis"
+ },
+ {
+  "autorius": "Antanas Škėma",
+  "kurinys": "Balta drobulė",
+  "saltinis": "LRT",
+  "url": "https://www.lrt.lt/mediateka/video/antanas-skema-balta-drobule",
+  "tipas": "vaizdo įrašas",
+  "formatai": [],
+  "patikrinta": false,
+  "pastaba": "Nacionalinio Kauno dramos teatro spektaklis, antra dalis"
+ },
+ {
+  "autorius": "Alvydas Šlepikas",
+  "kurinys": "Mano vardas – Marytė",
+  "saltinis": "LRT",
+  "url": "https://www.lrt.lt/naujienos/kultura/12/1143807/skaityti-galima-ir-ausimis-lrt-rekomenduojamu-radijo-irasu-20-ukas",
+  "tipas": "garso įrašas",
+  "formatai": [],
+  "patikrinta": true,
+  "pastaba": "LRT rekomenduojamų radijo įrašų sąrašas; „Mano vardas Marytė“, 2 dalys"
  }
 ]

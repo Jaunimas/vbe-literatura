@@ -21,6 +21,7 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 | `data/lietuviu_autoriai.json`, `data/pasaulio_autoriai.json` | III–IV klasių programos kūriniai |
 | `data/papildomi_9_10.json` | 9–10 klasių skaitiniai (kultūrinei patirčiai) |
 | `data/prieiga.json` | Teisėtos nuorodos skaityti |
+| `data/konspektai.json` | Nuorodos į zmoniskai.lt konspektus. Tekstų iš ten nekopijuoti be raštiško svetainės teikėjo leidimo |
 | `data/tekstai.json` | Kas yra `tekstai/` aplanke ir iš kur |
 | `tekstai/` | Laisvi pilni tekstai |
 | `scripts/` | `build.py` generuoja katalogą, `check.py` tikrina teises ir švarumą |
@@ -29,10 +30,10 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 
 Kiekvienas punktas nepriklausomas, vienam agentui. Dirbk atskiroje šakoje, atidaryk PR.
 
-1. **Trūkstami laisvi tekstai.** Vikišaltiniuose nėra: Krėvės „Skirgailos“ (liet. 1925 m.), „Skerdžiaus“, „Raganiaus“; Savickio novelių iš „Šventadienio sonetų“ (1922) ir „Ties aukštu sostu“ (1928); Vaižganto „Nebylio“ (1930); Žemaitės „Marčios“, „Petro Kurmelio“, „Topylio“; Binkio „100 pavasarių“ (1923). Visi šie autoriai Lietuvoje laisvi. Rask seno leidimo skenus epaveldas.lt, nuskaityk OCR ir palygink su skenu. antologija.lt pažymi „visos teisės saugomos“, todėl iš ten nekopijuok.
+1. **Trūkstami laisvi tekstai.** Vikišaltiniuose nėra: Krėvės „Skirgailos“ (liet. 1925 m.), „Skerdžiaus“, „Raganiaus“; Savickio novelių iš „Šventadienio sonetų“ (1922) ir „Ties aukštu sostu“ (1928); Vaižganto „Nebylio“ (1930); Žemaitės „Marčios“, „Petro Kurmelio“, „Topylio“; Binkio „100 pavasarių“ (1923). Visi šie autoriai Lietuvoje laisvi. Rask seno leidimo skenus epaveldas.lt („Nebylys“ ten turėtų būti: antanukas.lt nurodo ePaveldo įrašą C1B0003198051), nuskaityk OCR ir palygink su skenu. antologija.lt pažymi „visos teisės saugomos“, todėl iš ten nekopijuok.
 2. **Laisvi vertimai.** Antano Valaičio (m. 1946) „Faustas“ I d. (1934) ir „Ponas Tadas“ (1924). Rask skenus. „Ponas Tadas“ laisvas ir JAV; „Faustas“ dar ne (iki 2029 m. pabaigos), jam tik nuoroda.
 3. **Bronius Krivickas (m. 1952).** Išsiaiškink, kada ir kur jo eilėraščiai pirmą kartą išspausdinti, ir įrašyk teisėtas nuorodas.
-4. **Kūriniai be nuorodos.** `KATALOGAS.md` stulpelyje „Kur skaityti“ rask „biblioteka“ ir paieškok teisėto šaltinio: leidyklų ir autorių puslapiai, literatūros žurnalai, LRT radioteka. Į `data/prieiga.json` dėk tik atidarytus puslapius.
+4. **Kūriniai be nuorodos.** `KATALOGAS.md` stulpelyje „Kur skaityti“ rask „biblioteka“ ir paieškok teisėto šaltinio: leidyklų ir autorių puslapiai, literatūros žurnalai, LRT radioteka ir mediateka („Vakaras su knyga“, „Radijo teatras“, spektaklių įrašai). Į `data/prieiga.json` dėk tik atidarytus puslapius.
 5. **Nepatikrintos nuorodos.** `data/prieiga.json` įrašus su `"patikrinta": false` atidaryk ir pataisyk.
 6. **tekstai.lt teisės.** Svetainė neskelbia, ar turi leidimus, todėl nuorodų į ją čia nėra. Išsiaiškink.
 7. **Vertėjai.** `data/pasaulio_autoriai.json` lauke `vertimas_lt` užpildyk trūkstamus vertėjus ir jų mirties metus.

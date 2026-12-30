@@ -42,6 +42,7 @@ def norm(s):
 def main():
     lt, pas = load("lietuviu_autoriai.json"), load("pasaulio_autoriai.json")
     papild, prieiga, tekstai = load("papildomi_9_10.json"), load("prieiga.json"), load("tekstai.json")
+    konsp = {(norm(x["autorius"]), norm(x["kurinys"])): x["nuorodos"] for x in load("konspektai.json")}
 
     def nuorodos(r):
         out, seen = [], set()
@@ -55,7 +56,7 @@ def main():
                 continue
             if norm(a["autorius"]) == norm(r["autorius"]) and norm(a["kurinys"]) == norm(r["kurinys"]):
                 seen.add(a["url"])
-                out.append(f"[{esc(a['saltinis'])}]({a['url']})")
+                out.append(f"[{esc(a['saltinis'])}{' (įrašas)' if 'įrašas' in a.get('tipas', '') else ''}]({a['url']})")
         for k, v in (("originalo_nuoroda", "originalas"), ("angliskai_nuoroda", "angliškai")):
             if r.get(k):
                 out.append(f"[{v}]({r[k]})")
@@ -72,7 +73,7 @@ def main():
 
     md = ["# Katalogas", "",
           f"Sugeneruota {datetime.date.today().isoformat()} iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `python3 scripts/build.py`.", "",
-          "**Kursas**: B – bendrasis, A – išplėstinis. **Teisės** nurodo statusą Lietuvoje. Vertimas saugomas atskirai (vertėjo gyvenimas + 70 metų).", "", "**Nuorodos**: ibiblioteka.lt reikia skaitytojo pažymėjimo; „biblioteka“ reiškia, kad teisėto atviro šaltinio internete nerasta.", ""]
+          "**Kursas**: B – bendrasis, A – išplėstinis. **Teisės** nurodo statusą Lietuvoje. Vertimas saugomas atskirai (vertėjo gyvenimas + 70 metų).", "", "**Nuorodos**: ibiblioteka.lt reikia skaitytojo pažymėjimo; „biblioteka“ reiškia, kad teisėto atviro šaltinio internete nerasta. **Konspektas** veda į zmoniskai.lt (komercinė svetainė: trumpa dalis atvira, išsami – su nemokama paskyra).", ""]
     for klase in ("III", "IV"):
         md += [f"## {klase} gimnazijos klasė", ""]
         epochos = []
@@ -80,7 +81,7 @@ def main():
             if r["klase"] == klase and r["epocha"] not in epochos:
                 epochos.append(r["epocha"])
         for e in epochos:
-            md += [f"### {e}", "", "| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti |", "|---|---|---|---|---|---|"]
+            md += [f"### {e}", "", "| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |", "|---|---|---|---|---|---|---|"]
             for r in rows:
                 if r["klase"] != klase or r["epocha"] != e:
                     continue
@@ -91,7 +92,8 @@ def main():
                     t += f" iki {r['laisvas_nuo'] - 1} m. pabaigos"
                 md.append("| " + " | ".join([
                     esc(r["autorius"]), esc(r["kurinys"]), esc(r["kursas"]), esc(r["statusas"]), t,
-                    " · ".join(r["nuorodos"]) or "biblioteka"]) + " |")
+                    " · ".join(r["nuorodos"]) or "biblioteka",
+                    " · ".join(f"[{i}]({u})" for i, u in enumerate(konsp.get((norm(r["autorius"]), norm(r["kurinys"])), []), 1)) or "–"]) + " |")
             md.append("")
     if papild:
         md += ["## Papildomai: 9–10 klasių skaitiniai", "",

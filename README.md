@@ -7,7 +7,7 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 - **[data/](data/)** – tas pats JSON ir CSV formatu
 - **[CLAUDE.md](CLAUDE.md)** – taisyklės ir darbų sąrašas tiems, kas nori prisidėti
 
-Kol kas (2026-12-31): 129 programos įrašų, iš jų 69 su bent viena nuoroda. Aplanke `tekstai/` – 21 failas, apie 287 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
+Kol kas (2026-12-31): 129 programos įrašų, iš jų 72 su bent viena nuoroda skaityti, žiūrėti ar klausytis ir 124 su konspektu. Aplanke `tekstai/` – 21 failas, apie 287 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
 
 ## Kas privaloma
 
@@ -39,7 +39,8 @@ Seni „36 privalomų autorių“ sąrašai internete aprašo ankstesnę program
 - Lietuvoje kūrinys saugomas visą autoriaus gyvenimą ir 70 metų po mirties. 2026 m. laisvi autoriai, mirę iki 1955 m. imtinai, 2027 m. – iki 1956 m.
 - Vertimas saugomas atskirai, pagal vertėjo mirties metus.
 - GitHub serveriai yra JAV, kur galioja kiti terminai. Todėl B. Sruogos „Dievų miškas“ ir „Milžino paunksmė“ Lietuvoje laisvi, bet čia yra tik nuorodos.
-- Saugomų kūrinių tekstų čia nėra. Yra nuorodos į [antologija.lt](http://antologija.lt/), mokinių e. biblioteką ir [ibiblioteka.lt](https://ibiblioteka.lt/) (reikia skaitytojo pažymėjimo). Kur nuorodos nėra, teisėto atviro šaltinio kol kas nerasta: eik į biblioteką.
+- Saugomų kūrinių tekstų čia nėra. Yra nuorodos į [antologija.lt](http://antologija.lt/), mokinių e. biblioteką ir [ibiblioteka.lt](https://ibiblioteka.lt/) (reikia skaitytojo pažymėjimo). Kai kuriems kūriniams yra LRT spektaklių ir skaitymų įrašai. Kur nuorodos nėra, teisėto atviro šaltinio kol kas nerasta: eik į biblioteką.
+- Stulpelyje „Konspektas“ – nuorodos į [zmoniskai.lt](https://www.zmoniskai.lt/konspektai). Tai komercinė svetainė, jos tekstai čia nekopijuojami.
 
 Tai ne teisinė konsultacija. Radai klaidą – atidaryk „Issue“.
 
