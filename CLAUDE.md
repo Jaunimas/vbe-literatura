@@ -24,6 +24,7 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 | `data/konspektai.json` | Nuorodos į zmoniskai.lt konspektus. Tekstų iš ten nekopijuoti be raštiško svetainės teikėjo leidimo |
 | `data/tekstai.json` | Kas yra `tekstai/` aplanke ir iš kur |
 | `tekstai/` | Laisvi pilni tekstai |
+| `zinios/` | Egzaminų užduotys. PDF dedame tik tuos, kuriuose nėra saugomų kūrinių tekstų, kitiems – nuoroda |
 | `scripts/` | `build.py` generuoja katalogą, `check.py` tikrina teises ir švarumą |
 
 ## Darbai būriui (swarm)

@@ -4,6 +4,7 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 
 - **[KATALOGAS.md](KATALOGAS.md)** – visas sąrašas su statusu ir nuorodomis
 - **[tekstai/](tekstai/)** – pilni laisvi tekstai
+- **[zinios/](zinios/)** – 2002–2026 m. egzaminų užduotys ir nuorodos
 - **[data/](data/)** – tas pats JSON ir CSV formatu
 - **[CLAUDE.md](CLAUDE.md)** – taisyklės ir darbų sąrašas tiems, kas nori prisidėti
 - **[ATSAKOMYBES.md](ATSAKOMYBES.md)** – kas už kuriuos autorius atsakingas
@@ -62,4 +63,4 @@ python3 scripts/check.py   # patikrina, ar viską čia tikrai galima platinti
 
 ## Licencija
 
-Katalogas, duomenys ir skriptai – [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.lt): naudok kaip nori. Tekstai aplanke `tekstai/` yra viešo naudojimo kūriniai.
+Katalogas, duomenys ir skriptai – [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.lt): naudok kaip nori. Tekstai aplanke `tekstai/` yra viešo naudojimo kūriniai. Aplanko `zinios/uzduotys/` failus parengė NŠA, jiems CC0 netaikoma.
