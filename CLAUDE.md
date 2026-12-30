@@ -29,7 +29,7 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 
 ## Darbai būriui (swarm)
 
-**Pirma perskaityk [ATSAKOMYBES.md](ATSAKOMYBES.md): dirbk tik su žmogaus, kuriam dirbi, autoriais. Jei neaišku, ar dirbi Danui, ar Tomui, paklausk.** Kiekvienas punktas nepriklausomas, vienam agentui. Dirbk atskiroje šakoje, atidaryk PR.
+**Pirma perskaityk [ATSAKOMYBES.md](ATSAKOMYBES.md): Tomo autorių neliesk, jei nedirbi Tomui. Nepriskirtus gali imti bet kas.** Kiekvienas punktas nepriklausomas, vienam agentui. Dirbk atskiroje šakoje, atidaryk PR.
 
 1. **Trūkstami laisvi tekstai.** Vikišaltiniuose nėra: Krėvės „Skirgailos“ (liet. 1925 m.), „Skerdžiaus“, „Raganiaus“; Savickio novelių iš „Šventadienio sonetų“ (1922) ir „Ties aukštu sostu“ (1928); Vaižganto „Nebylio“ (1930); Žemaitės „Marčios“, „Petro Kurmelio“, „Topylio“; Binkio „100 pavasarių“ (1923). Visi šie autoriai Lietuvoje laisvi. Rask seno leidimo skenus epaveldas.lt („Nebylys“ ten turėtų būti: antanukas.lt nurodo ePaveldo įrašą C1B0003198051), nuskaityk OCR ir palygink su skenu. antologija.lt pažymi „visos teisės saugomos“, todėl iš ten nekopijuok. Rasti failai, kurių agentas atidaryti negalėjo (atsisiųsk naršykle ir paduok agentui):
    - „Nebylys“: https://www.epaveldas.lt/static/lnb-bucket/C1B0003198051/doc/0005-DBA7E84DBFB2127CE7857B26410163D0.pdf
