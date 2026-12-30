@@ -79,15 +79,17 @@ Išliko: rašytojo ir griežto vertintojo idėja, 4 pastraipos, žodžių biudž
 
 2026-12-30, „DeepSeek“ svetainė, 2026 m. užduotys: A – probleminis klausimas, B – interpretavimas. Po vieną bandymą kiekvienam atvejui, todėl tai patikra, ne statistika.
 
-| Vertintojas | Pirmas v4 juodraštis | Po pataisymų |
+| Vertintojas | Pirmas v4 juodraštis | Antras juodraštis |
 |---|---|---|
 | Įterptos klaidos, kurias rado | 9 iš 10 | 10 iš 10 |
 | Tas pats A rašinys | 67,4 | 62,1 |
 | Tas pats B rašinys | 66,4 | 59,5 |
 
-Juodraštis buvo per švelnus: nerado pakeistos citatos ir neatėmė taškų už nepatvirtintą epizodą. Pataisytas randa, bet ne kiekvieną kartą.
+Juodraštis buvo per švelnus: nerado pakeistos citatos ir neatėmė taškų už nepatvirtintą epizodą. Antrasis rado, bet ne kiekvieną kartą.
 
-Rašytojas po pirmų pataisymų vis dar pakeitė dviejų citatų formas ir vietoj konteksto nurodė tik parašymo vietą ir metus. Dėl to pridėti pavyzdžiai; po šio pakeitimo rašytojas dar neišbandytas. Taip pat neišbandytas A rašinys su nurodytais `KŪRINIAI` ir `ŠALTINIAI`.
+Antrasis rašytojo juodraštis išbandytas tik su B užduotimi: jis pakeitė dviejų citatų formas ir vietoj konteksto nurodė tik parašymo vietą ir metus.
+
+**Šios versijos failai po to dar taisyti ir „DeepSeek“ nebandyti.** Rašytojui pridėti citatų ir konteksto pavyzdžiai, vertintojui – balų riba dėl prieštaravimų ir dvi kalbos taisyklės. Neišbandyta ir tai, ar „DeepSeek“ atsidaro `ŠALTINIAI` nuorodas.
 
 ## Ko tikėtis
 
