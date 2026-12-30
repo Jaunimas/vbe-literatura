@@ -82,7 +82,7 @@ def rask(a):
         if r.get("mires") or r.get("gimes"):
             print(f"Autorius: {r.get('gimes') or '?'}–{r.get('mires') or ''}")
         for v in r.get("vertimas_lt") or []:
-            print(f"Vertė: {v.get('vertejas')} ({v.get('metai')})")
+            print(f"Vertė: {v.get('vertejas')} ({v.get('metai') or 'metai nežinomi'})")
         if a.privalomi:
             continue
         for n in prieiga:
