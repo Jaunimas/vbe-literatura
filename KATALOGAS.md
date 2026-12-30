@@ -1,6 +1,6 @@
 # Katalogas
 
-Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `python3 scripts/build.py`.
+Sugeneruota 2026-12-31 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `python3 scripts/build.py`.
 
 **Kursas**: B – bendrasis, A – išplėstinis. **Teisės** nurodo statusą Lietuvoje. Vertimas saugomas atskirai (vertėjo gyvenimas + 70 metų).
 
