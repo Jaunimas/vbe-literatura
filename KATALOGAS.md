@@ -4,20 +4,20 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 **Kursas**: B – bendrasis, A – išplėstinis. **Teisės** nurodo statusą Lietuvoje. Vertimas saugomas atskirai (vertėjo gyvenimas + 70 metų).
 
-**Nuorodos**: ibiblioteka.lt reikia skaitytojo pažymėjimo; „biblioteka“ reiškia, kad teisėto atviro šaltinio internete nerasta. **Konspektas** veda į zmoniskai.lt (komercinė svetainė: trumpa dalis atvira, išsami – su nemokama paskyra).
+**Nuorodos**: ibiblioteka.lt reikia skaitytojo pažymėjimo; „biblioteka“ reiškia, kad teisėto atviro šaltinio internete nerasta. **Apie autorių** – nemokama Visuotinė lietuvių enciklopedija (VLE); konspektų čia nėra.
 
 ## III gimnazijos klasė
 
 ### Apšvieta
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
-| Kristijonas Donelaitis | Metai | A+B | privalomas | laisvas | [tekstas čia](tekstai/poezija/donelaitis-metai.md) · [antologija.lt](http://antologija.lt/text/kristijonas-donelaitis-metai) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/metai1/) | [1](https://www.zmoniskai.lt/konspektai/k-donelaitis-metai) |
-| Johanas Volfgangas Gėtė | Faustas (ištraukos) | A | privalomas | originalas ir bent vienas vertimas laisvi | [originalas](https://de.wikisource.org/wiki/Faust_-_Der_Trag%C3%B6die_erster_Teil) · [angliškai](https://www.gutenberg.org/ebooks/14591) | [1](https://www.zmoniskai.lt/konspektai/j-v-gete-faustas-1-dalis) |
+| Kristijonas Donelaitis | Metai | A+B | privalomas | laisvas | [tekstas čia](tekstai/poezija/donelaitis-metai.md) · [antologija.lt](http://antologija.lt/text/kristijonas-donelaitis-metai) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/metai1/) | [VLE](https://www.vle.lt/straipsnis/kristijonas-donelaitis/) |
+| Johanas Volfgangas Gėtė | Faustas (ištraukos) | A | privalomas | originalas ir bent vienas vertimas laisvi | [originalas](https://de.wikisource.org/wiki/Faust_-_Der_Trag%C3%B6die_erster_Teil) · [angliškai](https://www.gutenberg.org/ebooks/14591) | [VLE](https://www.vle.lt/straipsnis/johann-wolfgang-goethe/) |
 
 ### Romantizmas
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Antanas Baranauskas | Anykščių šilelis | A+B | privalomas | laisvas | [tekstas čia](tekstai/poezija/baranauskas-anyksciu-silelis.md) · [antologija.lt](http://antologija.lt/text/antanas-baranauskas-anyksciu-silelis) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/C1B0003504049) | [1](https://www.zmoniskai.lt/konspektai/a-baranauskas-anyksciu-silelis) |
 | Maironis | pasirinkti eilėraščiai | A+B | privalomas | laisvas | [tekstas čia](tekstai/poezija/maironis-eilerasciai.md) · [antologija.lt](http://antologija.lt/text/maironis-pavasario-balsai) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/pavasario_balsai/) | [1](https://www.zmoniskai.lt/konspektai/maironis-pavasario-balsai) |
@@ -25,7 +25,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Realizmas
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Jonas Biliūnas | pasirinkti apsakymai (apysaka) | A+B | pasirenkamas iš nurodytų | laisvas | [tekstas čia](tekstai/proza/biliunas-liudna-pasaka.md) · [tekstas čia](tekstai/proza/biliunas-apsakymai.md) · [antologija.lt](http://antologija.lt/text/jonas-biliunas-liudna-pasaka) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/brisiaus_galas1/) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/kliudziau1/) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/laimes_ziburys/) · [ebiblioteka.mkp.emokykla.lt](https://ebiblioteka.mkp.emokykla.lt/kuriniai/kudikystes_sapnai/) | [1](https://www.zmoniskai.lt/konspektai/j-biliunas-apsakymai-rinktiniai-rastai-1946) · [2](https://www.zmoniskai.lt/konspektai/j-biliunas-lazda) · [3](https://www.zmoniskai.lt/konspektai/j-biliunas-liudna-pasaka) |
 | Žemaitė | pasirinkti apsakymai (apysaka) | A+B | pasirenkamas iš nurodytų | laisvas | [tekstas čia](tekstai/proza/zemaite-apsakymai.md) · [antologija.lt](http://antologija.lt/text/zemaite-laime-nutekejimo) | [1](https://www.zmoniskai.lt/konspektai/zemaite-apsakymai-laime-nutekejimo-marti-ir-kt) · [2](https://www.zmoniskai.lt/konspektai/zemaite-marti) · [3](https://www.zmoniskai.lt/konspektai/zemaite-suciuptas-velnias-sutkai-rastai-3-kn-1913) · [4](https://www.zmoniskai.lt/konspektai/zemaite-velnio-vestuves-ir-laidotuves-biciuliai-rastai-4-kn-1914) |
@@ -41,7 +41,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Modernizmas. XX a. pirmoji pusė
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Šatrijos Ragana | Sename dvare | A+B | pasirenkamas iš nurodytų | laisvas | [tekstas čia](tekstai/proza/satrijos-ragana-sename-dvare.md) · [antologija.lt](http://antologija.lt/text/satrijos-ragana-sename-dvare) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/C1B0000963258) | [1](https://www.zmoniskai.lt/konspektai/satrijos-ragana-sename-dvare) |
 | Juozas Tumas-Vaižgantas | Nebylys | A+B | pasirenkamas iš nurodytų | laisvas | [kalbininkas.lt](https://kalbininkas.lt/biblioteka/vaizgantas-nebylys) · [epaveldas.lt](https://www.epaveldas.lt/static/lnb-bucket/C1B0003198051/doc/0005-DBA7E84DBFB2127CE7857B26410163D0.pdf) | [1](https://www.zmoniskai.lt/konspektai/j-tumas-vaizgantas-nebylys) |
@@ -74,7 +74,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### XX a. vidurio katastrofų literatūra
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Bronius Krivickas | pasirinkti eilėraščiai | A+B | pasirenkamas iš nurodytų | laisvas | [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000137184/vakaro-lyrika-jurga-kalvaityte-skaito-broniaus-krivicko-eiles) · [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000141658/vakaro-lyrika-jurga-kalvaityte-skaito-broniaus-krivicko-eiles) · [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000152921/vakaro-lyrika-agne-sabulyte-skaito-broniaus-krivicko-juozo-luksos-daumanto-egliaus-ir-vytenio-eiles) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/C1B0000013143) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/C1BLNB01682B20) | [1](https://www.zmoniskai.lt/konspektai/b-krivickas-eilerasciai-pasirinkti) |
 | Vytautas Mačernis | Vizijos | A+B | pasirenkamas iš nurodytų | laisvas | [tekstas čia](tekstai/poezija/macernis-vizijos.md) · [antologija.lt](http://antologija.lt/text/vytautas-macernis-po-ukanotu-nesinios-dangum) | [1](https://www.zmoniskai.lt/konspektai/v-macernis-vizijos) |
@@ -84,7 +84,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Modernizmas. XX a. antroji pusė
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Antanas Škėma | Balta drobulė | A+B | privalomas | saugomas iki 2031 m. pabaigos | [antologija.lt](http://antologija.lt/text/antanas-skema-balta-drobule) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000810328) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000165119) · [LRT (įrašas)](https://www.lrt.lt/mediateka/video/antanas-skema-balta-drobule) | [1](https://www.zmoniskai.lt/konspektai/a-skema-balta-drobule) |
 | Icchokas Meras | Lygiosios trunka akimirką | A+B | rekomenduojamas | saugomas iki 2084 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000001147368) | [1](https://www.zmoniskai.lt/konspektai/i-meras-lygiosios-trunka-akimirka) |
@@ -115,7 +115,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### Šiuolaikinė lietuvių literatūra (nuo 1988 m.)
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Ričardas Gavelis | Jauno žmogaus memuarai | A | rekomenduojamas | saugomas iki 2072 m. pabaigos | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000000586865) | [1](https://www.zmoniskai.lt/konspektai/r-gavelis-jauno-zmogaus-memuarai) |
 | Leonardas Gutauskas | Vilko dantų karoliai | A | rekomenduojamas | saugomas iki 2091 m. pabaigos | [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000824142/leonardas-gutauskas-vilko-dantu-karoliai-i-dalis) · [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000825134/leonardas-gutauskas-vilko-dantu-karoliai-ii-dalis) · [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000826060/leonardas-gutauskas-vilko-dantu-karoliai-iii-dalis) · [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000827054/leonardas-gutauskas-vilko-dantu-karoliai-iv-dalis) · [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000828140/leonardas-gutauskas-vilko-dantu-karoliai-v-dalis) · [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000829119/leonardas-gutauskas-vilko-dantu-karoliai-vi-dalis) · [LRT (įrašas)](https://www.lrt.lt/radioteka/irasas/2000830132/leonardas-gutauskas-vilko-dantu-karoliai-vii-dalis) | [1](https://www.zmoniskai.lt/konspektai/l-gutauskas-vilko-dantu-karoliai) |
@@ -151,7 +151,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### XX a. vidurio katastrofų refleksija
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Ana Achmatova | Requiem | A+B | rekomenduojamas | saugomas iki 2036 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/a-achmatova-requiem) |
 | Džordžas Orvelas | 1984-ieji | A+B | rekomenduojamas | originalas laisvas, vertimas – atskirai | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS000001142165) · [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/LIBIS-000000192483) · [originalas](https://gutenberg.net.au/ebooks01/0100021.txt) | [1](https://www.zmoniskai.lt/konspektai/dz-orvelas-1984-ieji) |
@@ -164,7 +164,7 @@ Sugeneruota 2026-12-30 iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `pyth
 
 ### XX a. antrosios pusės modernizmas ir postmodernizmas
 
-| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |
+| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių |
 |---|---|---|---|---|---|---|
 | Margaret Atvud | Oriksė ir Griežlys | A+B | rekomenduojamas | saugomas | [ibiblioteka.lt](https://ibiblioteka.lt/metis/publication/C1B0000322701) | [1](https://www.zmoniskai.lt/konspektai/m-atvud-orikse-ir-griezlys) |
 | Umbertas Ekas | Rožės vardas | A+B | rekomenduojamas | saugomas iki 2086 m. pabaigos | biblioteka | [1](https://www.zmoniskai.lt/konspektai/u-ekas-rozes-vardas) |
