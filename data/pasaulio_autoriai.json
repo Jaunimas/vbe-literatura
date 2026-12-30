@@ -381,7 +381,17 @@
   "pirmas_leidimas": 1830,
   "originalo_nuoroda": "https://fr.wikisource.org/wiki/Le_Rouge_et_le_Noir",
   "angliskai_nuoroda": "https://www.gutenberg.org/ebooks/44747",
-  "vertimas_lt": [],
+  "vertimas_lt": [
+   {
+    "vertejas": "Ramutė Ramunienė",
+    "vertejo_mirtis": null,
+    "metai": 1976,
+    "pavadinimas": "Raudona ir juoda",
+    "vertimas_laisvas": false,
+    "saltinis": "https://ibiblioteka.lt/metis/publication/C1B0000074103",
+    "pastaba": "Mirties metai nenustatyti."
+   }
+  ],
   "vertimas_laisvas": false,
   "pastaba": "Lietuviško vertimo vertėjas nenustatytas. Anglų k. vertė H. B. Samuel (1883–1950)."
  },
@@ -1273,7 +1283,17 @@
   "pirmas_leidimas": 1969,
   "originalo_nuoroda": null,
   "angliskai_nuoroda": null,
-  "vertimas_lt": [],
+  "vertimas_lt": [
+   {
+    "vertejas": "Zita Marienė",
+    "vertejo_mirtis": null,
+    "metai": 1995,
+    "pavadinimas": "Prancūzų leitenanto moteris",
+    "vertimas_laisvas": false,
+    "saltinis": "https://rasytojai.lt/rasytojai/mariene-zita/",
+    "pastaba": "Gimė 1949 m.; mirties datos šaltinyje nėra."
+   }
+  ],
   "vertimas_laisvas": false,
   "pastaba": "Lietuviško vertimo vertėjas nenustatytas."
  },
@@ -1432,7 +1452,17 @@
   "pirmas_leidimas": 2017,
   "originalo_nuoroda": null,
   "angliskai_nuoroda": null,
-  "vertimas_lt": [],
+  "vertimas_lt": [
+   {
+    "vertejas": "Vytas Dekšnys",
+    "vertejo_mirtis": null,
+    "metai": 2021,
+    "pavadinimas": "Internatas",
+    "vertimas_laisvas": false,
+    "saltinis": "https://ibiblioteka.lt/metis/publication/LIBIS000000030095",
+    "pastaba": "Mirties metai nenustatyti."
+   }
+  ],
   "vertimas_laisvas": false,
   "pastaba": "Lietuviško vertimo vertėjas nenustatytas. Mirties data nenurodyta: en.wikipedia 2026-12-30 priskiria gyvų asmenų kategorijai. Programoje „eilėraščiai arba „Internatas““."
  },
@@ -1452,7 +1482,17 @@
   "pirmas_leidimas": null,
   "originalo_nuoroda": null,
   "angliskai_nuoroda": null,
-  "vertimas_lt": [],
+  "vertimas_lt": [
+   {
+    "vertejas": "Antanas A. Jonynas",
+    "vertejo_mirtis": null,
+    "metai": 2022,
+    "pavadinimas": "Atmintis, ugnis, deguonis (antologija)",
+    "vertimas_laisvas": false,
+    "saltinis": "https://ibiblioteka.lt/metis/publication/LIBIS000000285299",
+    "pastaba": "Mirties metai nenustatyti."
+   }
+  ],
   "vertimas_laisvas": false,
   "pastaba": "Lietuviško vertimo vertėjas nenustatytas. Mirties data nenurodyta: en.wikipedia 2026-12-30 priskiria gyvų asmenų kategorijai. Programoje „eilėraščiai arba „Internatas““."
  }
