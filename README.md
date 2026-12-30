@@ -8,8 +8,9 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 - **[data/](data/)** – tas pats JSON ir CSV formatu
 - **[CLAUDE.md](CLAUDE.md)** – taisyklės ir darbų sąrašas tiems, kas nori prisidėti
 - **[ATSAKOMYBES.md](ATSAKOMYBES.md)** – kas už kuriuos autorius atsakingas
+- **[LEGAL.md](LEGAL.md)** – naudojimo sąlygos: kas nemokamai, kas moka
 
-Kol kas (2026-12-31): 129 programos įrašų, iš jų 72 su bent viena nuoroda skaityti, žiūrėti ar klausytis ir 124 su konspektu. Aplanke `tekstai/` – 21 failas, apie 287 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
+Kol kas (2026-12-31): 129 programos įrašų, iš jų 77 su bent viena nuoroda skaityti, žiūrėti ar klausytis ir 124 su konspektu. Aplanke `tekstai/` – 22 failai, apie 296 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
 
 ## Kas privaloma
 
@@ -63,4 +64,6 @@ python3 scripts/check.py   # patikrina, ar viską čia tikrai galima platinti
 
 ## Licencija
 
-Katalogas, duomenys ir skriptai – [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.lt): naudok kaip nori. Tekstai aplanke `tekstai/` yra viešo naudojimo kūriniai. Aplanko `zinios/uzduotys/` failus parengė NŠA, jiems CC0 netaikoma.
+Mokytis – nemokamai. Kas iš mūsų medžiagos uždirba arba moko ja remdamasis ir to nepasako mokiniams, moka atlyginimą. Visos sąlygos: **[LEGAL.md](LEGAL.md)**.
+
+Tekstai aplanke `tekstai/` yra viešo naudojimo kūriniai, o `zinios/uzduotys/` failus parengė NŠA, todėl šios sąlygos jiems netaikomos. Versijos iki 2026-12-31 lieka CC0 1.0.

@@ -1349,6 +1349,78 @@
   "pastaba": "LRT rekomenduojamų radijo įrašų sąrašas; „Mano vardas Marytė“, 2 dalys"
  },
  {
+  "autorius": "Kazys Bradūnas",
+  "kurinys": "pasirinkti eilėraščiai",
+  "saltinis": "kalbininkas.lt",
+  "url": "https://kalbininkas.lt/biblioteka/bradunas-eilerasciai",
+  "tipas": "visas tekstas nemokamai",
+  "formatai": [
+   "html"
+  ],
+  "patikrinta": true,
+  "pastaba": "11 eilėraščių. Saugomas kūrinys. Svetainė nurodo, kad skelbia paveldėtojų leidimu: skaityti galima, kopijuoti ar platinti – ne. Atidarytas kūrinio puslapis, atskirų eilėraščių puslapiai netikrinti."
+ },
+ {
+  "autorius": "Justinas Marcinkevičius",
+  "kurinys": "pasirinkti eilėraščiai",
+  "saltinis": "kalbininkas.lt",
+  "url": "https://kalbininkas.lt/biblioteka/marcinkevicius-eilerasciai",
+  "tipas": "visas tekstas nemokamai",
+  "formatai": [
+   "html"
+  ],
+  "patikrinta": true,
+  "pastaba": "10 eilėraščių. Saugomas kūrinys. Svetainė nurodo, kad skelbia paveldėtojų leidimu: skaityti galima, kopijuoti ar platinti – ne. Atidarytas kūrinio puslapis, atskirų eilėraščių puslapiai netikrinti."
+ },
+ {
+  "autorius": "Juozas Tumas-Vaižgantas",
+  "kurinys": "Nebylys",
+  "saltinis": "kalbininkas.lt",
+  "url": "https://kalbininkas.lt/biblioteka/vaizgantas-nebylys",
+  "tipas": "visas tekstas nemokamai",
+  "formatai": [
+   "html"
+  ],
+  "patikrinta": true,
+  "pastaba": "Laisvas kūrinys. Atidarytas kūrinio puslapis su turiniu, skyrių puslapiai netikrinti."
+ },
+ {
+  "autorius": "Juozas Tumas-Vaižgantas",
+  "kurinys": "Nebylys",
+  "saltinis": "epaveldas.lt",
+  "url": "https://www.epaveldas.lt/static/lnb-bucket/C1B0003198051/doc/0005-DBA7E84DBFB2127CE7857B26410163D0.pdf",
+  "tipas": "visas tekstas nemokamai",
+  "formatai": [
+   "pdf"
+  ],
+  "patikrinta": false,
+  "pastaba": "1995 m. „Vagos“ leidimas. Nuoroda iš kalbininkas.lt, failo atidaryti nepavyko."
+ },
+ {
+  "autorius": "Kazys Binkis",
+  "kurinys": "Generalinė repeticija",
+  "saltinis": "kalbininkas.lt",
+  "url": "https://kalbininkas.lt/biblioteka/binkis-generaline-repeticija",
+  "tipas": "visas tekstas nemokamai",
+  "formatai": [
+   "html"
+  ],
+  "patikrinta": true,
+  "pastaba": "Laisvas kūrinys. Atidarytas kūrinio puslapis su turiniu ir prologas."
+ },
+ {
+  "autorius": "Kazys Binkis",
+  "kurinys": "Generalinė repeticija",
+  "saltinis": "epaveldas.lt",
+  "url": "https://www.epaveldas.lt/static/lnb-bucket/C1B0002915723/doc/0006-C35E81BB72ABDFC98DD8533CB97E5E4B.txt",
+  "tipas": "visas tekstas nemokamai",
+  "formatai": [
+   "txt"
+  ],
+  "patikrinta": false,
+  "pastaba": "Nuoroda iš kalbininkas.lt, failo atidaryti nepavyko."
+ },
+ {
   "autorius": "Bohumilas Hrabalas",
   "kurinys": "pasirinkti apsakymai arba apysaka",
   "saltinis": "LRT",

@@ -246,6 +246,22 @@
   "pastaba": ""
  },
  {
+  "file": "tekstai/poezija/macernis-metu-sonetai.md",
+  "autorius": "Vytautas Mačernis",
+  "kurinys": "Metai (sonetai)",
+  "atitinka": [
+   "Metai (pasirinkti eilėraščiai)"
+  ],
+  "saltiniai": [
+   "https://lt.wikisource.org/wiki/Rudens_sonetai",
+   "https://lt.wikisource.org/wiki/Žiemos_sonetai",
+   "https://lt.wikisource.org/wiki/Pavasario_sonetai",
+   "https://lt.wikisource.org/wiki/Vasaros_sonetai"
+  ],
+  "zodziu": 6268,
+  "pastaba": "Visi 81 sonetas; be tarpų tarp strofų"
+ },
+ {
   "file": "tekstai/poezija/mickevicius-grazina.md",
   "autorius": "Adomas Mickevičius",
   "kurinys": "Gražina (vertė Jonas Žilius)",
