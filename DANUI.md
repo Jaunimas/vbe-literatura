@@ -6,7 +6,8 @@ Būklė 2026-12-31, patikrinta pagal `main` pakeitimą `8a52a70`.
 
 - zmoniskai.lt konspektų **teksto repozitorijoje nėra**. Yra tik nuorodos.
 - Tomas nusprendė tų konspektų nenaudoti. Vietoj jų rašome savus arba dedame nuorodas į kitus teisėtus šaltinius.
-- Tomo autorių konspektai keliami į naują aplanką [konspektai/](konspektai/).
+- Tomo autorių konspektai yra naujame aplanke [konspektai/](konspektai/): 41 kūrinys. 8 parašyti iš teksto, 33 – pagal šaltinius.
+- Poetams, esė ir Radzevičiaus, Apučio, Hrabalo apsakymams konspektų nerašėme: kūriniai pasirenkami mokykloje. Jiems skirtos nuorodos „Kur skaityti“.
 - Iš tavęs reikia dviejų dalykų: konspektų nepriskirtai daliai ir sprendimo dėl esamų zmoniskai.lt nuorodų.
 
 ## Ką radome
