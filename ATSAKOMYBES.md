@@ -5,7 +5,7 @@ Padalyta pagal autorių. Tomas atsako už savo dalį, kita dalis nepriskirta. Ki
 | | Nepriskirta | Tomas |
 |---|:-:|:-:|
 | Privalomi įrašai | 5 | 5 |
-| Įrašai be teisėtos nuorodos | 24 | 28 |
+| Įrašai be teisėtos nuorodos | 24 | 2 |
 | Iš viso įrašų | 65 | 64 |
 
 ## Bendri darbai
@@ -35,62 +35,62 @@ Padalyta pagal autorių. Tomas atsako už savo dalį, kita dalis nepriskirta. Ki
 | [ ] | Balys Sruoga | Dievų miškas | IV | privalomas |  |
 | [ ] | Jonas Aistis | pasirinkti eilėraščiai | III | pasirenkamas iš nurodytų |  |
 | [ ] | Henrikas Radauskas | pasirinkti eilėraščiai | III | pasirenkamas iš nurodytų |  |
-| [ ] | Bronius Krivickas | pasirinkti eilėraščiai | IV | pasirenkamas iš nurodytų | taip |
+| [ ] | Bronius Krivickas | pasirinkti eilėraščiai | IV | pasirenkamas iš nurodytų |  |
 | [ ] | Antanas Škėma | Balta drobulė | IV | privalomas |  |
 | [ ] | Antanas Škėma | Ataraxia | IV | rekomenduojamas | taip |
 | [ ] | Icchokas Meras | Lygiosios trunka akimirką | IV | rekomenduojamas |  |
-| [ ] | Romualdas Granauskas | pasirinkti apsakymai | IV | rekomenduojamas | taip |
+| [ ] | Romualdas Granauskas | pasirinkti apsakymai | IV | rekomenduojamas |  |
 | [ ] | Romualdas Granauskas | Jaučio aukojimas | IV | rekomenduojamas |  |
 | [ ] | Bronius Radzevičius | pasirinkti apsakymai | IV | rekomenduojamas |  |
-| [ ] | Juozas Aputis | pasirinkti apsakymai | IV | rekomenduojamas | taip |
-| [ ] | Birutė Pūkelevičiūtė | Aštuoni lapai | IV | rekomenduojamas | taip |
+| [ ] | Juozas Aputis | pasirinkti apsakymai | IV | rekomenduojamas |  |
+| [ ] | Birutė Pūkelevičiūtė | Aštuoni lapai | IV | rekomenduojamas |  |
 | [ ] | Janina Degutytė | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
-| [ ] | Nijolė Miliauskaitė | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
+| [ ] | Nijolė Miliauskaitė | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
 | [ ] | Algimantas Mackus | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
 | [ ] | Marcelijus Martinaitis | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
 | [ ] | Marcelijus Martinaitis | pasirinkta esė | IV | rekomenduojamas |  |
-| [ ] | Liūnė Sutema | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
-| [ ] | Tomas Venclova | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
+| [ ] | Liūnė Sutema | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
+| [ ] | Tomas Venclova | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
 | [ ] | Tomas Venclova | pasirinktos esė | IV | rekomenduojamas |  |
 | [ ] | Juozas Grušas | Herkus Mantas | IV | rekomenduojamas |  |
-| [ ] | Leonardas Gutauskas | Vilko dantų karoliai | IV | rekomenduojamas | taip |
-| [ ] | Danutė Kalinauskaitė | Niekada nežinai (pasirinkti apsakymai) | IV | rekomenduojamas | taip |
+| [ ] | Leonardas Gutauskas | Vilko dantų karoliai | IV | rekomenduojamas |  |
+| [ ] | Danutė Kalinauskaitė | Niekada nežinai (pasirinkti apsakymai) | IV | rekomenduojamas |  |
 | [ ] | Rimantas Kmita | Pietinia kronikas | IV | rekomenduojamas |  |
 | [ ] | Kristina Sabaliauskaitė | Silva rerum | IV | rekomenduojamas |  |
-| [ ] | Daiva Čepauskaitė | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
-| [ ] | Donaldas Kajokas | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
+| [ ] | Daiva Čepauskaitė | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
+| [ ] | Donaldas Kajokas | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
 | [ ] | Aidas Marčėnas | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
-| [ ] | Giedrė Kazlauskaitė | pasirinkti eilėraščiai | IV | rekomenduojamas | taip |
-| [ ] | Laura Sintija Černiauskaitė | Liučė čiuožia | IV | rekomenduojamas | taip |
-| [ ] | Leonidas Donskis | pasirinktos esė | IV | rekomenduojamas | taip |
-| [ ] | Paulina Pukytė | pasirinktos esė | IV | rekomenduojamas | taip |
+| [ ] | Giedrė Kazlauskaitė | pasirinkti eilėraščiai | IV | rekomenduojamas |  |
+| [ ] | Laura Sintija Černiauskaitė | Liučė čiuožia | IV | rekomenduojamas |  |
+| [ ] | Leonidas Donskis | pasirinktos esė | IV | rekomenduojamas |  |
+| [ ] | Paulina Pukytė | pasirinktos esė | IV | rekomenduojamas |  |
 | [ ] | Onorė de Balzakas | Šagrenės oda | III | rekomenduojamas |  |
 | [ ] | Fiodoras Dostojevskis | Nusikaltimas ir bausmė | III | rekomenduojamas |  |
-| [ ] | Ernestas Hemingvėjus | Atsisveikinimas su ginklais | III | rekomenduojamas | taip |
+| [ ] | Ernestas Hemingvėjus | Atsisveikinimas su ginklais | III | rekomenduojamas |  |
 | [ ] | Gi de Mopasanas | pasirinktos novelės | III | rekomenduojamas |  |
 | [ ] | Johanas Volfgangas Gėtė | Faustas (ištraukos) | III | privalomas |  |
 | [ ] | Gustavas Floberas | Ponia Bovari | III | rekomenduojamas |  |
 | [ ] | Stendalis | Raudona ir juoda | III | rekomenduojamas |  |
 | [ ] | Michailas Bulgakovas | Meistras ir Margarita | III | rekomenduojamas |  |
-| [ ] | Viljamas Folkneris | Triukšmas ir įniršis | III | rekomenduojamas | taip |
+| [ ] | Viljamas Folkneris | Triukšmas ir įniršis | III | rekomenduojamas |  |
 | [ ] | Hermanas Hesė | Stepių vilkas | III | rekomenduojamas |  |
-| [ ] | Alberas Kamiu | Maras | III | rekomenduojamas | taip |
+| [ ] | Alberas Kamiu | Maras | III | rekomenduojamas |  |
 | [ ] | Alberas Kamiu | Svetimas | III | rekomenduojamas |  |
 | [ ] | Moišė Kulbakas | Vilnius | III | rekomenduojamas |  |
 | [ ] | Judžinas O’Nilas | Elektrai skirta gedėti | III | rekomenduojamas |  |
-| [ ] | Margaret Atvud | Oriksė ir Griežlys | IV | rekomenduojamas | taip |
-| [ ] | Bohumilas Hrabalas | pasirinkti apsakymai arba apysaka | IV | rekomenduojamas | taip |
+| [ ] | Margaret Atvud | Oriksė ir Griežlys | IV | rekomenduojamas |  |
+| [ ] | Bohumilas Hrabalas | pasirinkti apsakymai arba apysaka | IV | rekomenduojamas |  |
 | [ ] | Džordžas Orvelas | 1984-ieji | IV | rekomenduojamas |  |
-| [ ] | Vislava Šymborska | eilėraščiai | IV | rekomenduojamas | taip |
+| [ ] | Vislava Šymborska | eilėraščiai | IV | rekomenduojamas |  |
 | [ ] | Svetlana Aleksijevič | Karo veidas nemoteriškas | IV | rekomenduojamas |  |
-| [ ] | Aleksandras Solženicynas | Gulago archipelagas (ištraukos) | IV | rekomenduojamas | taip |
+| [ ] | Aleksandras Solženicynas | Gulago archipelagas (ištraukos) | IV | rekomenduojamas |  |
 | [ ] | Samuelis Beketas | Belaukiant Godo | IV | rekomenduojamas | taip |
 | [ ] | Chorchė Luisas Borchesas | Smėlio knyga | IV | rekomenduojamas |  |
-| [ ] | Džonas Faulzas | Prancūzų leitenanto moteris | IV | rekomenduojamas | taip |
-| [ ] | Milanas Kundera | Nepakeliama būties lengvybė | IV | rekomenduojamas | taip |
+| [ ] | Džonas Faulzas | Prancūzų leitenanto moteris | IV | rekomenduojamas |  |
+| [ ] | Milanas Kundera | Nepakeliama būties lengvybė | IV | rekomenduojamas |  |
 | [ ] | Gabrielis Garsija Markesas | Šimtas metų vienatvės | IV | rekomenduojamas |  |
-| [ ] | Serhijus Žadanas | Internatas | IV | rekomenduojamas | taip |
-| [ ] | Serhijus Žadanas | eilėraščiai | IV | rekomenduojamas | taip |
+| [ ] | Serhijus Žadanas | Internatas | IV | rekomenduojamas |  |
+| [ ] | Serhijus Žadanas | eilėraščiai | IV | rekomenduojamas |  |
 
 ## Nepriskirta
 

@@ -1,6 +1,6 @@
 # Savi konspektai
 
-Čia dedame tik savo pačių parašytus konspektus. zmoniskai.lt konspektų tekstų nekopijuojame, neperfrazuojame ir rašydami jų neatidarome.
+Čia dedame tik savo pačių parašytus konspektus. Kitų svetainių konspektų nekopijuojame, neperfrazuojame ir rašydami jų neatidarome.
 
 ## Taisyklės
 

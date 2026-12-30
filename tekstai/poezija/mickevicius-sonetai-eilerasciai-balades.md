@@ -11,16 +11,7 @@ gimes: 1798
 mires: 1855
 pirmas_leidimas: "vertimo leidimas nurodytas prie kiekvieno kūrinio (1837–1909)"
 be_strofu_tarpu:
-  - "Akermano tyrai"
-  - "Marių tyla"
-  - "Bachčisarajus naktį"
-  - "Haremo kapinės"
-  - "Alušta naktį"
-  - "Čatirdagas"
-  - "Kelias ties Čufut-Kalės pakriaušiu"
-  - "Balaklavos pilies griuvėsiai"
   - "Baltas karžygys"
-  - "Trins Budrisaj"
 saltinis:
   - "https://lt.wikisource.org/wiki/Akermano_tyrai"
   - "https://lt.wikisource.org/wiki/Marių_tyla"
@@ -61,13 +52,16 @@ gauta: 2026-12-30
 Vežimas po žalumą braidžioja kaip luotas:  
 Per banguojančias pievas, žiedais vainikuotas,  
 Irstaus tarp koralinių salučių bužano .  
+
 Jau blysta oras, niekur kelio nei kurhano ;  
 Stebiuos dangun : ten svinda debesys auksuotas,  
 Ten žvėrinės išaušęs vyzdis spinduliuotas…  
 Tai blizga Dniestras, kyla lempa Akermano!  
+
 Stokim!… Kaip tylu!… Gervės, girdžiu, oru plaukia.  
 Jų nepasiektų smarkios sakalinės akys;  
 Girdžiu, kur ant žolelės supasi plaštakis,  
+
 Kur žaltys slidžiakrūtis per žolyną braukia…  
 Pratįso mano klausas , ar nepasikakys  
 Gandų iš Lietuvos… Važiuokim, nieks nešaukia!
@@ -80,13 +74,16 @@ Paviljono kasnykas vos krustels nuo vėjo,
 Lėtai vandens skaisčioji kvėpuoja krūtinė:  
 Lyg svajojanti laimę jauna žieduotinė,  
 Pabunda atsidusti, vėl akis sudėjo.  
+
 Burės tarsi paparčiai, kad kovą laimėjo.  
 Snaudžia ant nuogų karčių; laivo apatinė  
 Palengvėl supas, lyg kad prikalta grandine;  
 Nurimo marininkai, minia suklegėjo.  
+
 O mare! Tarp linksmųjų tavo sutvėrimų  
 Polipas dugne miega, kada dangus graudžia,  
 O kad marė nurimsta, jis ilgžasčius skleidžia.  
+
 Mintie! Tavo gilybėj hidra atminimų  
 Miega, kuomet nelaimių audros žmogų skaudžia,  
 O kad širdis nurimus, nagus jon suleidžia…
@@ -198,13 +195,16 @@ Skirstosi iš džamijų dievuotųjų minia,
 Izano aidas dingsta pavakarį tylų;  
 Paraudo susigėdus aušra nuo šviesylų,  
 Gaisus nakties karalius kopia į gūžynę.  
+
 Jau žibintuvai žvykso po dangaus tuštynę;  
 Tarp jųjų plūkuriuoja vienas debesylų,  
 Kaip snaudžianti didžgulbė po ežerą vylų,  
 Jos sparnai paauksuoti, krūtis sidabrinė.  
+
 Čia kipariso ūksmės ir menaro tįso,  
 Toliaus aplink granitų milžinai juoduoja,  
 Lyg šeitonai susėdę divone Ebliso  
+
 Po tamsumos pamarške; kartais sužaibuoja  
 Kibirkštis ant viršūnės, ir vytim Fariso  
 Miegantį dangaus mėlį švyst-švyst sidabruoja.
@@ -240,13 +240,16 @@ Mirza keleiviui
 Imta Allaho skobniui. Čia perlės rytinės,  
 Laimės jūroj pagautos, nūn rojaus imtinės,  
 Prieglobstyj amžinatvės, ilsis ant kapyno.  
+
 Jas visos malonybės apleido laikinės;  
 Tiktai šaltas turbonas žvilga ties gėlyno,  
 Lyg šešėlių bunčiukasir ant akmens gryno  
 Raidės, giauro išdrožtos, tebspinkso vardinės.  
+
 O jūs, Edeno rožės! Pas tyrąją srovę  
 Po drovos lapais dienos jūsų pražydėjo,  
 Amžinai prieš netikių užslėptos daugovę.  
+
 Nūn žvilgys svetimžemio teršia tą vietovę…  
 Atleisk, Pranaše didis! Jis vienas žiūrėjo  
 Iš kitataučių verkdams į mūsų senovę.
@@ -303,13 +306,16 @@ Siaučia vėjai ir karštis į vakarą skęsta;
 Ant Čatirdago leidžias pasaulių švietėja,  
 Trūksta, škarlato sroves palieja ir gęsta;  
 O bastus keliauninkas klausos, žvalginėja.  
+
 Jau kalnai juosta, daubos tamsybėse bręsta,  
 Šaltiniai tarp žolynų kugžda-sriuvinėja;  
 Gėlių kvapsniai prabilę, it muzika klęsta —  
 Širdin slaptingai kalba, girdo nelytėję.  
+
 Užmiegu po tamsumo sparnu ir tylumo:  
 Tvykst, meteoro žaibas! Pasaulis nušvinta,  
 Dangus, žemė ir kalnai auksu nutapinta!  
+
 Saulėtekio naktuže, pilnoji gražumo!  
 Ant susnūdusių vokų vos miegas užkrinta,  
 Vėl akies kibirkštimi keli prie mielumo.
@@ -323,13 +329,16 @@ Drebėdams musulmonas tau pėdas bučiuoja,
 Kryminio laivo stiebe, didis Čatirdage!  
 Pasaulio minarete! Kalnų Padišache!  
 Tu aukščiausias viršūnes pamušęs po koja,  
+
 Lyg Gabrielius, kurs rūmą Edeno daboja,  
 Sėdi prie dangaus vartų; iš baimės patrakę  
 Janičarai — grausmingi debesiai prarakę —  
 Tau skraistę ir turboną žaibais adiniuoja.  
+
 Mums ar kaitina saulė arba miglos temia,  
 Ar žiogai javus kerta, ar giauras mus tremia,  
 Čatirdage, tu kurčias ant mūsų kentimų,  
+
 Tarp dangaus ir pasaulio lyg drogmanstvėrimų,  
 Paklojęs visą gamtą — gyviją ir žemę,  
 Vien beklausai, ką Allahs kalba prigimimui.
@@ -362,18 +371,23 @@ Mindama mano ženklus ar bent mane mini?…
 
 Mirza ir Keleivis  
 MIRZA  
+
 Pasimelsk, leisk pavadį, užsigrįžk, varguoli;  
 Čia jojikas arklio kojoms skiria savo protą.  
 Bingus arklys! Matai, kaip žvalgo skrodės plotą?  
 Klaupia, kilst! Išsitiesęs davė ton-pus šuolį,  
+
 Ir kabo. — Nežiūrėk ten! Tenai vyzdžio puolį  
 Neatmuš Al-Kairo versmakė giedrota;  
 Ir ranka ten nerodyk, ranka neplunksnota;  
 Ir minties ten neleiski, nes bedugnės guoly  
+
 Kaip inkaras iš valties metamas in gylę,  
 Perkūnu kris, bet marių gelmės niškakėjęs,  
 Vaitį apvers ir stačiai nugrumzdės į žiotis.  
+
 KELEIVIS  
+
 Mirza, aš dirstelėjau! Per pasaulio skylę  
 Mačiau… miręs apreikšiu, ką esmi regėjęs —  
 Žmonių kalba negali tatai išgiedoti.
@@ -410,13 +424,16 @@ Ne — tai sudiev! Jau žmogus čia nesivadinsi.
 Puošė tave ir gynė, Kryme nedėkingas!  
 Dabar kiurkso ant kalnų lyg didžiulės kiaušės ;  
 Juose kirminas bręsta bei žmogus nuodingas.  
+
 Lipkime ant bokštelio. Štai spokso išaušęs  
 Raštas ant erbo; vardas gal rykio grausmingas,  
 Kurs baugino kariją, nūnai pasišiaušęs,  
 Vynlapiu apsigaubęs lyg vabzdys niekingas.  
+
 Čionai kaldavo graikas atenišką dabą.  
 Čia italas mongolams geležis atmėtė,  
 Ir mekkietisnamazą būdavo nyniuoja.  
+
 Šiandien kovai joudsparniai skrieja apie grabą,  
 Lyg pilyj, kurią maras visiškai išvėtė,  
 Vėluvos gedulingos bokštuos plevėsuoja.
@@ -850,72 +867,95 @@ BALLADA LIETUWISZKA
 Senis Budris, trys sunus jaunikus,  
 Dykczus kajpo pac Lietuwinikus,  
 Wadin aut kima, yr saka:  
+
 Yszweskiet sawa bierus žyrgielus,  
 Susytajsikiet tima balnelus ,  
 Asztrinkiet szobles yr kardes.  
+
 Bet man jau Wylniuj žmones kalbieje.  
 Jog trubis dydej patys girdieje,  
 Wajna ant trys szales swieta;  
+
 Olgierdas puls yi Moskolu žemys,  
 Skirgiełas Lankus turies užleniys,  
 O dykc Kiejstutas Križiokus.  
+
 Juos esat twyrty, swejki wiriszkiej,  
 Ejkiet słužity sawa tiewyszkiej,  
 Padies jums Letuwos diewaj.  
+
 Asz pacaj szin meta ne wažiosu,  
 Tik wažiujeutims rodą paduosu.  
 Trins esat, trys turėt‘ kielus:  
+
 Su Olgierdu ysz mana suuielu,  
 Winc tegul bieg Moskolijos kielu,  
 Yi miesta Nowogarady.  
+
 Gaus ten pujkiuju skurun sabalu,  
 Yr szwiesiuju sydabra skarialu,  
 Kupcziu pyningun kajp lada.  
+
 Ant Wokicziu ir kielis antroja,  
 Su dykcziu Kiejstutu tegul joja,  
 Musz Križioka szunis broly.  
+
 Kajp smelcziun ten gintaru giełtuju,  
 Ras yr sukniu dydelej brangiuju,  
 Kunigun dejmonta rubos.  
+
 Kielis treczia mana bernužely,  
 Ira už Nemona wandinely.  
 Błogas ten ras padarines:  
+
 Usztaj yszsyrinkty sau galesies,  
 Giaras szobles, parmas yr klyfesies  
 Diel manies parwesz sunieny.  
+
 Bet už wysuju žemiun mergieles  
 Skajstesnes ira Lenku dukrieles  
 Smagies kajp jaunas kateles.  
+
 Jun už sniegą baltesni wejdely,  
 Juoda kajpo warnis bł‎akstienely,  
 Akies žyb’ kaj dwy žvvajzdeles.  
+
 Ysz ten yr asz tolinga metumy,  
 Kad buwau pacaj jaunu žmogumy,  
 Lenky sau parwedžiau paty.  
+
 O kad asz dabar esu naszlelys,  
 Mana brangioy gul’ po žemelys,  
 Par amžiu jen mynawoju.  
+
 Tokies rodąs Lietuwys kalbieje,  
 Kad sunus sawa ł‎auku lidieje:  
 Anyi ant wajnos yszjoje.  
+
 Pareje rudun, žiema sugrinža,  
 O sunelys ne winc ne pagrinža,  
 Gal neprietelej užmusza.  
+
 Par biaurus sniegus, pusnes kieluje,  
 Parjo bernelys , žyrgas puszkuje,  
 Po burkos dydely tura.  
+
 „Kati tury? musiet ira kubył‎aj,  
 Kubył‎unse Maskolu pyningaj?“  
 — „Ne, taj Lenky sunieny.“  
+
 Par biaurus sniegus, pusnes kieluje,  
 Parjo bernelys, žyrgas puszkuje,  
 Po burkas dydely tura.  
+
 „Musiet kubył‎s Wokicziu bajoru,  
 O tas kubył‎as pył‎nas gintoru?“  
 — „Ne, taj Lenky sunieny.“  
+
 Par biaurus sniegus, pusnes kieluje,  
 Parjo bernelys, žyrgas puszkuje,  
 Po burkas dydely tura.  
+
 Bet pakol neszta jemy rodity,  
 Senis Budris jau liepe praszity,  
 Sweczius ant treczios weselys.
