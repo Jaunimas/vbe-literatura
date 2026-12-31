@@ -15,6 +15,7 @@ Septynių Buendijų kartų istorija Makondo miestelyje. Stebuklai čia kasdieni�
 
 - Išleista 1967 m., vienas svarbiausių magiškojo realizmo kūrinių.
 - Už mito matyti Lotynų Amerikos istorija: pilietiniai karai, užsienio kompanijos, streikų šaudymas.
+- Autorius (1927–2014) 1982 m. gavo Nobelio premiją. Lietuviškai romanas išleistas 1972 m.
 
 ## Siužetas
 
@@ -35,6 +36,11 @@ Chosė Arkadijus Buendija ir Ursula įkuria Makondą. Čigonas Melkiadas atveža
 - **Atmintis ir užmarštis.** Pamirštas nusikaltimas pakartojamas.
 - **Istorijos smurtas.**
 - **Likimas ir laisvė.**
+
+## Kaip skaito kiti
+
+- VLE Makondą laiko visos Lotynų Amerikos simboliu.
+- Romane susilieja politika ir kasdienybė, legendos ir faktai, Biblijos siužetai.
 
 ## Raiška
 
@@ -57,3 +63,4 @@ Chosė Arkadijus Buendija ir Ursula įkuria Makondą. Čigonas Melkiadas atveža
 ## Šaltiniai
 
 - [Wikipedia: One Hundred Years of Solitude](https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude)
+- [VLE: Gabrielis García Márquezas](https://www.vle.lt/straipsnis/gabriel-garcia-marquez/)

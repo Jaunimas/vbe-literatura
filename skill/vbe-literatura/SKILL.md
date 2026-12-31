@@ -1,6 +1,6 @@
 ---
 name: vbe-literatura
-description: Lietuvių kalbos ir literatūros VBE (brandos egzamino) pagalbininkas A ir B kursui. Įvertina mokinio rašinį pagal 2026 m. NŠA kriterijus (balas iš 70, klaidos su citatomis, ką taisyti pirmiausia), parašo pavyzdinį rašinį (teksto interpretavimą arba probleminį klausimą), patikrina citatas ir žodžių skaičių, randa programos kūrinius, teisėtas nuorodas, konspektus ir egzaminų užduotis. Naudok visada, kai minimas VBE, lietuvių egzaminas, rašinys, interpretacija, probleminis klausimas, programos autorius ar kūrinys (Donelaitis, Maironis, Sruoga, Škėma ir kt.), net jei prašoma tik „patikrink mano rašinį“. Also use for grading or writing Lithuanian school-leaving exam (VBE) literature essays.
+description: Lietuvių kalbos ir literatūros VBE (brandos egzamino) pagalbininkas A ir B kursui. Įvertina mokinio rašinį pagal 2026 m. NŠA kriterijus (balas iš 70, klaidos su citatomis, ką taisyti pirmiausia), pataria, kaip rašyti gerą rašinį ir kokių žodžių vengti, parašo pavyzdinį rašinį (teksto interpretavimą arba probleminį klausimą), patikrina citatas ir žodžių skaičių, randa programos kūrinius, teisėtas nuorodas, konspektus ir egzaminų užduotis. Naudok visada, kai minimas VBE, lietuvių egzaminas, rašinys, interpretacija, probleminis klausimas, programos autorius ar kūrinys (Donelaitis, Maironis, Sruoga, Škėma ir kt.), net jei prašoma tik „patikrink mano rašinį“. Also use for grading or writing Lithuanian school-leaving exam (VBE) literature essays.
 ---
 
 # VBE literatūra
@@ -13,6 +13,8 @@ Viskas čia paimta iš atviros repozitorijos https://github.com/danassidlauskas2
 |---|---|
 | Įvertinti ar patikrinti rašinį | Perskaityk `references/vertinti.md` ir `references/kriterijai.md` |
 | Parašyti ar pataisyti rašinį | Perskaityk `references/rasyti.md` ir `references/rasytojo-taisykles.md` |
+| Patarimai, kaip rašyti, planuoti, tikrinti ir ruoštis | `references/geras-rasinys.md` |
+| Kokių žodžių vengti, kodėl ir kuo keisti | `references/vengtini-zodziai.md` |
 | Kūrinys, autorius, kas privaloma, kur skaityti | `python3 scripts/vbe.py rask "Škėma"` |
 | Konspektas, pasiruošimas kūriniui | `references/konspektai/`; jei ten nėra – kūrinio tekstas arba nuorodos iš `rask` |
 | Egzamino užduotis treniruotei | `references/uzduotys.md` |
@@ -31,7 +33,7 @@ Prie kiekvienos užduoties turi būti A (išplėstinis) arba B (bendrasis): skir
 python3 scripts/vbe.py rask "Balta drobulė"        # statusas, teisės, nuorodos, konspektas, tekstas
 python3 scripts/vbe.py rask --privalomi B          # privalomi kurso kūriniai
 python3 scripts/vbe.py tekstas "Užmigo žemė"       # laisvas eilėraštis ar skyrius; jei tokio nėra – kuriuose kūriniuose yra šis žodis
-python3 scripts/vbe.py tikrink rasinys.txt --kursas A                       # apimtis ir įtartinos vietos
+python3 scripts/vbe.py tikrink rasinys.txt --kursas A                       # apimtis, įtartinos vietos, klišės
 python3 scripts/vbe.py citatos rasinys.txt --tekstas uzduotis.txt --tekstai # citatos žodis po žodžio
 python3 scripts/vbe.py balai --kursas A --turinys 4,5,3,2 --klaidos gr=2,rs=0,v=3,st=1 --zodziai 487
 ```

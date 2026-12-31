@@ -15,6 +15,7 @@ Amerikietis Frederikas Henris Pirmajame pasauliniame kare tarnauja italų sanita
 
 - Išleista 1929 m., penkios knygos. Remiamasi autoriaus patirtimi Italijos fronte.
 - „Prarastosios kartos“ romanas: karas atėmė tikėjimą dideliais žodžiais.
+- Autorius (1899–1961) Italijos ir Austrijos fronte pats buvo sužeistas. 1954 m. Nobelio premija. Lietuviškai romanas išleistas 1962 m.
 
 ## Siužetas
 
@@ -33,6 +34,11 @@ Henris susipažįsta su britų slauge Ketrina Barkli, iš pradžių žaisdamas m
 - **Meilė kaip prieglobstis.** Laikinas.
 - **Pabėgimas ar išdavystė?**
 - **Mirties atsitiktinumas.**
+
+## Kaip skaito kiti
+
+- VLE romaną vadina antimilitaristiniu.
+- Stilius siejamas su ledkalnio principu: tekste matoma tik maža dalis, jausmas nutylimas. Todėl lakoniški dialogai rašinyje yra argumentas, ne tik puošmena.
 
 ## Raiška
 
@@ -55,3 +61,4 @@ Henris susipažįsta su britų slauge Ketrina Barkli, iš pradžių žaisdamas m
 ## Šaltiniai
 
 - [Wikipedia: A Farewell to Arms](https://en.wikipedia.org/wiki/A_Farewell_to_Arms)
+- [VLE: Ernestas Hemingway’us](https://www.vle.lt/straipsnis/ernest-hemingway/)

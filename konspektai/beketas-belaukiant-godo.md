@@ -16,6 +16,7 @@ Du valkatos prie medžio laukia Godo, kuris neateina. Kitą dieną laukia vėl. 
 - Parašyta 1948–1949 m., išleista 1952 m., premjera Paryžiuje 1953 m.
 - Absurdo teatras: po karo prarastas tikėjimas prasminga pasaulio tvarka.
 - Autorius nepatvirtino, kad Godo yra Dievas.
+- Žanras – tragikomedija, todėl juokas čia ne mažiau svarbus už neviltį. Autorius (1906–1989) 1969 m. gavo Nobelio premiją.
 
 ## Siužetas
 
@@ -39,6 +40,10 @@ Du valkatos prie medžio laukia Godo, kuris neateina. Kitą dieną laukia vėl. 
 - **Laisvė.** Niekas nelaiko, bet jie neišeina.
 - **Valdžia ir pavergimas.**
 
+## Kaip skaito kiti
+
+- VLE pjesę laiko reikšmingiausia absurdo drama: joje rodoma rutina, beprasmybė ir tuščios viltys.
+
 ## Raiška
 
 - Tragikomedija: klounada ir neviltis.
@@ -60,3 +65,4 @@ Du valkatos prie medžio laukia Godo, kuris neateina. Kitą dieną laukia vėl. 
 ## Šaltiniai
 
 - [Wikipedia: Waiting for Godot](https://en.wikipedia.org/wiki/Waiting_for_Godot)
+- [VLE: Samuelis Beckettas](https://www.vle.lt/straipsnis/samuel-beckett/)

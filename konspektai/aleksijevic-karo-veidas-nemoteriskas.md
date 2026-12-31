@@ -16,6 +16,7 @@ Dokumentinė knyga iš sovietinės armijos moterų pasakojimų apie Antrąjį pa
 - Aleksijevič – baltarusių rašytoja, 2015 m. Nobelio premijos laureatė.
 - Pokalbiai daugiausia vyko 9-ojo dešimtmečio pradžioje. Sovietinė cenzūra reikalavo herojiškos, o ne tikros karo istorijos.
 - Vėlesni leidimai papildyti anksčiau išbraukta medžiaga.
+- Knyga išleista 1985 m., lietuviškai – 2017 ir 2020 m. Autorė (g. 1948) 1976–1984 m. dirbo žurnale „Neman“.
 
 ## Sandara
 
@@ -34,6 +35,10 @@ Ištisinio siužeto nėra. Knygą sudaro daug monologų: snaiperių, medikių, z
 - **Oficiali ir asmeninė tiesa.**
 - **Tylėjimas ir trauma.**
 
+## Kaip skaito kiti
+
+- VLE knygą vadina dokumentine proza, pagrįsta tiesioginiais liudijimais. Autorė ne išgalvoja, o atrenka ir sudeda balsus.
+
 ## Raiška
 
 - Daugiabalsis dokumentinis pasakojimas, „balsų romanas“.
@@ -51,8 +56,9 @@ Ištisinio siužeto nėra. Knygą sudaro daug monologų: snaiperių, medikių, z
 ## Nepatikrinta
 
 - Paties kūrinio teksto neskaitėme. Siužetas ir faktai – pagal nurodytus šaltinius, temų, raiškos ir rašinio mintys – mūsų apibendrinimas. Citatų ir smulkių detalių ieškok knygoje.
-- Konkrečių liudijimų neatpasakojome: šaltinis – recenzija. Nobelio premija ir vėlesnių leidimų papildymai – bendrai žinomi faktai, šaltinyje netikrinti.
+- Konkrečių liudijimų neatpasakojome: šaltiniai – recenzija ir enciklopedija. Vėlesnių leidimų papildymai atskirai netikrinti.
 
 ## Šaltiniai
 
 - [Los Angeles Review of Books recenzija](https://lareviewofbooks.org/article/girls-and-men-on-svetlana-alexievichs-the-unwomanly-face-of-war)
+- [VLE: Sviatlana Aleksijevič](https://www.vle.lt/straipsnis/sviatlana-aleksijevic/)

@@ -15,6 +15,7 @@ Trylika trumpų apsakymų, kuriuose paprasta kalba pasakojama apie neįmanomus d
 
 - Rinkinys išleistas 1975 m., kai rašytojas jau buvo aklas. Tekstus diktavo.
 - Borchesas – Argentinos rašytojas, bibliotekininkas, postmodernizmo pirmtakas.
+- Autorius (1899–1986) 1955–1973 m. vadovavo Argentinos nacionalinei bibliotekai, todėl biblioteka pasakojime turi ir biografinį pagrindą. Lietuviškai rinkinys išleistas 2006 ir 2016 m.
 
 ## Svarbiausi apsakymai
 
@@ -32,6 +33,10 @@ Trylika trumpų apsakymų, kuriuose paprasta kalba pasakojama apie neįmanomus d
 - **Tapatybė laike.** Ar senas ir jaunas – tas pats žmogus?
 - **Tikrovė, sapnas, išmonė.**
 - **Troškimas turėti.** Neįmanomas daiktas pavergia savininką.
+
+## Kaip skaito kiti
+
+- VLE išskiria filosofinius motyvus, tikrovės ir fantastikos ribą, asmens tapatybę.
 
 ## Raiška
 
@@ -55,3 +60,4 @@ Trylika trumpų apsakymų, kuriuose paprasta kalba pasakojama apie neįmanomus d
 ## Šaltiniai
 
 - [Wikipedia: The Book of Sand](https://en.wikipedia.org/wiki/The_Book_of_Sand_(book))
+- [VLE: Jorge Luisas Borgesas](https://www.vle.lt/straipsnis/jorge-luis-borges/)

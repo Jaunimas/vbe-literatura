@@ -16,6 +16,7 @@ Dailidės sūnus Žiuljenas Sorelis nori iškilti visuomenėje, kuri tokių kaip
 - Išleista 1830 m., paantraštė vadina kūrinį XIX a. kronika.
 - Restauracijos Prancūzija: po Napoleono grįžo kilmės ir Bažnyčios galia.
 - Raudona paprastai aiškinama kaip kariuomenė, juoda – kaip dvasininkija.
+- Siužetas paremtas tikra teismo byla. Autorius (1783–1842) tarnavo Napoleono armijoje, lankėsi ir Vilniuje. Lietuviškai romanas išleistas 1939 ir 1949 m.
 
 ## Siužetas
 
@@ -34,6 +35,11 @@ Verjero miestelio dailidės sūnus Žiuljenas slapta garbina Napoleoną, bet ren
 - **Veidmainystė.** Ji būtina iškilti, bet naikina asmenybę.
 - **Meilė ir savimeilė.**
 - **Tikroji laimė.** Randama tada, kai nebėra ko siekti.
+
+## Kaip skaito kiti
+
+- VLE pabrėžia dvigubą matymą: įvykius regi ir herojus, ir juos komentuojantis pasakotojas.
+- Pasakotojo ironija nėra panieka: ji derinama su užuojauta Žiuljenui.
 
 ## Raiška
 
@@ -55,3 +61,4 @@ Verjero miestelio dailidės sūnus Žiuljenas slapta garbina Napoleoną, bet ren
 ## Šaltiniai
 
 - [Wikipedia: The Red and the Black](https://en.wikipedia.org/wiki/The_Red_and_the_Black)
+- [VLE: Stendhalis](https://www.vle.lt/straipsnis/stendhal/)

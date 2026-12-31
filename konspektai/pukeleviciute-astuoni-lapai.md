@@ -21,7 +21,8 @@ Autobiografiškas romanas apie 1945 m. Dancigo apgultį ir prarastą vaikystės 
 
 - **Karo linija.** Birutė su likimo draugais traukiasi per apgultą miestą, slepiasi, badauja, patiria kareivių smurto grėsmę. Rusų kareivis Vasilijus bando ją išprievartauti, o paskui pasidalija duona.
 - **Vaikystės linija.** Kaunas, tėvai, turgus, parapija, poilsis pajūryje, katalikiškos šventės. Pasaulis tvarkingas ir sotus.
-- Linijos artėja viena prie kitos ir savaitės pabaigoje susitinka.
+- Aštuoni skyriai pavadinti Didžiosios savaitės dienomis (1945 m. kovo 25 – balandžio 1 d.), kiekvieną pradeda nerimuotas poetinis intarpas.
+- Linijos artėja viena prie kitos ir savaitės pabaigoje susitinka. Romanas baigiasi Velykų rytu: pasakotoja dėkoja Dievui už išsigelbėjimą.
 
 ## Veikėjai
 
@@ -36,6 +37,13 @@ Autobiografiškas romanas apie 1945 m. Dancigo apgultį ir prarastą vaikystės 
 - **Moters patirtis kare.** Karas matomas ne iš fronto, o per kūną, badą, baimę.
 - **Maistas.** Vaikystėje – šeimos ir bendruomenės ritualas, kare – išlikimas ir prievartos priemonė.
 - **Tikėjimas.** Ar kančia turi Velykų prasmę?
+
+## Kaip skaito kiti
+
+- L. Mačianskaitė romaną skaito per krikščionišką simboliką: Didžiosios savaitės kelias veda nuo kančios į prisikėlimą, Dancigo smurtas prilyginamas Apokalipsei.
+- Sandara lyginama su vitražu: šviesos ir tamsos kontrastas, stiklo šukių atmintis, spirale besisukantys skyriai.
+- Kritikai nesutarė. V. Kubilius vadino tipišku moterų romanu, G. Viliūnas siūlė gretinti su svarbiausia egzodo proza.
+- 1959 m. Škėma apkaltino autorę skolinimusi iš „Baltos drobulės“. Mačianskaitė plagiato įrodytu nelaiko ir rodo skirtumą: Škėmos pasaulis absurdiškas, Pūkelevičiūtės – su prisikėlimo viltimi.
 
 ## Raiška
 
@@ -54,8 +62,10 @@ Autobiografiškas romanas apie 1945 m. Dancigo apgultį ir prarastą vaikystės 
 ## Nepatikrinta
 
 - Paties kūrinio teksto neskaitėme. Siužetas ir faktai – pagal nurodytus šaltinius, temų, raiškos ir rašinio mintys – mūsų apibendrinimas. Citatų ir smulkių detalių ieškok knygoje.
-- Šaltinis yra magistro darbas apie maistą romane, todėl siužeto pabaiga ir dalis epizodų čia neaprašyti.
+- Pagrindinis siužeto šaltinis – magistro darbas apie maistą romane, todėl dalis epizodų čia neaprašyti.
 
 ## Šaltiniai
 
 - [Vilniaus universiteto magistro darbas, III skyrius](https://epublications.vu.lt/object/elaba:308149159/308149159.pdf)
+- [L. Mačianskaitė, „Ką Birutė pavogė iš Antano...“, „Colloquia“ 25](https://www.llti.lt/failai/Nr25Colloquia_Str_Macianskaite.pdf)
+- [VLE: Birutė Pūkelevičiūtė](https://www.vle.lt/straipsnis/birute-pukeleviciute/)
