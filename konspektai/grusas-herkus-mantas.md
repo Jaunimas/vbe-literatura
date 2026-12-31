@@ -13,21 +13,31 @@ Istorinė tragedija apie prūsų sukilimo vadą XIII a. Herkus Mantas myli laisv
 
 ## Kontekstas
 
-- Grušas (1901–1986) – prozininkas ir dramaturgas. Jo dramoms būdingi stiprių aistrų ir tragiško likimo romantizuoti herojai.
-- Drama išspausdinta ir pastatyta 1957 m. Prūsų likimas žiūrovui priminė okupuotą Lietuvą.
-- Istorinis Mantas buvo išauklėtas Magdeburge, vėliau vadovavo Didžiajam prūsų sukilimui (1260–1274).
+- Grušas (1901–1986) – prozininkas ir dramaturgas. Jo istorinių dramų herojai romantizuoti: stiprios aistros, tragiškas likimas. Keliami valstybingumo, humanizmo, tautos savasties klausimai.
+- Penkių veiksmų tragedija išspausdinta 1957 m. Tais pačiais metais ją Kauno dramos teatre pastatė Henrikas Vancevičius.
+- Autorius rėmėsi kryžiuočių metraštininku Dusburgu, bet jo pasakojimą vertino atsargiai: tai priešo liudijimas. Iš istorijos paimta tai, kad Mantas dešimt metų buvo įkaitas Magdeburge, buvo pakrikštytas ir vadovavo prūsų sukilimui. Iš kronikos – ir Hirchalso sudeginimas.
+- Žiūrovai prūsų sukilime atpažino ką tik numalšintą Lietuvos partizanų kovą.
 
 ## Siužetas
 
-Pas Mantą į prūsų stovyklą prie Karaliaučiaus su kūdikiu atvyksta Kristina, vokietė. Prūsai ja nepasitiki. Vadai reikalauja sudeginti vieną belaisvį. Mantas norėtų išgelbėti savo buvusį auklėtoją riterį Hirchalsą, bet burtas tris kartus krinta būtent jam. Samilis išduoda Mantą, šis patenka kryžiuočių nelaisvėn, o tuo metu prūsai sudegina Kristiną. Pabėgęs Mantas prakeikia savo dievus. Vis dėlto, išgirdęs apie sunkias kautynes, vėl veda žmones į mūšį. Scenoje lieka Nomeda. Sukilimo pralaimėjimo drama nerodo.
+1. **Atvyksta Kristina.** Pas Mantą, apgulusį Karaliaučių, ateina jo žmona, vokietė ir krikščionė. Ji praneša, kad jiems gimė sūnus, taip pat Herkus. Vaiką ji paliko Karaliaučiuje pas dėdę, komtūrą Sachsę, nes bijojo kelionės per mišką.
+2. **Taika ar apgultis.** Kristina maldauja baigti karą. Mantas supranta, kad sūnus gali tapti įkaitu, bet nenusileidžia: nuo Karaliaučiaus priklauso Prūsijos likimas, o miestas jau marinamas badu.
+3. **Kariai spaudžia.** Koltis, Samilis ir Ragūnas nori matyti, ar vadui rūpi šeima, ar tauta. Reikalaujama belaisvį sudeginti dievams, auką išrinkti burtu.
+4. **Hirchalsas.** Tarp belaisvių – riteris, kadaise buvęs Manto mokytojas ir draugas. Jis priekaištauja auklėtiniui dėl išsižadėtos krikščionybės.
+5. **Burtas.** Kristina traukia burtus, ir lemtis krinta Hirchalsui. Mantas liepia traukti iš naujo. Samilis pričiumpamas sukčiaujantis, Mantas įsako jį surišti. Burtą traukia žynė Lauma, bet rezultatas tas pats.
+6. **Atsisveikinimas.** Hirchalsas ragina atgailauti. Mantas atsako, kad dievus išgalvojo žmonės. Mokytojas jį prakeikia ir žūva lauže.
+7. **Netektys.** Kristina siūlo bėgti kartu su sūnumi, Mantas atsisako. Vėliau ją pačią prūsai paaukoja dievams. Sūnus lieka pas kryžiuočius.
+8. **Pabaiga.** Mantas vėl veda žmones į kovą už laisvą Prūsiją ir išeina už kalvos. Scenoje viena lieka Nomeda ir taria Prūsijos vardą. Nei Manto mirties, nei sukilimo pralaimėjimo drama nerodo.
 
 ## Veikėjai
 
-- **Herkus Mantas.** Priklauso dviem pasauliams: krikščioniškos Europos kultūrą pažįsta, prūsų laisvei įsipareigoja. Asmeninė laimė ir pareiga nesutaikomos.
-- **Kristina.** Meilė, kuri neturi vietos kare.
-- **Hirchalsas.** Priešas ir auklėtojas viename asmenyje.
-- **Samilis.** Išdavikas.
-- **Nomeda.** Prūsų moteris, finale siejama su pačia Prūsija.
+- **Herkus Mantas.** Krikščioniškos Europos išauklėtas prūsas. Netiki nei vienais, nei kitais dievais, tiki gyvenimu, gimtąja žeme ir laisve. Asmeninė laimė ir pareiga nesutaikomos.
+- **Kristina.** Meilė ir gailestingumas be sienų. Prūsams ji svetima, vokiečiams – išdavikė, todėl jai nėra vietos nė vienoje pusėje.
+- **Hirchalsas.** Priešas ir mokytojas viename asmenyje.
+- **Samilis, Koltis, Ragūnas.** Kariai, kuriems vado abejonės atrodo silpnumas. Samilis dėl savo tiesos ryžtasi sukčiauti net per šventą burtą.
+- **Sachsė.** Komtūras, atvirai grasinantis prūsus sunaikinti.
+- **Lauma.** Žynė, senojo tikėjimo balsas.
+- **Nomeda.** Prūsė. Paskutinėje scenoje jos lūpomis kalba pati Prūsija.
 
 ## Temos ir problemos
 
@@ -36,6 +46,12 @@ Pas Mantą į prūsų stovyklą prie Karaliaučiaus su kūdikiu atvyksta Kristin
 - **Humanizmas kare.** Ar galima kovoti už teisingą tikslą žiauriomis priemonėmis?
 - **Vadas ir minia.** Vado siekiai ir žmonių kerštas išsiskiria.
 - **Tikėjimas.** Dievai, reikalaujantys nekaltųjų aukų, praranda pasitikėjimą.
+
+## Kaip skaito kiti
+
+- Lyginamojoje tragedijos studijoje pjesėje matomi trys klodai: romantinis (herojus, patriotinis patosas), šekspyriškas (psichologija, daug konfliktų vienu metu) ir egzistencialistinis (žmogus renkasi be garantijų).
+- „Lituanus“ kritikas 1958 m. pastebėjo nuolaidų marksistiniam istorijos aiškinimui, bet gyrė stiprų herojų ir įtampą: praeitis čia – dabarties veidrodis.
+- S. Keturakis drama ir 1972 m. filmu rodo, kaip sovietmečiu buvo kalbama užuominomis: paviršiuje viena, žiūrovui – kita.
 
 ## Raiška
 
@@ -53,12 +69,15 @@ Pas Mantą į prūsų stovyklą prie Karaliaučiaus su kūdikiu atvyksta Kristin
 
 ## Nepatikrinta
 
-- Paties kūrinio teksto neskaitėme. Siužetas ir faktai – pagal nurodytus šaltinius, temų, raiškos ir rašinio mintys – mūsų apibendrinimas. Citatų ir smulkių detalių ieškok knygoje.
-- Siužetas remiasi enciklopediniu atpasakojimu ir trumpa „Lituanus“ apžvalga. Veiksmų eigą ir Nomedos bei Samilio vaidmenis patikrink pjesėje.
+- Visos pjesės neskaitėme. 1–6 punktai remiasi vadovėlyje išspausdintomis ištraukomis, 7 ir 8 – straipsniais. Kaip tiksliai žūva Kristina ir ką dar daro Samilis, patikrink knygoje.
+- Citatų ir smulkių detalių ieškok knygoje. Temų, raiškos ir rašinio mintys – mūsų apibendrinimas.
 
 ## Šaltiniai
 
-- [VLE: Juozas Grušas](https://www.vle.lt/straipsnis/juozas-grusas/)
+- [Tragedijos ištraukos ir autoriaus pastaba vadovėlyje „Pasirinkimų laikas“ VIII klasei, p. 62–78](https://punskas.pl/wp-content/uploads/2021/01/Podrecz-8-2.pdf)
+- [A. Kuzborska apie Herkų Mantą vokiečių ir lietuvių kultūroje, „Przegląd Wschodnioeuropejski“, 2020 (vok.)](https://uwm.edu.pl/cbew/2020-11-2/24_Kuzborska-A.pdf)
 - [„Lituanus“, 1958: apie „Herkų Mantą“](https://old.lituanus.org/1958/58_1_06Grusas.html)
-- [Herkus Mantas: sukilimas, drama ir filmas](https://mokslai.lietuviuzodynas.lt/lietuviu-kalba/herkus-mantas)
-- [Pjesės veikėjai gimnazijos spektaklyje](https://www.marijampolis.vilniausr.lm.lt/?p=1078)
+- [Straipsnio „Lietuvių tragedijos tipologiniai tyrinėjimai“ santrauka](https://www.lituanistika.lt/content/480)
+- [S. Keturakio straipsnio apie dramą ir filmą santrauka, 2008](https://www.lituanistika.lt/content/14512)
+- [A. Martišiūtė-Linartienė, „Letonica“ 52, 2023 (angl.)](https://lulfmi.lv/storage/files/letonica52-02-martisiute.pdf)
+- [VLE: Juozas Grušas](https://www.vle.lt/straipsnis/juozas-grusas/)
