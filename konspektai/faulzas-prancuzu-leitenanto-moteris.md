@@ -15,6 +15,7 @@ Iš pirmo žvilgsnio – Viktorijos laikų meilės istorija. Iš tiesų – XX a
 
 - Išleista 1969 m., veiksmas vyksta 1867 m. Laim Ridžyje, Anglijoje.
 - Postmodernus romanas: Viktorijos epocha matoma iš šimtmečio atstumo.
+- Autorius gyveno 1926–2005 m.
 
 ## Siužetas
 
@@ -40,6 +41,10 @@ Iš pirmo žvilgsnio – Viktorijos laikų meilės istorija. Iš tiesų – XX a
 - **Evoliucija.** Kas neprisitaiko, išnyksta – ir luomas.
 - **Autoriaus valdžia.**
 
+## Kaip skaito kiti
+
+- VLE romaną apibūdina kaip šiuolaikinį egzistencinį tekstą, parašytą XIX a. maniera. Laisvė čia yra ir tema, ir sandaros principas.
+
 ## Raiška
 
 - Metaproza: pasakotojas prisipažįsta išgalvojantis.
@@ -61,3 +66,4 @@ Iš pirmo žvilgsnio – Viktorijos laikų meilės istorija. Iš tiesų – XX a
 ## Šaltiniai
 
 - [Wikipedia: The French Lieutenant's Woman](https://en.wikipedia.org/wiki/The_French_Lieutenant%27s_Woman)
+- [VLE: Johnas Fowlesas](https://www.vle.lt/straipsnis/john-fowles/)

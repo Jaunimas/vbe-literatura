@@ -15,6 +15,7 @@ Penkiasdešimtmetis intelektualas Haris Haleris jaučiasi perskeltas: pusė žmo
 
 - Išleista 1927 m. Vokietija tarp dviejų karų: džiazas, pramogos, artėjančio karo nuojauta.
 - Juntama psichoanalizės įtaka. Vėliau Hesė sakė, kad skaitytojai mato krizę, bet nepastebi pasveikimo.
+- Autorius (1877–1962) per Pirmąjį pasaulinį karą Berne rūpinosi karo belaisviais. 1946 m. Nobelio premija. Lietuviškai ištraukos skelbtos 1931 m., visas romanas – 1979 m.
 
 ## Sandara ir siužetas
 
@@ -33,6 +34,11 @@ Leidėjo pratarmė, Hario užrašai „tik pamišėliams“ ir juose rastas trak
 - **Vienatvė ir miesčionija.**
 - **Kultūra ir gyvenimas.** Vien proto neužtenka.
 - **Juokas kaip išsigelbėjimas.**
+
+## Kaip skaito kiti
+
+- VLE romaną skaito kaip asmenybės krizę ir metaforišką individuacijos kelią, kuris prasideda neviltimi.
+- Suskilusio „aš“ ir vidinio chaoso tema jungia romaną su „Demianu“ (1919) ir „Paskutine Klingzoro vasara“ (1920).
 
 ## Raiška
 
@@ -54,3 +60,4 @@ Leidėjo pratarmė, Hario užrašai „tik pamišėliams“ ir juose rastas trak
 ## Šaltiniai
 
 - [Wikipedia: Steppenwolf](https://en.wikipedia.org/wiki/Steppenwolf_(novel))
+- [VLE: Hermannas Hesse](https://www.vle.lt/straipsnis/hermann-hesse/)

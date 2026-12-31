@@ -15,6 +15,7 @@ Nusivylęs jaunuolis gauna stebuklingą odą, kuri pildo norus, bet kiekvieną k
 
 - Išleista 1831 m., „Žmogiškosios komedijos“ filosofinių etiudų dalis.
 - Paryžius po 1830 m. revoliucijos: pinigai svarbiau už idealus.
+- Autorius (1799–1850) pagal politines pažiūras buvo legitimistas, taigi porevoliucinę turto visuomenę vertino kritiškai. Lietuviškai romanas išleistas 1952 ir 2011 m.
 
 ## Siužetas
 
@@ -34,6 +35,10 @@ Rafaelis de Valantenas pralošia paskutinę monetą ir eina skandintis. Antikvar
 - **Pinigų valdžia.**
 - **Mokslo ribos.**
 - **Laisvė.** Visa galintis žmogus bijo norėti.
+
+## Kaip skaito kiti
+
+- VLE romaną laiko filosofiniu etiudu apie pražūtingą garbės ir turto troškimą.
 
 ## Raiška
 
@@ -56,3 +61,4 @@ Rafaelis de Valantenas pralošia paskutinę monetą ir eina skandintis. Antikvar
 ## Šaltiniai
 
 - [Wikipedia: La Peau de chagrin](https://en.wikipedia.org/wiki/La_Peau_de_chagrin)
+- [VLE: Honoré de Balzacas](https://www.vle.lt/straipsnis/honore-de-balzac/)

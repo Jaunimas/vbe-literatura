@@ -36,6 +36,12 @@ Okeanijoje valdo Partija ir Didysis Brolis. Vinstonas Tiesos ministerijoje perra
 - **Stebėjimas ir baimė.**
 - **Meilė kaip politinis aktas.**
 
+## Kaip skaito kiti
+
+- Orwello fondas romaną vadina totalitarizmo satyra ir šiuolaikinių politinių sistemų galios liudijimu.
+- Raktinis O’Brajeno teiginys – valdžios tikslas yra pati valdžia. Partija nesidangsto gerove.
+- Romano žodžiai tapo bendriniais: Didysis Brolis, minčių policija, 101 kambarys, dvejamintė, naujakalbė.
+
 ## Raiška
 
 - Išgalvotos sąvokos: dvejamintė, naujakalbė, mintinusikaltimas.
@@ -57,3 +63,4 @@ Okeanijoje valdo Partija ir Didysis Brolis. Vinstonas Tiesos ministerijoje perra
 ## Šaltiniai
 
 - [Wikipedia: Nineteen Eighty-Four](https://en.wikipedia.org/wiki/Nineteen_Eighty-Four)
+- [The Orwell Foundation: „Nineteen Eighty-Four“](https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/)

@@ -15,6 +15,7 @@ Tarnautojas Merso nužudo žmogų paplūdimyje. Teismas jį smerkia ne tiek už 
 
 - Išleista 1942 m., tais pačiais metais kaip esė „Sizifo mitas“.
 - Veiksmas prancūzų valdomame Alžyre.
+- Autorius (1913–1960) 1957 m. gavo Nobelio premiją.
 
 ## Siužetas
 
@@ -37,6 +38,11 @@ Tarnautojas Merso nužudo žmogų paplūdimyje. Teismas jį smerkia ne tiek už 
 - **Tiesa ir vaidyba.**
 - **Atsakomybė.** Merso nuoširdus, bet žmogus nužudytas.
 
+## Kaip skaito kiti
+
+- VLE romaną aiškina kaip žmogaus ir pasaulio priešiškumą. Merso nėra tiesiog bejausmis: jis neturi ryšio, kurio iš jo reikalauja kiti.
+- Stilius lakoniškas.
+
 ## Raiška
 
 - Trumpi, sausi pirmojo asmens sakiniai be paaiškinimų.
@@ -57,3 +63,4 @@ Tarnautojas Merso nužudo žmogų paplūdimyje. Teismas jį smerkia ne tiek už 
 ## Šaltiniai
 
 - [Wikipedia: The Stranger](https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel))
+- [VLE: Albert’as Camus](https://www.vle.lt/straipsnis/albert-camus/)

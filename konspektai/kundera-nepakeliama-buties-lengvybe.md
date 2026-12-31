@@ -13,12 +13,12 @@ Filosofinis romanas apie keturis žmones ir Prahos pavasario sutriuškinimą. Je
 
 ## Kontekstas
 
-- Parašyta 1982 m., išleista 1984 m. prancūziškai, autoriui gyvenant emigracijoje.
+- Parašyta 1982 m., 1984 m. išleista prancūziškai, 1985 m. – čekiškai, autoriui gyvenant emigracijoje.
 - 1968 m. sovietų kariuomenė okupavo Čekoslovakiją, prasidėjo „normalizacija“ ir persekiojimai.
 
 ## Siužetas
 
-Chirurgas Tomašas gyvena be įsipareigojimų, kol pas jį atvyksta Tereza. Jis ją myli, bet neatsisako kitų moterų, tarp jų – dailininkės Sabinos. Po invazijos pora išvyksta į Ciurichą. Tereza grįžta, Tomašas seka paskui ją, nors sienos užsidaro. Atsisakęs atšaukti savo straipsnį, praranda darbą ir plauna langus. Vėliau jie gyvena kaime su kalyte Kareninu ir žūsta avarijoje. Sabina nuolat išeina ir pasilieka tuštumoje. Jos meilužis Francas, tikintis didžiosiomis idėjomis, žūva Bankoke po beprasmio žygio.
+Chirurgas Tomašas gyvena be įsipareigojimų, kol pas jį atvyksta Tereza. Jis ją myli, bet neatsisako kitų moterų, tarp jų – dailininkės Sabinos. Po invazijos pora išvyksta į Ciurichą. Tereza grįžta, Tomašas seka paskui ją, nors sienos užsidaro. Atsisakęs atšaukti savo straipsnį, praranda darbą ir plauna langus. Vėliau jie gyvena kaime su kalyte Kareninu ir žūsta avarijoje. Sabina nuolat išeina ir pasilieka tuštumoje. Jos meilužis Francas, tikintis didžiosiomis idėjomis, po beprasmio žygio prie Kambodžos sienos Bankoke mirtinai sužeidžiamas ir miršta Ženevoje.
 
 ## Veikėjai
 
@@ -34,6 +34,11 @@ Chirurgas Tomašas gyvena be įsipareigojimų, kol pas jį atvyksta Tereza. Jis 
 - **Meilė ir ištikimybė.**
 - **Kičas.** Pasaulio vaizdas, kuriame neigiama viskas, kas nemalonu. Politinis kičas veda į prievartą.
 - **Pilietinis pasirinkimas.** Parašas gali kainuoti profesiją.
+
+## Kaip skaito kiti
+
+- „Metuose“ skelbtose VI ir VII dalyse Francas miršta Ženevos ligoninėje, šalia žmonos, kurią buvo palikęs. Žmona jo mirtį paaiškina savaip: kitų pasakojimas nugali paties žmogaus gyvenimą. Galima skaityti kaip dar vieną kičo pavyzdį (mūsų pastaba).
+- Kareninui susirgus vėžiu, Tomašas pats jį užmigdo, o abu palaidoja po obelimis. Meilė gyvūnui parodo, kokia būtų meilė be reikalavimų.
 
 ## Raiška
 
@@ -55,3 +60,4 @@ Chirurgas Tomašas gyvena be įsipareigojimų, kol pas jį atvyksta Tereza. Jis 
 ## Šaltiniai
 
 - [Wikipedia: The Unbearable Lightness of Being](https://en.wikipedia.org/wiki/The_Unbearable_Lightness_of_Being)
+- [Romano VI ir VII dalys, vertė A. Grybauskas, „Metai“, 1991, nr. 8](https://www.zurnalasmetai.lt/?p=5926)

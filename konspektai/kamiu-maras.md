@@ -15,6 +15,7 @@ Alžyro miestą Oraną užklumpa maras, vartai uždaromi. Gydytojas Rijė ir kel
 
 - Išleista 1947 m. Skaitoma ir kaip nacių okupacijos alegorija.
 - Kamiu absurdo filosofija: pasaulis prasmės neduoda, bet žmogus gali maištauti ir būti solidarus.
+- Autorius (1913–1960) karo metais dalyvavo Pasipriešinimo judėjime, dirbo laikraštyje „Combat“. 1957 m. Nobelio premija.
 
 ## Siužetas
 
@@ -36,6 +37,11 @@ Mieste dvesia žiurkės, paskui miršta žmonės. Valdžia delsia, vėliau miest
 - **Tikėjimas ir nekaltųjų kančia.**
 - **Laisvė izoliacijoje.**
 
+## Kaip skaito kiti
+
+- VLE skiria du Kamiu etapus: „Svetimas“ rodo žmogaus ir pasaulio priešiškumą, „Maras“ – pasipriešinimą absurdui ir solidarumą.
+- Kūrinys artimas parabolei: konkretus miestas reiškia daugiau negu save.
+
 ## Raiška
 
 - Santūri kronika, slepianti pasakotojo skausmą.
@@ -56,3 +62,4 @@ Mieste dvesia žiurkės, paskui miršta žmonės. Valdžia delsia, vėliau miest
 ## Šaltiniai
 
 - [Wikipedia: The Plague](https://en.wikipedia.org/wiki/The_Plague_(novel))
+- [VLE: Albert’as Camus](https://www.vle.lt/straipsnis/albert-camus/)
