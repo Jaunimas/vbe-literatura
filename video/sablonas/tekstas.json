@@ -1,0 +1,13 @@
+{
+  "trukme": 7.0,
+  "eilutes": [
+    {"id": "a1", "t": 0.5, "tekstas": "Labas! Čia mano siena."},
+    {"id": "a2", "t": 3.0, "tekstas": "Šį miestą gali pasiimti ir tu."}
+  ],
+  "uzrasai": [
+    {"nuo": 5.2, "y": 200, "dydis": 128, "spalva": "geltona", "tekstas": "VBE literatūra"},
+    {"nuo": 5.2, "y": 1810, "dydis": 38, "tekstas": "Balsas sukurtas kompiuteriu"}
+  ],
+  "blyksniai": [[3.0, 0.3]],
+  "muzika": "sava"
+}
