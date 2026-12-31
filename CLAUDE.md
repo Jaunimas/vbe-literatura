@@ -29,6 +29,7 @@ Repozitorija: visi lietuvių kalbos ir literatūros VBE programos kūriniai, jų
 | `zinios/` | Egzaminų užduotys. PDF dedame tik tuos, kuriuose nėra saugomų kūrinių tekstų, kitiems – nuoroda |
 | `skill/` | Claude skill. ZIP surenka `scripts/build_skill.py` iš `deepseek/`, `data/`, `konspektai/`, `tekstai/`, `zinios/`; pakeitęs juos, paleisk iš naujo |
 | `deepseek/` | „DeepSeek“ instrukcijos VBE rašiniui. Vertinimo taisykles keisk tik pagal NŠA dokumentus |
+| `video/` | Vaizdo įrašų rinkinys. Prieš kurdamas perskaityk [video/README.md](video/README.md) ir [video/STILIUS.md](video/STILIUS.md) |
 | `scripts/` | `build.py` generuoja katalogą, `check.py` tikrina teises ir švarumą |
 
 ## Darbai būriui (swarm)

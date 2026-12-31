@@ -10,6 +10,7 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 - **[CLAUDE.md](CLAUDE.md)** – taisyklės ir darbų sąrašas tiems, kas nori prisidėti
 - **[skill/](skill/)** – Claude skill: įvertina tavo rašinį, parašo pavyzdinį, patikrina citatas, randa kūrinius
 - **[deepseek/](deepseek/)** – instrukcijos „DeepSeek“: rašinio rašytojas ir griežtas vertintojas (A ir B kursas)
+- **[video/](video/)** – vaizdo įrašų rinkinys: veikėjai, kodas, šablonas naujam įrašui
 - **[LEGAL.md](LEGAL.md)** – naudojimo sąlygos: kas nemokamai, kas moka
 
 Kol kas (2026-12-31): 129 programos įrašų, iš jų 103 su bent viena nuoroda skaityti, žiūrėti ar klausytis. Prie kiekvieno yra nuoroda į patikimą šaltinį apie autorių. Aplanke `tekstai/` – 22 failai, apie 296 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
