@@ -5,7 +5,15 @@ Viskas, ko reikia naujam reklaminiam įrašui tuo pačiu stiliumi: veikėjai, mi
 ![Veikėjai](personazai/personazai.jpg)
 
 - **[STILIUS.md](STILIUS.md)** – veikėjai, spalvos, kamera, titrai, tempas. Perskaityk prieš kurdamas.
-- **[rasiklis/pavyzdys.mp4](rasiklis/pavyzdys.mp4)** – baigtas pavyzdys (26 s), kad matytum, kaip turi atrodyti.
+
+## Du paskutiniai įrašai
+
+| Įrašas | Peržiūra | Ką ir kur redaguoti |
+|---|---|---|
+| **Raudonasis rašiklis** (26 s) | [PERZIURA-raudonas-rasiklis.mp4](1-raudonas-rasiklis/PERZIURA-raudonas-rasiklis.mp4) | [1-raudonas-rasiklis/KA-REDAGUOTI.md](1-raudonas-rasiklis/KA-REDAGUOTI.md) |
+| **Perskeltas miestas** (56 s) | [PERZIURA-perskeltas-miestas-be-dainos.mp4](2-perskeltas-miestas/PERZIURA-perskeltas-miestas-be-dainos.mp4) | [2-perskeltas-miestas/KA-REDAGUOTI.md](2-perskeltas-miestas/KA-REDAGUOTI.md) |
+
+Kai viskas pataisyta: [galutinis įrašas](#galutinis-įrašas).
 
 ## Paprasčiausias būdas: paprašyk Claude
 
@@ -56,30 +64,36 @@ Pirmą kartą `balsas.py` atsisiunčia apie 620 MB modelių. Esamų kadrų `kadr
 
 | Kelias | Kas ten |
 |---|---|
-| `kodas/town.py` | Pagrindas: miestas, siena, veikėjai, minia, šviesa, šokiai |
-| `kodas/shots3.py` | Daiktai (lentos, ZIP dėžė, balandis, plytų užrašai) ir pagalbinės funkcijos |
+| `kodas/miestas_ir_veikejai.py` | Pagrindas: miestas, siena, veikėjai, minia, šviesa, šokiai |
+| `kodas/daiktai_ir_scenos.py` | Daiktai (lentos, ZIP dėžė, balandis, plytų užrašai) ir pagalbinės funkcijos |
 | `kodas/tex/` | Veidai, lentos, ekranai (PNG) |
 | `kodas/faktura.py` | Naujas veidas ar lenta su tavo tekstu |
 | `kodas/balsas.py`, `muzika.py`, `montazas.py` | Balsas, sava muzika, galutinis surinkimas |
+| `kodas/galutinis.py` | Abu paskutiniai įrašai galutine kokybe, viena komanda |
 | `sablonas/` | Trumpas veikiantis pavyzdys. Pradėk nuo jo |
 | `personazai/` | Veikėjų lapas ir `personazai.blend`, kurį atidaro „Blender“ |
-| `rasiklis/` | 26 s įrašas apie raudonąjį rašiklį. Muzika sava |
-| `miestas/` | 56 s įrašas apie perskeltą miestą. Naudojama ir kaip scenų biblioteka |
+| `1-raudonas-rasiklis/` | 26 s įrašas. Muzika sava |
+| `2-perskeltas-miestas/` | 56 s įrašas. Naudojama ir kaip scenų biblioteka |
 
-## Pavyzdžių paleidimas iš naujo
+## Galutinis įrašas
+
+Abiejų įrašų yra tik mažos kokybės peržiūros. Pirma pataisyk, ką nori (žr. `KA-REDAGUOTI.md` įrašo aplanke), tada aplanke `video/` paleisk:
 
 ```bash
-cd rasiklis
-python kadrai.py 0 614
-python montazas.py audio
-python montazas.py out.mp4 540
+python kodas/galutinis.py 1-raudonas-rasiklis
+python kodas/galutinis.py 2-perskeltas-miestas
 ```
 
-`miestas` paleidžiamas taip pat, tik kadrų yra 1350 (`python kadrai.py 0 1350`). Bandomieji kadrai: `python kadrai.py t 9 17.5` (aplanke `miestas` – scenos taktai, ne sekundės). Pakeitęs užrašus faile `tekstai_ant_lentu.py`, paleisk jį prieš kurdamas kadrus.
+- **Pirma greita peržiūra.** Nustatyk `RX=324`, `SPP=3` ir paleisk tą pačią komandą. Kai tinka, grąžink `RX=1080`, `SPP=8` ir paleisk dar kartą: mažus kadrus ji perpaišys pati.
+- **Daina.** Prieš kurdamas „Miestą“, įdėk dainą kaip `2-perskeltas-miestas/song.mp3` (jos paprašyk Tomo). Be jos liks tik balsas ir garso efektai. Dainą galima įdėti ir vėliau: paleisk komandą dar kartą, kadrų iš naujo kurti nereikės.
+- **Laikas.** 1080 pločio kadras 4 branduolių procesoriui užtrunka apie 15 s, tad „Rašiklis“ (614 kadrų) – maždaug 2,5 val., „Miestas“ (1350 kadrų) – 5,5 val. Komanda rodo, kiek liko. Ją galima nutraukti ir paleisti vėl: gatavi kadrai lieka.
+- **Greičiau.** Mažesnis plotis: `RX=720`, `SPP=5`. Jei yra vaizdo plokštė, `GPU=1` (su tikra plokšte neišbandyta; jei netiks, bus naudojamas procesorius).
+- **Jei sceną pakeitei jau sukūręs kadrus**, komanda sustos ir paprašys pridėti `--is-naujo` arba `--palikti`.
+- **Prieš viešindamas** peržiūrėk visą įrašą su garsu.
 
 ## Teisės
 
-- **Dainos „Miesto“ įraše čia nėra.** Jos teisės nežinomos. Be jos `montazas.py` palieka tik balsą ir garso efektus. Savo dainą įdėk kaip `miestas/song.mp3`; laikai suderinti su ankstesne daina, tad faile `miestas/tl_lt.py` reikės pataisyti `S0` ir `S1`.
+- **Dainos „Miesto“ įraše čia nėra.** Jos teisės nežinomos. Be jos `montazas.py` palieka tik balsą ir garso efektus. Jei naudosi kitą dainą, laikai nesutaps: jie suderinti su ankstesne, tad faile `2-perskeltas-miestas/laikai.py` reikės pataisyti `S0` ir `S1`.
 - **Balsas sukurtas kompiuteriu** (Supertonic 3, 7 balsas, licencija OpenRAIL-M). Apie tai privaloma pranešti žiūrovui: šablone tam yra užrašas pabaigoje.
 - Kalbos atpažinimo modelis – NVIDIA Parakeet (CC BY 4.0), naudojamas tik balsui patikrinti.
 - Šriftas „Liberation Sans“ – SIL OFL, žr. `kodas/sriftas/LICENCIJA.txt`.

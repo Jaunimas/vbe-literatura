@@ -1,11 +1,11 @@
 # python kadrai.py <pirmas> <paskutinis>   |   python kadrai.py t <scenos taktai...>    aplinka: RX (plotis) SPP (kokybė) TH (gijos)
-import sys,os;D=os.path.dirname(os.path.abspath(__file__));os.environ.setdefault('TOWN_DIR',D);K=os.path.join(D,'..','kodas');sys.path[:0]=[D,K];import tl4;sys.modules['tl']=tl4;import town
-for f in('shots3.py','shots4.py','shots5.py','shots6.py'): exec(compile(open((K if f=='shots3.py' else D)+'/'+f,encoding='utf8').read().replace('tl.DROP','tl.APP'),f,'exec'),town.__dict__)
+import sys,os;D=os.path.dirname(os.path.abspath(__file__));os.environ.setdefault('TOWN_DIR',D);K=os.path.join(D,'..','kodas');sys.path[:0]=[D,D+'/vidus',K];import tl4;sys.modules['tl']=tl4;import miestas_ir_veikejai as town
+for f in('daiktai_ir_scenos.py','scenos_sokis_ir_siena.py','scenos_irankio_ekranas.py','scenos_kameros_perejimai.py'): exec(compile(open((K if f=='daiktai_ir_scenos.py' else D)+'/'+f,encoding='utf8').read().replace('tl.DROP','tl.APP'),f,'exec'),town.__dict__)
 town.LT.update({n:(3.0,.42,(1,.74,.50),(.24,.28,.60)) for n in range(10,17)});town.LT[17]=town.LT[18]=(4.0,.7,(1,.90,.74),(.45,.60,.90))
 town.r.threads_mode='FIXED';town.r.threads=int(os.environ.get('TH','4'));town.c.denoising_prefilter='FAST'
-import tl_lt as L
+import laikai as L
 exec('''
-import tl_lt as L,time
+import laikai as L,time
 def en(f): return L.g(f/FPS/BT)
 def shot_of(f):
     e=en(f+.001)

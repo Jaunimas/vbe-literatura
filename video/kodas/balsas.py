@@ -1,6 +1,6 @@
-# Įgarsina tekstas.json eilutes: python kodas/balsas.py sablonas [eilutės id ...]
+# Įgarsina tekstas.json arba balso_tekstas.json eilutes: python kodas/balsas.py sablonas [eilutės id ...]
 # Pirmą kartą atsisiunčia balso (129 MB) ir kalbos atpažinimo (488 MB) modelius į video/modeliai/.
-# Kiekvieną eilutę įrašo kelis kartus, atpažinimu patikrina ir palieka aiškiausią. Rezultatas: seg/<id>.wav ir .json su žodžių laikais.
+# Kiekvieną eilutę įrašo kelis kartus, atpažinimu patikrina ir palieka aiškiausią. Rezultatas: balsas/<id>.wav ir .json su žodžių laikais.
 import sys,os,json,re,subprocess,tarfile,urllib.request
 import numpy as np,soundfile as sf,sherpa_onnx as so
 from scipy.signal import resample_poly
@@ -34,17 +34,19 @@ def skirt(a,b):   # kiek raidžių skiriasi
         for j,y in enumerate(b,1):q.append(min(p[j]+1,q[-1]+1,p[j-1]+(x!=y)))
         p=q
     return p[-1]
-os.makedirs(D+'/seg',exist_ok=True)
-for e in json.load(open(D+'/tekstas.json',encoding='utf8'))['eilutes']:
+os.makedirs(D+'/balsas',exist_ok=True)
+for e in json.load(open(D+('/balso_tekstas.json' if os.path.exists(D+'/balso_tekstas.json') else '/tekstas.json'),encoding='utf8'))['eilutes']:
     if sys.argv[2:] and e['id'] not in sys.argv[2:]:continue
     x=e.get('sakyk',e['tekstas']);best=None    # „sakyk“: kaip tarti, jei rašoma kitaip (pvz., Klod)
     for v in GREICIAI:
         a,sr=sakyk(x,v);h=klausyk(a,sr);k=skirt(''.join(w for w,_ in h),W(x))/len(W(x))
         if best is None or k<best[0]:best=(k,a,sr,h)
-    k,a,sr,h=best;f=f"{D}/seg/{e['id']}.wav";sf.write(f+'.tmp.wav',a,sr);p=e.get('aukstis',1)      # „aukstis“: 0.74 = žemas rašiklio balsas
+    k,a,sr,h=best;f=f"{D}/balsas/{e['id']}.wav";sf.write(f+'.tmp.wav',a,sr);p=e.get('aukstis',1)      # „aukstis“: 0.74 = žemas rašiklio balsas
     subprocess.run(['ffmpeg','-v','error','-y','-i',f+'.tmp.wav','-af',f'asetrate={int(sr*p)},atempo={1/p:.4f},aresample=44100','-ar','44100',f],check=True);os.remove(f+'.tmp.wav')
     d=sf.info(f).duration;xs=[];n=0
     for w,t in h:xs.append((n,t));n+=len(w)
     xs.append((n or 1,d-.03));ws=e['tekstas'].split();m=sum(len(W(w)) for w in ws);c=0;out=[]
     for w in ws:s=np.interp(c/m*xs[-1][0],*zip(*xs));c+=len(W(w));out.append([w,round(float(s),2),round(float(np.interp(c/m*xs[-1][0],*zip(*xs))),2)])
-    json.dump(dict(d=d,text=e['tekstas'],words=out),open(f[:-4]+'.json','w',encoding='utf8'),ensure_ascii=False);print(e['id'],f'{d:.2f} s, neatitikimas {k:.0%}, išgirsta:',' '.join(w for w,_ in h),'  <- PAKLAUSYK arba perrašyk sakinį' if k>.25 else '')
+    F=[f[:-4]+'.json']+([f"{D}/balsas/laikai/{e['id']}.json"] if os.path.isdir(D+'/balsas/laikai') else [])
+    for q in F:json.dump(dict(d=d,who='N',text=e['tekstas'],words=out),open(q,'w',encoding='utf8'),ensure_ascii=False)
+    print('',end='');print(e['id'],f'{d:.2f} s, neatitikimas {k:.0%}, išgirsta:',' '.join(w for w,_ in h),'  <- PAKLAUSYK arba perrašyk sakinį' if k>.25 else '')

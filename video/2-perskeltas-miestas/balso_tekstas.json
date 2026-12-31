@@ -1,0 +1,36 @@
+{
+  "pastaba": "Eilutės sakomos iš eilės, vaizdas prisitaiko prie balso. sakyk – kaip tarti, jei rašoma kitaip.",
+  "eilutes": [
+    {"id": "a1", "tekstas": "Matai šią sieną?"},
+    {"id": "a2", "tekstas": "Vienoje pusėje – septyniasdešimt iš septyniasdešimties."},
+    {"id": "a3", "tekstas": "Kitoje – nulis."},
+    {"id": "b1", "tekstas": "Šie rašinius parašo net miegodami."},
+    {"id": "b2", "tekstas": "O šis jau antrą valandą rašo įžangą."},
+    {"id": "b3", "tekstas": "Parašė vieną žodį."},
+    {"id": "b4", "tekstas": "Ir tą patį – su klaida."},
+    {"id": "c1", "tekstas": "Kartą jis paprašė pagalbos."},
+    {"id": "c2", "tekstas": "Kitą dieną atsirado skambutis."},
+    {"id": "c3", "tekstas": "Paspaudi ir išgirsti: „Ne“."},
+    {"id": "d1", "tekstas": "O aš?"},
+    {"id": "d2", "tekstas": "Ne genijus, bet ir ne tinginys."},
+    {"id": "d4", "tekstas": "Todėl ir gyvenu čia, pačiame viduryje."},
+    {"id": "d5", "tekstas": "Galbūt visai kaip tu."},
+    {"id": "e1", "tekstas": "Ir tada man šovė į galvą mintis."},
+    {"id": "e2", "tekstas": "Tiesiogine prasme."},
+    {"id": "e3", "tekstas": "Nemokamas „Claude“ įrankis lietuvių kalbos ir literatūros egzaminui.", "sakyk": "Nemokamas Klod įrankis lietuvių kalbos ir literatūros egzaminui."},
+    {"id": "g1", "tekstas": "Įkeli rašinį ir gauni įvertinimą pagal egzamino kriterijus."},
+    {"id": "g3", "tekstas": "Matai klaidas ir žinai, ką taisyti pirmiausia."},
+    {"id": "g5", "tekstas": "Įrankis dar patikrina citatas ir turi daugybę konspektų."},
+    {"id": "f3", "tekstas": "Mama sako, kad esu talentingas."},
+    {"id": "f4", "tekstas": "Įrankis turėjo pastabų."},
+    {"id": "k1", "tekstas": "Jie aiškinasi, kurie geresni."},
+    {"id": "k2", "tekstas": "O aš tiesiog tampu geresnis."}
+  ],
+  "pabaigos_uzrasai": [
+    {"tekstas": "VBE literatūra", "y": 230, "dydis": 122, "spalva": "geltona"},
+    {"tekstas": "nemokamai", "y": 375, "dydis": 90},
+    {"tekstas": "„GitHub“ platformoje", "y": 485, "dydis": 84},
+    {"tekstas": "nuoroda – aprašyme", "y": 1700, "dydis": 72},
+    {"tekstas": "Balsas sukurtas kompiuteriu", "y": 1810, "dydis": 38}
+  ]
+}

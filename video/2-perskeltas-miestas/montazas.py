@@ -1,17 +1,18 @@
 # python montazas.py audio | python montazas.py out.mp4 [plotis]   balsas: seg_v/, kadrai: fr/, daina: song.mp3 (nepridėta)
 import numpy as np, subprocess, scipy.io.wavfile as wf, scipy.signal as ss, os, sys, json
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-D=os.environ.get('TOWN_DIR',os.path.dirname(os.path.abspath(__file__)));VO=D;sys.path.insert(0,D)
+D=os.environ.get('TOWN_DIR',os.path.dirname(os.path.abspath(__file__)));VO=D;sys.path[:0]=[D,D+'/vidus']
 from tl5 import *
-import tl5,tl_lt as L
-from tl_lt import VS,END,g as gE,gi
+import tl5,laikai as L
+from laikai import VS,END,g as gE,gi
 fr=L.fr;S0=L.S0;S1=L.S1   # QUIET, DROP and every beat below stay in preview 4's beats
 N=fr(END);B=D+'/../kodas/sriftas/LiberationSans-Bold.ttf'
 W=int(sys.argv[2]) if len(sys.argv)>2 and sys.argv[1]!='still' else 540;H=W*16//9;K=W/1080
-G={k:json.load(open(f'{VO}/seg_v/{k}.json',encoding='utf8')) for k in VS};KEEP={'Claude','Tuesday','TUESDAY','I',"I'm"}
+G={k:json.load(open(f'{VO}/balsas/{k}.json',encoding='utf8')) for k in VS};KEEP={'Claude','Tuesday','TUESDAY','I',"I'm"}
 order=sorted(VS,key=VS.get)
 for a,b in zip(order,order[1:]):
     if VS[a]+G[a]['d']>VS[b]+.03: print('OVERLAP',a,b,round(VS[a]+G[a]['d']-VS[b],2))
+PAB=json.load(open(D+'/balso_tekstas.json',encoding='utf8'))['pabaigos_uzrasai']
 cap=[];COL={'N':(240,226,110),'G':(255,170,190),'B':(150,205,255)};SHOUT={'i1','i2'}
 for k in order:
     t0=VS[k];ws=[]
@@ -51,7 +52,7 @@ def frame(i):
     for s,e,w,c,z in cap:
         if s<=t<e: u=min((t-s)/.07,1);word(im,w,1800 if 57.3<=b-INS<75.6 or 94<=b<97 else 1400 if b<91+SHIFT else 1590,118*z,.55+.45*(1-(1-u)**3),c)
     if b>=38.35/BT+SHIFT:
-        u=min((b-38.35/BT-SHIFT)*BT/.18,1);k=.6+.4*(1-(1-u)**3);word(im,'VBE literatūra',230,122,k);word(im,'nemokamai',375,90,k,(255,255,255));word(im,'„GitHub“ platformoje',485,84,k,(255,255,255));word(im,'nuoroda – aprašyme',1700,72,k,(255,255,255))
+        u=min((b-38.35/BT-SHIFT)*BT/.18,1);k=.6+.4*(1-(1-u)**3);[word(im,q['tekstas'],q['y'],q['dydis'],k,(240,226,110) if q.get('spalva')=='geltona' else (255,255,255)) for q in PAB]
     return im
 if sys.argv[1]=='audio':
     r=44100;SONG=os.path.exists(D+'/song.mp3')
@@ -106,7 +107,7 @@ if sys.argv[1]=='audio':
     k=tt(.4);add(89,noise(.4,900,8000)*np.exp(-16*k),1.0);tone(98.6,2093,.08,.8,5)
     v=np.zeros(n);bed=(x+fx[:,None]*.6).mean(1);dk=np.ones(n)
     for q in order:
-        _,s=wf.read(f'{VO}/seg_v/{q}.wav');s=s/32768.;s=s*(.15/np.sqrt((s[abs(s)>.02]**2).mean()));i=int(VS[q]*r);s=s[:n-i];v[i:i+len(s)]+=s
+        _,s=wf.read(f'{VO}/balsas/{q}.wav');s=s/32768.;s=s*(.15/np.sqrt((s[abs(s)>.02]**2).mean()));i=int(VS[q]*r);s=s[:n-i];v[i:i+len(s)]+=s
     # steady ducking over each spoken stretch, so the music doesn't pump
     for a_,b_ in((0,.3+VS['f4']+G['f4']['d']),(VS['k1']-.1,VS['k2']+G['k2']['d']+.1)):
         i,j=int(a_*r),int(b_*r);q_=float(np.sqrt((x[i:j].mean(1)**2).mean()));dk[i:j]=min(1,.062/max(q_,1e-6))

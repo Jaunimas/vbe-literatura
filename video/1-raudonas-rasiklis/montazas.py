@@ -2,9 +2,9 @@
 import numpy as np,subprocess,scipy.io.wavfile as wf,scipy.signal as ss,os,sys,json
 from PIL import Image,ImageDraw,ImageFont
 D=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,D)
-from tm import *
+from laikai import *
 B=D+'/../kodas/sriftas/LiberationSans-Bold.ttf';W=int(sys.argv[2]) if len(sys.argv)>2 and sys.argv[1]!='still' else 540;H=W*16//9;K=W/1080
-G={k:json.load(open(f'{D}/seg/{k}.json',encoding='utf8')) for k in VS};order=sorted(VS,key=VS.get);PENV=lambda k:k[0] in 'bz'
+G={k:json.load(open(f'{D}/balsas/{k}.json',encoding='utf8')) for k in VS};order=sorted(VS,key=VS.get);PENV=lambda k:k[0] in 'bz'
 Y=(240,226,110);R_=(255,84,70);cap=[]
 for k in order:
     t0=VS[k]
@@ -37,9 +37,8 @@ def frame(i):
         if s<=t<e:
             if c==R_:word(im,w,330 if t<20 else 1560,150,pop(s)*(1+.03*np.sin(t*60)),c,5*np.sin(t*40)*max(0,1-(t-s)/.4)-3)
             else:word(im,w,1852 if 10.9<t<16.1 else 1560,100 if 10.9<t<16.1 else 118,pop(s),c)
-    if t>=21.0:
-        k=pop(21.0);word(im,'VBE literatūra',200,128,k);word(im,'nemokamas „Claude“ įrankis',335,76,k,(255,255,255));word(im,'„GitHub“ platformoje',430,76,k,(255,255,255));word(im,'nuoroda – aprašyme',1700,66,k,(255,255,255))
-        word(im,'Balsas sukurtas kompiuteriu',1810,38,1,(225,225,225))
+    if t>=PAB_NUO:
+        k=pop(PAB_NUO);[word(im,q['tekstas'],q['y'],q['dydis'],k,Y if q.get('spalva')=='geltona' else (255,255,255)) for q in PAB]
     return im
 if sys.argv[1]=='audio':
     r=44100;n=int(END*r);rng=np.random.default_rng(1);BT=.4   # own music, 150 BPM, 64 beats
@@ -88,7 +87,7 @@ if sys.argv[1]=='audio':
     for t in(22.3,22.62,22.93):thud(t,.3,110)
     tone(22.55,1800,.12,.47,1,500);tone(23.02,320,.35,.35,9,180);thud(23.02,.35,160)
     for q in order:
-        _,s=wf.read(f'{D}/seg/{q}.wav');s=s/32768.;s=s*((.16 if PENV(q) else .15)/np.sqrt((s[abs(s)>.02]**2).mean()));put(vo,VS[q],s,1)
+        _,s=wf.read(f'{D}/balsas/{q}.wav');s=s/32768.;s=s*((.16 if PENV(q) else .15)/np.sqrt((s[abs(s)>.02]**2).mean()));put(vo,VS[q],s,1)
     mu=dr+ba+me;env=np.ones(n)*1.0
     for q in order:env[int((VS[q]-.05)*r):int((VS[q]+G[q]['d']+.08)*r)]=.36
     f=int(.09*r);env=np.convolve(np.pad(env,(f,f),'edge'),np.ones(f)/f,'same')[f:-f]

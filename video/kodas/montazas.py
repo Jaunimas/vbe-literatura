@@ -4,7 +4,7 @@ import numpy as np,subprocess,scipy.io.wavfile as wf,os,sys,json
 from PIL import Image,ImageDraw,ImageFont
 D=os.path.abspath(sys.argv[1]);still='still' in sys.argv;FPS=24;J=json.load(open(D+'/tekstas.json',encoding='utf8'));END=J['trukme'];N=round(END*FPS)
 B=os.path.dirname(os.path.abspath(__file__))+'/sriftas/LiberationSans-Bold.ttf';W=int(sys.argv[2]) if len(sys.argv)>2 and not still else 540;H=W*16//9;K=W/1080
-COL=dict(geltona=(240,226,110),raudona=(255,84,70),balta=(255,255,255));E=sorted(J['eilutes'],key=lambda e:e['t']);G={e['id']:json.load(open(f"{D}/seg/{e['id']}.json",encoding='utf8')) for e in E}
+COL=dict(geltona=(240,226,110),raudona=(255,84,70),balta=(255,255,255));E=sorted(J['eilutes'],key=lambda e:e['t']);G={e['id']:json.load(open(f"{D}/balsas/{e['id']}.json",encoding='utf8')) for e in E}
 cap=[]
 for e in E:   # po žodį; labai trumpi žodžiai jungiami
     ws=[]
@@ -37,7 +37,7 @@ def garsas():
         if J['muzika']=='sava':J['muzika']='_sava.wav';subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/muzika.py',str(END),D+'/_sava.wav'],check=True)   # arba savo failo vardas
         subprocess.run(['ffmpeg','-v','error','-y','-i',os.path.join(D,J['muzika']),'-ar','44100','-ac','1',D+'/_m.wav'],check=True);m=wf.read(D+'/_m.wav')[1]/32768.;os.remove(D+'/_m.wav');mu[:len(m)]=m[:n]*.55
     for e in E:
-        s=wf.read(f"{D}/seg/{e['id']}.wav")[1]/32768.;s*=.15/np.sqrt((s[abs(s)>.02]**2).mean());i=int(e['t']*r);s=s[:n-i];vo[i:i+len(s)]+=s;env[max(0,i-2200):i+len(s)+3500]=.36   # muzika pritildoma po balsu
+        s=wf.read(f"{D}/balsas/{e['id']}.wav")[1]/32768.;s*=.15/np.sqrt((s[abs(s)>.02]**2).mean());i=int(e['t']*r);s=s[:n-i];vo[i:i+len(s)]+=s;env[max(0,i-2200):i+len(s)+3500]=.36   # muzika pritildoma po balsu
     f=int(.09*r);env=np.convolve(np.pad(env,(f,f),'edge'),np.ones(f)/f,'same')[f:-f];o=np.tanh(mu*env+vo*1.35);wf.write(D+'/mix.wav',r,(o*.96*32767).astype('i2'))
 def by(i):return frame(i).tobytes()
 if __name__=='__main__':

@@ -1,5 +1,5 @@
-import tm,time
-from tm import LAND
+import time
+from laikai import LAND
 from bisect import bisect_right
 def cr(K):  # smooth curve through (t, values...) without overshoot
     ts=[k[0] for k in K];vs=[k[1:] for k in K];n=len(K);m=[]

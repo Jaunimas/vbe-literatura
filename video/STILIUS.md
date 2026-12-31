@@ -12,15 +12,15 @@ Kaladėlių miestas, perskeltas mūrinės sienos. Kairė pusė rašo puikiai ir 
 | Vaikinas | `boy` | Pilkas džemperis `6d7787`, susivėlę rudi plaukai | Dešinė pusė: antrą valandą rašo įžangą |
 | Mergina | `girl` | Vyšninis megztinis `8f2442`, ilgi tamsūs plaukai, akiniai | Kairė pusė: 70/70 net miegodama |
 | Poetas | `poet` | Akmeninė statula su ūsais | Fonui ir juokams |
-| Raudonasis rašiklis | `PEN`, `penat()` faile `rasiklis/scene_p.py` | Milžiniškas, `e01f2d`, su veidu | Priešininkas, vėliau pagalbininkas |
+| Raudonasis rašiklis | `PEN`, `penat()` faile `1-raudonas-rasiklis/scena.py` | Milžiniškas, `e01f2d`, su veidu | Priešininkas, vėliau pagalbininkas |
 | Balandis | `BIRD`, `bird()` | Pilkai mėlynas | Smulkus juokas šone |
 
-Veidai: `nar.show('f_smile')` arba `face(nar,'f_shock')`, jei keičiasi įrašo metu. Naują veidą nupiešia `kodas/faktura.py`; tada įrašyk jį į veikėjo sąrašą `kodas/town.py`.
+Veidai: `nar.show('f_smile')` arba `face(nar,'f_shock')`, jei keičiasi įrašo metu. Naują veidą nupiešia `kodas/faktura.py`; tada įrašyk jį į veikėjo sąrašą `kodas/miestas_ir_veikejai.py`.
 
 ## Judesys
 
 - `nar.pose(pos=, h=, hip=, tor=, head=, hL=, hR=, fL=, fR=)`: vieta, posūkis, klubai, liemuo, galva, rankos ir kojos. Rankų taškai skaičiuojami nuo krūtinės: `(1.45,-.25,-1.5)` – nuleista dešinė, `(1.8,-.4,1.6)` – iškelta.
-- `dance(nar, 1–5, taktas, vieta)`: penki paruošti šokio judesiai. Sprogstamesni – `groove()` faile `miestas/shots4.py`.
+- `dance(nar, 1–5, taktas, vieta)`: penki paruošti šokio judesiai. Sprogstamesni – `groove()` faile `2-perskeltas-miestas/scenos_sokis_ir_siena.py`.
 - Judesiai staigūs ir į taktą, bet tarp padėčių pereina sklandžiai (`sm`, `ease`). Nieko nestovi vietoje: net laukdamas veikėjas siūbuoja.
 
 ## Kamera

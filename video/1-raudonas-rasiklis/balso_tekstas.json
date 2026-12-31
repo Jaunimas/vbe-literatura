@@ -1,0 +1,26 @@
+{
+  "pastaba": "t – kada sakoma (sekundės). aukstis 0.74 – rašiklio balsas. sakyk – kaip tarti, jei rašoma kitaip.",
+  "pabaigos_uzrasai_nuo": 21.0,
+  "eilutes": [
+    {"id": "a1", "t": 0.75, "tekstas": "Šis rašiklis manęs nekenčia."},
+    {"id": "b1", "t": 2.75, "aukstis": 0.74, "tekstas": "Nėra tezės!"},
+    {"id": "b2", "t": 3.95, "aukstis": 0.74, "tekstas": "Nepagrįsta!"},
+    {"id": "b3", "t": 5.05, "aukstis": 0.74, "tekstas": "Trūksta kablelio!"},
+    {"id": "c1", "t": 6.12, "tekstas": "O čia dar tik įžanga."},
+    {"id": "e3", "t": 7.62, "tekstas": "Nemokamas „Claude“ įrankis lietuvių kalbos ir literatūros egzaminui.", "sakyk": "Nemokamas Klod įrankis lietuvių kalbos ir literatūros egzaminui."},
+    {"id": "g1", "t": 10.98, "tekstas": "Įkeli rašinį ir gauni įvertinimą pagal egzamino kriterijus."},
+    {"id": "g3", "t": 14.12, "tekstas": "Matai klaidas ir žinai, ką taisyti pirmiausia."},
+    {"id": "f1", "t": 16.35, "tekstas": "Dabar klaidas pirmas randu aš."},
+    {"id": "f2", "t": 17.82, "tekstas": "O rašiklis dabar dirba man."},
+    {"id": "h1", "t": 19.42, "tekstas": "Geriau suklysti šiandien nei per egzaminą."},
+    {"id": "z3", "t": 22.0, "aukstis": 0.74, "tekstas": "Trūksta kablelio!"},
+    {"id": "i1", "t": 23.35, "tekstas": "Gerai. Vieną praleidau."}
+  ],
+  "pabaigos_uzrasai": [
+    {"tekstas": "VBE literatūra", "y": 200, "dydis": 128, "spalva": "geltona"},
+    {"tekstas": "nemokamas „Claude“ įrankis", "y": 335, "dydis": 76},
+    {"tekstas": "„GitHub“ platformoje", "y": 430, "dydis": 76},
+    {"tekstas": "nuoroda – aprašyme", "y": 1700, "dydis": 66},
+    {"tekstas": "Balsas sukurtas kompiuteriu", "y": 1810, "dydis": 38}
+  ]
+}

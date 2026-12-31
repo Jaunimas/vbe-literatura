@@ -259,6 +259,16 @@ cam=bpy.data.cameras.new('c');cam.sensor_fit='VERTICAL';co=bpy.data.objects.new(
 r=sc.render;r.engine='CYCLES';r.resolution_x=int(os.environ.get('RX',720));r.resolution_y=r.resolution_x*16//9;r.fps=FPS;r.use_motion_blur=True;r.motion_blur_shutter=.5
 r.use_persistent_data=True;r.use_overwrite=False;r.image_settings.file_format='JPEG';r.image_settings.quality=95
 c=sc.cycles;c.samples=int(os.environ.get('SPP',10));c.use_adaptive_sampling=False;c.use_denoising=True;c.denoiser='OPENIMAGEDENOISE';c.max_bounces=3;c.diffuse_bounces=2;c.glossy_bounces=1;c.transparent_max_bounces=6;c.caustics_reflective=False
+if os.environ.get('GPU')=='1':   # vaizdo plokštė; jei netinka, lieka procesorius
+    pr=bpy.context.preferences.addons['cycles'].preferences
+    for k in('OPTIX','CUDA','HIP','ONEAPI','METAL'):
+        try:pr.compute_device_type=k;pr.refresh_devices()
+        except Exception:continue
+        dv=[d for d in pr.devices if d.type==k]
+        if dv:
+            for d in pr.devices:d.use=d.type==k
+            sc.cycles.device='GPU';print('GPU:',k,dv[0].name,flush=True);break
+    else:print('Tinkamos vaizdo plokštės nerasta, naudojamas procesorius',flush=True)
 sc.view_settings.view_transform='AgX';sc.view_settings.exposure=.55
 try: sc.view_settings.look='AgX - Punchy'
 except Exception as e: print(e)

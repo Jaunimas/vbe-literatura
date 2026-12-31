@@ -4,8 +4,8 @@
 # Aplinkos kintamieji: RX kadro plotis (324 peržiūrai, 1080 galutiniam), SPP kokybė (3 / 8), TH procesoriaus gijos
 import sys,os,time
 K=os.path.dirname(os.path.abspath(__file__));A=sys.argv[1:];D=os.path.abspath(A[0]);os.environ['TOWN_DIR']=D;sys.path[:0]=[K]
-import town;N=town.__dict__
-for p in(K+'/shots3.py',D+'/scena.py'): exec(compile(open(p,encoding='utf8').read(),p,'exec'),N)
+import miestas_ir_veikejai as town;N=town.__dict__
+for p in(K+'/daiktai_ir_scenos.py',D+'/scena.py'): exec(compile(open(p,encoding='utf8').read(),p,'exec'),N)
 import bpy
 r,sc=town.r,town.sc;r.threads_mode='FIXED';r.threads=int(os.environ.get('TH',os.cpu_count() or 4));sc.cycles.denoising_prefilter='FAST'
 def go(fs,test):

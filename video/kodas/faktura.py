@@ -1,6 +1,6 @@
 # Nauji veidai ir užrašai. Pavyzdžiai: python kodas/faktura.py veidas f_liudnas akys=o burna=n antakiai=a
 #                                      python kodas/faktura.py lenta s3 "KUR|PAVYZDYS?"   ( | = nauja eilutė)
-# Failas atsiranda kodas/tex/. Naują veidą dar reikia įrašyti į veikėjo sąrašą kodas/town.py (nar=Char(...)).
+# Failas atsiranda kodas/tex/. Naują veidą dar reikia įrašyti į veikėjo sąrašą kodas/miestas_ir_veikejai.py (nar=Char(...)).
 import sys,os
 from PIL import Image,ImageDraw,ImageFont
 K=os.path.dirname(os.path.abspath(__file__));T=K+'/tex/';F=lambda s:ImageFont.truetype(K+'/sriftas/LiberationSans-Bold.ttf',int(s));I=(25,20,22,255)

@@ -1,5 +1,5 @@
 # Šablonas: pasakotojas ant sienos pasisveikina, iššoka lenta, jis pašoka. Laikas t – sekundėmis.
-# Viskas iš kodas/town.py ir kodas/shots3.py čia jau pasiekiama (nar, boy, girl, poet, crowd, look, dance, sm, img, box...).
+# Viskas iš kodas/miestas_ir_veikejai.py ir kodas/daiktai_ir_scenos.py čia jau pasiekiama (nar, boy, girl, poet, crowd, look, dance, sm, img, box...).
 VIETA=(0,-12.4,WH)                                   # ant sienos viršaus; WH – sienos aukštis
 lenta=img('p70',3.6,5.04,.12,.25)                    # kodas/tex/p70.png kaip 3,6 x 5,04 dydžio lenta
 def setup():                                         # kas matoma
