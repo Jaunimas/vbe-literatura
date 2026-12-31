@@ -120,6 +120,23 @@ SPASTAI = [
     ("gr", r"\b(?:pa)?naudoja\w*", "vartoja (žodį, metaforą)"),
     ("gr", r"\biššauk\w+", "sukelia"),
     ("gr", r"\bvardan\b", "dėl"),
+    ("gr", r"\b(?:kad|idant) (?:iš|į|su|pa|ap|at|nu|pri|už|per)\w*(?:avus|ėjus|ojus|inus|tus|dus|kus|gus)\b", "tikslas: kad + tariamoji (kad suprastų)"),
+    ("gr", r"\b(?:jei|jeigu) \w+(?:yti|ėti|oti|uoti|auti|inti|asti|elgti|imti)\b", "jei + asmenuojama forma (jei sakytume)"),
+    ("gr", r"\w+ (?:bėgyje|laikotarpyje)\b", "per (metus)"),
+    ("gr", r"\btame (?:tarpe|skaičiuje)\b", "tarp jų, iš jų"),
+    ("gr", r"\b(?:esmė|reikalas|dalykas|problema) tame\b", "esmė ta, kad"),
+    ("gr", r"\b(?:principe|tikrumoje)\b", "iš esmės, iš tikrųjų"),
+    ("gr", r"\b(?:kartas nuo karto|laikas nuo laiko)\b", "kartais, retkarčiais"),
+    ("gr", r"(?<!\bsu )\b\w+ pagalba\b", "jei priemonė: metafora (ne „metaforos pagalba“)"),
+    ("gr", r"\b(?:yra|nėra|buvo) apie\b", "kalbama apie"),
+    ("gr", r"\bšiai dienai\b", "iki šiol"),
+    ("gr", r"\b(?:pergyven|pasimet|atsiek|apjung|pašvęs|praanaliz)\w*", "jaudintis, sutrikti, pasiekti, sujungti, skirti, išanalizuoti"),
+    ("gr", r"\b(?:išsireišk|išsireiškim)\w*|\btaipogi\b|\bliteraliai\b|\bpasėk\w+", "pasakyti, posakis; taip pat; tiesiog; padarinys"),
+    ("gr", r"\btitulin\w+ veikėj\w+", "pagrindinis veikėjas"),
+    ("gr", r"\bpastar(?:asis|oji|ojo|osios|ajam|ajai|ąjį|ąją)\b", "jis, šis, jei minėtas vienas"),
+    ("gr", r"\b(?:sutinkam|stebim)\w+", "jei „yra, pasitaiko, matoma“, rašyk taip"),
+    ("gr", r"\b(?:stat|pakel)\w+ klausim\w+", "kelia, iškelia klausimą"),
+    ("gr", r"\bkaip taisyklė\b|\bkas (?:liečia|link)\b|\bmatomai\b", "paprastai; dėl, apie; matyt"),
     ("gr", r"\b(?:yra|buvo|būti|bus|jaustis|jaučiasi) \w+(?:u|ais|omis)\b", "būsena vardininku? (nori būti laimingas)"),
     ("gr", r"\b(?:apmąst|svarst|domi)\w* apie\b", "apmąsto ką, domisi kuo"),
     ("gr", r"\bpožiūr\w+ apie\b", "požiūris į ką"),
@@ -132,6 +149,19 @@ SPASTAI = [
     ("v", r"(?<![,;:–(„])(?<!\b[Ii]r)(?<!\bar)(?<!\bbet)(?<!\btik)(?<!\bnet)(?<!\bo)(?<!\bį)(?<!\bsu)(?<!\bbe)(?<!\bper)(?<!\bapie)(?<!\biš)(?<!\bprie)(?<!\bdėl)(?<!\bant)(?<!\bpo)(?<!\bnuo)(?<!\buž)(?<!\bpro)(?<!\btaip)(?<!\bvien)(?<!\bypač)(?<!\bnebent)(?<=\w)\s(?:kad|jog|nes|kuris|kuri|kurie|kurios|kurio|kurią|kurį|kuriame|kurioje|jei|jeigu|nors)\b", "ar nereikia kablelio prieš šalutinį sakinį?"),
     ("v", r"\.“\.", "du taškai"),
     ("v", r"[^:.!?…] „[^“]*\.“", "įpintos citatos viduje taško nereikia"),
+]
+# Ne klaidos: rodoma atskirai, kad vertintojas į balą neįtrauktų. Paaiškinimai – references/vengtini-zodziai.md
+KLISES = [
+    (r"\b(?:nuo seno|nuo senų laikų|nuo senų senovės|visais laikais|nuo neatmenamų laikų)\b", "pradėk nuo to, kas klausime sudėtinga"),
+    (r"\bši(?:ų dienų|uolaikin\w+|andienin\w+) (?:visuomen|pasaul|žmo)\w+|\bgyvename (?:pasaulyje|laikais|visuomenėje)\b", "konkretus reiškinys: kas, kur, kada"),
+    (r"\bšiame rašinyje\b|\b(?:savo )?rašinyje (?:aptarsiu|remsiuosi|nagrinėsiu)\b|\bremsiuosi\b", "iškart teiginys"),
+    (r"\b(?:verta|svarbu|būtina|reikia) (?:paminėti|pabrėžti|pažymėti|atkreipti dėmesį)\b", "išbrauk, palik mintį"),
+    (r"\b(?:kaip (?:visi )?žinome|kiekvienas žino|visi žino|žmonės (?:teigia|sako))\b", "kas ir kuo remdamasis"),
+    (r"\b(?:puikiai|meistriškai|nuostabiai) (?:atskleidžia|parodo|pavaizduoja|perteikia)\b", "kuo atskleidžia ir ką tai keičia"),
+    (r"\b(?:priverčia|verčia|skatina) (?:\w+ )?susimąstyti\b", "kokį klausimą palieka"),
+    (r"\b(?:turime|privalome|turėtume) (?!omeny)\w+ti\b", "išvada, ne pamokslas"),
+    (r"\b(?:vykd|atliek|atlik)\w+ \w+(?:imą|ymą)\b", "vienas veiksmažodis"),
+    (r"\bnėra tik \w+[,–— ]+(?:tai|bet)\b", "sakyk teigiamai ir įrodyk"),
 ]
 APIBENDRINIMAI = r"\b(?:vis(?:i|os|ada|ur|us|as|ų|iems|oms|uomet)|dauguma|daugum(?:os|ą|ai)|dažniausiai|niekad\w*|nieka[ms]|tik|vien|kiekvien\w+|neabejotinai)\b"
 
@@ -185,6 +215,13 @@ def tikrink(a):
     for tipas, rx, kaip in SPASTAI:
         for m in re.finditer(rx, kalba, re.I if not rx.startswith("(?i:") and "[A" not in rx else 0):
             print(f"  {tipas}: {aplink(kalba, m)}  → {kaip}")
+    print("\nKLIŠĖS IR TUŠTI ŽODŽIAI (ne klaidos, į klaidų skaičių NEĮTRAUKTI)")
+    be_cit = re.sub(r"„[^“]*“", lambda x: " " * len(x.group()), txt)
+    rasta = [(m, kaip) for rx, kaip in KLISES for m in re.finditer(rx, be_cit, re.I)]
+    for m, kaip in rasta:
+        print(f"  {aplink(txt, m)}  → {kaip}")
+    if not rasta:
+        print("  nerasta")
     print("\nPADALYVIAI IR PUSDALYVIAI: ar to paties veikėjo -dam-, kito -ant/-int?")
     for m in re.finditer(r"\b\w{2,}(?:ant|int|iant|antis|intis|damas|dama|dami|damos|damasis|damiesi)\b", kalba):
         print(f"  {aplink(kalba, m)}")

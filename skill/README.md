@@ -4,6 +4,7 @@ Pagalbininkas lietuvių kalbos ir literatūros VBE, A ir B kursui. Ką moka:
 
 - **Įvertinti tavo rašinį** pagal 2026 m. NŠA kriterijus: balas iš 70, kiekviena klaida su citata ir ką taisyti pirmiausia.
 - **Parašyti pavyzdinį rašinį**: teksto interpretavimą arba probleminį klausimą.
+- **Patarti, kaip rašyti gerai**: planas, pastraipa, tikrinimo eilė, ko vengti ir kodėl. Prie patarimo nurodyta, ar tai NŠA reikalavimas, ar mokytojo nuomonė.
 - **Patikrinti citatas** žodis po žodžio ir suskaičiuoti žodžius.
 - **Rasti kūrinį**: ar privalomas, kur teisėtai skaityti, konspektas, visas tekstas, jei jis laisvas.
 
