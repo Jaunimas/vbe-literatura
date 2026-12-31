@@ -14,6 +14,7 @@ Naudojimo sąlygos (`LEGAL.md`) galioja nuo 2026-12-31. Versijos iki pakeitimo `
 | `references/uzduotys.md` | Egzaminų užduočių sąrašas. Pačias užduotis parengė NŠA | Pagrindas iki `455aca2`, CC0 |
 | `references/konspektai/` | Tomo konspektai | Po `455aca2` |
 | `references/kriterijai.md`, `references/rasytojo-taisykles.md` | Iš Tomo `deepseek/` instrukcijų | Po `455aca2` |
+| `references/geras-rasinys.md`, `references/vengtini-zodziai.md` | NŠA dokumentų, mokytojų, 100 balų gavusių mokinių ir tyrimo mintys savais žodžiais. Šaltiniai – pačiuose failuose | Po `455aca2` |
 | `SKILL.md`, `references/vertinti.md`, `references/rasyti.md`, `scripts/` | Parašyta šiam skill | Po `455aca2` |
 
 Vertinimo lentelės ir klaidų ribos paimtos iš NŠA dokumentų, su kriterijais palygintos 2026-12-30:
