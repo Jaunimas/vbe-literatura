@@ -39,16 +39,31 @@ def norm(s):
     return "".join(c for c in str(s or "").lower() if c.isalnum())
 
 
+def savi_konspektai():
+    """konspektai/*.md antraštės: {(autorius, kūrinys): kelias}."""
+    out = {}
+    for p in sorted((ROOT / "konspektai").glob("*.md")):
+        if p.name == "README.md":
+            continue
+        fm = p.read_text(encoding="utf-8").split("---")[1]
+        d = dict(l.split(":", 1) for l in fm.splitlines() if ":" in l and l[0].isalpha())
+        d = {k: v.strip().strip('"') for k, v in d.items()}
+        out[(norm(d["autorius"]), norm(d["kurinys"]))] = f"konspektai/{p.name}"
+    return out
+
+
 def main():
     lt, pas = load("lietuviu_autoriai.json"), load("pasaulio_autoriai.json")
     papild, prieiga, tekstai = load("papildomi_9_10.json"), load("prieiga.json"), load("tekstai.json")
-    konsp = {(norm(x["autorius"]), norm(x["kurinys"])): x["nuorodos"] for x in load("konspektai.json")}
+    saltiniai = {norm(x["autorius"]): x for x in load("saltiniai.json")}
+    savi = savi_konspektai()
 
     def nuorodos(r):
         out, seen = [], set()
+        kurinys = r["kurinys"].removesuffix(" (ištrauka)")
         for t in tekstai:
             if t.get("file") and norm(t["autorius"]) == norm(r["autorius"]) and (
-                norm(t["kurinys"]) == norm(r["kurinys"]) or r["kurinys"] in t.get("atitinka", [])
+                norm(t["kurinys"]) == norm(kurinys) or kurinys in t.get("atitinka", [])
             ):
                 out.append(f"[tekstas čia]({t['file']})")
         for a in prieiga:
@@ -73,7 +88,7 @@ def main():
 
     md = ["# Katalogas", "",
           f"Sugeneruota {datetime.date.today().isoformat()} iš `data/`. Ranka netaisyti: keisk JSON ir paleisk `python3 scripts/build.py`.", "",
-          "**Kursas**: B – bendrasis, A – išplėstinis. **Teisės** nurodo statusą Lietuvoje. Vertimas saugomas atskirai (vertėjo gyvenimas + 70 metų).", "", "**Nuorodos**: ibiblioteka.lt reikia skaitytojo pažymėjimo; „biblioteka“ reiškia, kad teisėto atviro šaltinio internete nerasta. **Konspektas** veda į zmoniskai.lt (komercinė svetainė: trumpa dalis atvira, išsami – su nemokama paskyra).", ""]
+          "**Kursas**: B – bendrasis, A – išplėstinis. **Teisės** nurodo statusą Lietuvoje. Vertimas saugomas atskirai (vertėjo gyvenimas + 70 metų).", "", "**Nuorodos**: ibiblioteka.lt reikia skaitytojo pažymėjimo; „biblioteka“ reiškia, kad teisėto atviro šaltinio internete nerasta. **Apie autorių** – nemokama Visuotinė lietuvių enciklopedija (VLE). **Mūsų konspektas** – parašytas pačių, aplanke [konspektai/](konspektai/); kitų svetainių konspektų nededame.", ""]
     for klase in ("III", "IV"):
         md += [f"## {klase} gimnazijos klasė", ""]
         epochos = []
@@ -81,7 +96,7 @@ def main():
             if r["klase"] == klase and r["epocha"] not in epochos:
                 epochos.append(r["epocha"])
         for e in epochos:
-            md += [f"### {e}", "", "| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Konspektas |", "|---|---|---|---|---|---|---|"]
+            md += [f"### {e}", "", "| Autorius | Kūrinys | Kursas | Statusas | Teisės | Kur skaityti | Apie autorių ir kūrinį |", "|---|---|---|---|---|---|---|"]
             for r in rows:
                 if r["klase"] != klase or r["epocha"] != e:
                     continue
@@ -93,15 +108,16 @@ def main():
                 md.append("| " + " | ".join([
                     esc(r["autorius"]), esc(r["kurinys"]), esc(r["kursas"]), esc(r["statusas"]), t,
                     " · ".join(r["nuorodos"]) or "biblioteka",
-                    " · ".join(f"[{i}]({u})" for i, u in enumerate(konsp.get((norm(r["autorius"]), norm(r["kurinys"])), []), 1)) or "–"]) + " |")
+                    f"[{esc(s['saltinis'])}]({s['url']})" if (s := saltiniai.get(norm(r["autorius"]))) else "–"])
+                    + (f" · [mūsų konspektas]({k})" if (k := savi.get((norm(r["autorius"]), norm(r["kurinys"])))) else "") + " |")
             md.append("")
     if papild:
         md += ["## Papildomai: 9–10 klasių skaitiniai", "",
                "Šių kūrinių VBE sąraše nėra, bet juos galima naudoti kaip kultūrinę patirtį probleminio klausimo rašinyje.", "",
-               "| Klasė | Autorius | Kūrinys | Teisės |", "|---|---|---|---|"]
+               "| Klasė | Autorius | Kūrinys | Teisės | Kur skaityti ar klausyti |", "|---|---|---|---|---|"]
         for r in papild:
             t = r["teises"] if r.get("mires") is None else teises(r["mires"], r.get("gimes"))
-            md.append(f"| {esc(r['klase'])} | {esc(r['autorius'])} | {esc(r['kurinys'])} | {t} |")
+            md.append(f"| {esc(r['klase'])} | {esc(r['autorius'])} | {esc(r['kurinys'])} | {t} | {' · '.join(nuorodos(r)) or '–'} |")
         md.append("")
     (ROOT / "KATALOGAS.md").write_text("\n".join(md), encoding="utf-8")
 

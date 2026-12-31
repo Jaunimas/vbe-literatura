@@ -81,6 +81,15 @@
     "vertimas_laisvas": false,
     "saltinis": "https://lt.wikipedia.org/wiki/Justinas_Marcinkevi%C4%8Dius",
     "pastaba": "Konkretūs kūriniai šaltinyje nenurodyti."
+   },
+   {
+    "vertejas": "Konstantinas Šakenis",
+    "vertejo_mirtis": 1959,
+    "metai": 1924,
+    "pavadinimas": "Ponas Tadas",
+    "vertimas_laisvas": false,
+    "saltinis": "https://www.vle.lt/straipsnis/konstantinas-sakenis/",
+    "pastaba": "Atskiras 1924 m. vertimas, ne A. Valaičio. Šakenis mirė 1959-07-07: laisvas nuo 2030 m."
    }
   ],
   "vertimas_laisvas": true
@@ -278,7 +287,7 @@
   "mires": 1952,
   "mires_saltinis": "https://lt.wikipedia.org/wiki/Bronius_Krivickas",
   "pirmas_leidimas": null,
-  "pastaba": "A kurse – bent vienas autorius iš nurodytųjų."
+  "pastaba": "A kurse – bent vienas autorius iš nurodytųjų. Pirmo paskelbimo data nenustatyta: VLE mini rankraštinius nuorašus ir partizanų leidinius; 2019 m. „Literatūros ir meno“ straipsnis remiasi „Sietynas“ 1989 Nr. 5 ir 1990 Nr. 9; knygos 1993 ir 1999 m."
  },
  {
   "autorius": "Vytautas Mačernis",
@@ -303,8 +312,8 @@
   "gimes": 1921,
   "mires": 1944,
   "mires_saltinis": "https://lt.wikipedia.org/wiki/Vytautas_Ma%C4%8Dernis",
-  "pirmas_leidimas": null,
-  "pastaba": "Sonetų ciklas sukurtas 1943–1944 m.; pirmojo paskelbimo metai nepatikrinti. A kurse – bent vienas autorius iš nurodytųjų."
+  "pirmas_leidimas": 1970,
+  "pastaba": "Sonetų ciklas sukurtas 1943–1944 m. 81 sonetas išspausdintas 1970 m. rinktinėje „Žmogaus apnuoginta širdis“ (Vaga); dalis – anksčiau (1944 m. „Kūryba“, 1961 m. Čikagos „Poezija“). A kurse – bent vienas autorius iš nurodytųjų."
  },
  {
   "autorius": "Salomėja Nėris",
