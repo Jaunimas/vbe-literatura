@@ -46,7 +46,7 @@ Seni „36 privalomų autorių“ sąrašai internete aprašo ankstesnę program
 - Vertimas saugomas atskirai, pagal vertėjo mirties metus.
 - GitHub serveriai yra JAV, kur galioja kiti terminai. Todėl B. Sruogos „Dievų miškas“ ir „Milžino paunksmė“ Lietuvoje laisvi, bet čia yra tik nuorodos.
 - Saugomų kūrinių tekstų čia nėra. Yra nuorodos į [antologija.lt](http://antologija.lt/), mokinių e. biblioteką ir [ibiblioteka.lt](https://ibiblioteka.lt/) (reikia skaitytojo pažymėjimo). Kai kuriems kūriniams yra LRT spektaklių ir skaitymų įrašai. Kur nuorodos nėra, teisėto atviro šaltinio kol kas nerasta: eik į biblioteką.
-- Stulpelyje „Apie autorių ir kūrinį“ – straipsniai nemokamoje [Visuotinėje lietuvių enciklopedijoje](https://www.vle.lt/) (V. G. Zėbaldui – Vikipedijoje, nes VLE straipsnio nerasta). 47 kūriniai turi ir mūsų pačių konspektą ([konspektai/](konspektai/)): 14 parašyta iš teksto, 33 – pagal kitus šaltinius. Kiekvieno gale parašyta, kas nepatikrinta. Kūrinio jis nepakeičia.
+- Stulpelyje „Apie autorių ir kūrinį“ – straipsniai nemokamoje [Visuotinėje lietuvių enciklopedijoje](https://www.vle.lt/) (V. G. Zėbaldui – Vikipedijoje, nes VLE straipsnio nerasta). 54 kūriniai turi ir mūsų pačių konspektą ([konspektai/](konspektai/)): 14 parašyta iš teksto, 40 – pagal kitus šaltinius. Kiekvieno gale parašyta, kas nepatikrinta. Kūrinio jis nepakeičia.
 
 Tai ne teisinė konsultacija. Radai klaidą – atidaryk „Issue“.
 
