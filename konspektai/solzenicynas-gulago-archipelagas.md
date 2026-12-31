@@ -16,6 +16,7 @@ Dokumentinis ir meninis pasakojimas apie sovietinių lagerių sistemą. Autorius
 - Rašyta slapta 1958–1968 m., išspausdinta Paryžiuje 1973 m. Rankraščiai slėpti pas draugus. Perrašinėtoja po KGB tardymo žuvo.
 - Kitais metais autorius ištremtas iš SSRS.
 - Istorikai vėliau tikslino kai kuriuos skaičius: tai liudijimas, ne archyvinis tyrimas.
+- Trys tomai apima 1918–1956 m. 1973 m. KGB pagrobė rankraštį. 1970 m. autorius (1918–2008) gavo Nobelio premiją, 1974 m. išvarytas iš SSRS.
 
 ## Sandara
 
@@ -43,6 +44,10 @@ Pasakotojas – kalinys ir metraštininkas. Neslepia ir savo kalčių. Šalia �
 - **Orumas ir dvasinis augimas nelaisvėje.**
 - **Tylėjimo kaltė.**
 
+## Kaip skaito kiti
+
+- VLE pabrėžia lietuviams svarbią detalę: knygoje yra kalinio lietuvio J. Vaišnoro liudijimas, rašoma ir apie Lietuvos ūkininkus.
+
 ## Raiška
 
 - Liudijimo, publicistikos ir prozos lydinys.
@@ -65,3 +70,4 @@ Pasakotojas – kalinys ir metraštininkas. Neslepia ir savo kalčių. Šalia �
 ## Šaltiniai
 
 - [Wikipedia: The Gulag Archipelago](https://en.wikipedia.org/wiki/The_Gulag_Archipelago)
+- [VLE: Aleksandras Solženicynas](https://www.vle.lt/straipsnis/aleksandr-solzenicyn/)

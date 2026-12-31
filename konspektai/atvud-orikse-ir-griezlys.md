@@ -15,6 +15,7 @@ Antiutopija apie pasaulį po epidemijos. Sniego Žmogus, kadaise Džimis, gyvena
 
 - Išleista 2003 m., pirmoji trilogijos dalis.
 - Autorė tai vadina spekuliatyvia proza: vaizduojama tai, kam žmonija jau turi priemonių.
+- Kitos trilogijos dalys pasirodė 2009 ir 2013 m. Lietuviškai romanas išleistas 2004 m. Autorė (g. 1939) du kartus gavo Bookerio premiją (2000, 2019).
 
 ## Siužetas
 
@@ -37,6 +38,10 @@ Antiutopija apie pasaulį po epidemijos. Sniego Žmogus, kadaise Džimis, gyvena
 - **Gamtos naikinimas.**
 - **Humanitarinių dalykų nuvertinimas.**
 
+## Kaip skaito kiti
+
+- VLE trilogiją vadina satyrine: taikinys – ne ateitis, o dabarties visuomenė.
+
 ## Raiška
 
 - Dvi laiko linijos, tiesa atskleidžiama palaipsniui.
@@ -58,3 +63,4 @@ Antiutopija apie pasaulį po epidemijos. Sniego Žmogus, kadaise Džimis, gyvena
 ## Šaltiniai
 
 - [Wikipedia: Oryx and Crake](https://en.wikipedia.org/wiki/Oryx_and_Crake)
+- [VLE: Margaret Atwood](https://www.vle.lt/straipsnis/margaret-atwood/)

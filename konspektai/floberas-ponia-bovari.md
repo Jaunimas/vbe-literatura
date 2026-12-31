@@ -35,6 +35,11 @@ Gydytojo žmona Ema Bovari svajoja apie gyvenimą, kokį skaitė romanuose. Tikr
 - **Moters padėtis.** Emai lieka tik santuoka, tikėjimas arba meilužis.
 - **Vartojimas.** Daiktai žada laimę į skolą.
 
+## Kaip skaito kiti
+
+- VLE pabrėžia dvi priežastis, ne vieną: Emą pražudo ir romantiniai ilgesiai, ir provincijos miesčionių aplinka, žalojanti vidinį pasaulį.
+- Pasakojimas objektyvus, santūrus: autorius nepasako, ką galvoti.
+
 ## Raiška
 
 - Objektyvus pasakojimas, tikslus žodis, ironija.
@@ -57,3 +62,4 @@ Gydytojo žmona Ema Bovari svajoja apie gyvenimą, kokį skaitė romanuose. Tikr
 ## Šaltiniai
 
 - [Wikipedia: Madame Bovary](https://en.wikipedia.org/wiki/Madame_Bovary)
+- [VLE: Gustave’as Flaubert’as](https://www.vle.lt/straipsnis/gustave-flaubert/)

@@ -15,6 +15,7 @@ parengta: 2026-12-30
 
 - Rašyta 1928–1940 m. Pirmą variantą autorius sudegino. SSRS cenzūruotas tekstas pasirodė 1966–1967 m., visas – 1973 m.
 - Stalino laikų Maskva: baimė, dingstantys žmonės, melagingi rašytojai.
+- Autorius (1891–1940) gimė Kyjive. Nuo 3-iojo dešimtmečio vidurio iki 1955 m. jo kūryba SSRS buvo draudžiama, todėl Meistro likimas artimas paties rašytojo likimui.
 
 ## Siužetas
 
@@ -37,6 +38,10 @@ Volandas parke išpranašauja literatūros vadovui Berliozui mirtį, ir tramvaju
 - **Meilė ir gailestingumas.**
 - **Valdžia ir sąžinė.**
 
+## Kaip skaito kiti
+
+- VLE išskiria tris klausimus: menininko padėtį totalitarinėje visuomenėje, gėrio ir blogio santykį, moralinę atsakomybę.
+
 ## Raiška
 
 - Romanas romane: Maskva ir Jeršalaimas atspindi vienas kitą.
@@ -57,3 +62,4 @@ Volandas parke išpranašauja literatūros vadovui Berliozui mirtį, ir tramvaju
 ## Šaltiniai
 
 - [Wikipedia: The Master and Margarita](https://en.wikipedia.org/wiki/The_Master_and_Margarita)
+- [VLE: Michailas Bulgakovas](https://www.vle.lt/straipsnis/michail-bulgakov/)

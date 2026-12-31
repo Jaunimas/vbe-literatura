@@ -16,6 +16,7 @@ Neturtingas buvęs studentas Raskolnikovas nužudo palūkininkę, norėdamas įr
 - Spausdinta 1866 m. žurnale, knyga išėjo 1867 m. Šešios dalys ir epilogas.
 - Polemizuoja su racionaliu egoizmu ir utilitarizmu: idėja, kad vieno blogo žmogaus mirtis pateisinama daugelio nauda.
 - Peterburgas – skurdo, karščio ir ankštumo miestas.
+- Autorius (1821–1881) už dalyvavimą petraševskininkų būrelyje 1849 m. nuteistas mirti, bausmė pakeista ketveriais metais katorgos Omske. Katorgą epiloge jis vaizduoja iš patirties.
 
 ## Siužetas
 
@@ -38,6 +39,11 @@ Raskolnikovas gyvena skurde, nutraukęs ryšius. Smuklėje sutinka girtuoklį Ma
 - **Kančia, tikėjimas, atgimimas.**
 - **Susvetimėjimas.** Nusikaltimas atkerta nuo visų žmonių.
 
+## Kaip skaito kiti
+
+- VLE: romane tiriama sąžinė, meilė ir atsakomybė, kritikuojamos madingos socialinės ir ekonominės doktrinos.
+- VLE Dostojevskio romaną vadina polifoniniu: veikėjų idėjos skamba kaip lygiaverčiai balsai, o ne kaip autoriaus išvada.
+
 ## Raiška
 
 - Psichologinis realizmas: sapnai, kliedesys, vidiniai monologai.
@@ -58,3 +64,4 @@ Raskolnikovas gyvena skurde, nutraukęs ryšius. Smuklėje sutinka girtuoklį Ma
 ## Šaltiniai
 
 - [Wikipedia: Crime and Punishment](https://en.wikipedia.org/wiki/Crime_and_Punishment)
+- [VLE: Fiodoras Dostojevskis](https://www.vle.lt/straipsnis/fiodor-dostojevskij/)

@@ -19,7 +19,7 @@ Kursas, užduoties formuluotė, pateiktas tekstas ir rašinys.
 3. **Turinys.** Savais žodžiais užsirašyk klausimą, jo dalis ir rašinio atsakymą. Kiekvienai pastraipai: teiginys → įrodymas → ar įrodymas pagrindžia būtent šį teiginį. Teiginius su „visi“, „dauguma“, „tik“, „dažniausiai“ palygink su likusiu rašiniu: ar jis pats sau neprieštarauja?
 4. **Kertinis pavyzdys.** Epizodą, be kurio pastraipa nieko neįrodo, patikrink. Ko patvirtinti nepavyko, įrašyk į „Nepatikrinta“; kaip tai veikia balą – žr. žemiau.
 5. **Kalba, du skaitymai.** Pirmas – nuo pradžios. Antras – nuo paskutinio vertinamo sakinio atgal, einant per kiekvieną `tikrink` kandidatą. Antrasis reikalingas todėl, kad per vieną skaitymą kas kartą praleidžiamos vis kitos klaidos; sudėk abiejų radinius. Kalbą vertink tik iki ribos, kurią parodo `tikrink`; turinį – iki galo.
-6. **Atsijok.** Kiekvieną radinį palygink su NELAIKYTI KLAIDA. Negali įvardyti taisyklės – tai abejotina, į balą neįtrauk.
+6. **Atsijok.** Kiekvieną radinį palygink su NELAIKYTI KLAIDA. Negali įvardyti taisyklės – tai abejotina, į balą neįtrauk. `tikrink` skyrius „Klišės“ – ne klaidos: jų neskaičiuok ir turinio balo vien dėl jų nemažink. Daugiausia dvi tris gali paminėti kaip patarimą; pakaitalai – `vengtini-zodziai.md`.
 7. **Balas.** Turinio lygį rink pagal žemiau esantį skyrių, sumas skaičiuok komanda `balai`.
 
 ## Kaip rinktis turinio lygį

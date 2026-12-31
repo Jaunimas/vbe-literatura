@@ -15,6 +15,7 @@ Eschilo „Orestėja“, perkelta į Naująją Angliją po JAV pilietinio karo. 
 
 - Premjera 1931 m. Trilogija: „Sugrįžimas“, „Medžiojamieji“, „Persekiojamieji“ (pavadinimai versti pažodžiui).
 - Juntama froidizmo įtaka ir puritoniškos kultūros kritika.
+- Trilogiją sudaro 13 veiksmų. Autorius (1888–1953) 1936 m. gavo Nobelio premiją. Lietuviškai išleista 1986 m., Lietuvoje statyta 1990 ir 1999 m.
 
 ## Siužetas
 
@@ -37,6 +38,11 @@ Eschilo „Orestėja“, perkelta į Naująją Angliją po JAV pilietinio karo. 
 - **Užslopinti jausmai.** Puritoniška tvarka gimdo smurtą.
 - **Atsakomybė.** Lavinija bausmę skiria sau pati.
 
+## Kaip skaito kiti
+
+- VLE išskiria puritonišką moralę, kraujomaišos trauką, lemtį ir kaltę. Graikų tragedijos lemtį čia keičia psichologija: juntama Freudo ir Jungo įtaka.
+- Scenos ženklai: spalvų kontrastai, į kaukes panašūs veidai, įvykius komentuojantis choras.
+
 ## Raiška
 
 - Antikinio mito perkūrimas: atpažįstami vaidmenys, nauji motyvai.
@@ -58,3 +64,4 @@ Eschilo „Orestėja“, perkelta į Naująją Angliją po JAV pilietinio karo. 
 ## Šaltiniai
 
 - [Wikipedia: Mourning Becomes Electra](https://en.wikipedia.org/wiki/Mourning_Becomes_Electra)
+- [VLE: Eugene’as O’Neillas](https://www.vle.lt/straipsnis/eugene-o-neill/)
